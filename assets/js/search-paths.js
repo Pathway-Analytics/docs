@@ -15,6 +15,7 @@ window.PA_SEARCH_PATHS = [
   "/healthcare-economics-toolkit/value",
   "/insights/",
   "/insights/what-is-health-economics-for",
+  "/platform-activity/",
   "/sexual-health-tariff/",
   "/sexual-health-tariff/commissioner-guidance",
   "/sexual-health-tariff/dataset",
