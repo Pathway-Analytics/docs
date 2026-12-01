@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 298" width="360" height="298" role="img" aria-label="Three complementary views of the same population. Specialist outpatient registers, inpatient diagnosis coding and emergency department coding each identify people with diabetes. Together they identify the hospital patient cohort, which is then filtered to the agreed scope of the pathway model. An illustration only: the people shown are not data." font-family="Arial, Helvetica, sans-serif">
+<title>Three complementary views of the same population. Specialist outpatient registers, inpatient diagnosis coding and emergency department coding each identify people with diabetes. Together they identify the hospital patient cohort, which is then filtered to the agreed scope of the pathway model. An illustration only: the people shown are not data.</title>
+<rect width="360" height="298" fill="#ffffff"/>
+<text x="60" y="18" font-size="13" text-anchor="middle" font-weight="bold" fill="#14335a">Specialist</text>
+<text x="60" y="35" font-size="13" text-anchor="middle" fill="#5f6b7a">outpatient</text>
+<text x="60" y="51" font-size="13" text-anchor="middle" fill="#5f6b7a">registers</text>
+<text x="180" y="18" font-size="13" text-anchor="middle" font-weight="bold" fill="#14335a">Inpatient</text>
+<text x="180" y="35" font-size="13" text-anchor="middle" fill="#5f6b7a">diagnosis</text>
+<text x="180" y="51" font-size="13" text-anchor="middle" fill="#5f6b7a">coding</text>
+<text x="300" y="18" font-size="13" text-anchor="middle" font-weight="bold" fill="#14335a">Emergency</text>
+<text x="300" y="35" font-size="13" text-anchor="middle" fill="#5f6b7a">department</text>
+<text x="300" y="51" font-size="13" text-anchor="middle" fill="#5f6b7a">coding</text>
+<path d="M60 69 C60 112 180 86.4 180 122" fill="none" stroke="#518386" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="60" cy="64" r="5" fill="#518386"/>
+<line x1="180" y1="69" x2="180" y2="122" stroke="#518386" stroke-width="1.75"/>
+<circle cx="180" cy="64" r="5" fill="#518386"/>
+<path d="M300 69 C300 112 180 86.4 180 122" fill="none" stroke="#518386" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="300" cy="64" r="5" fill="#518386"/>
+<circle cx="180" cy="128" r="6.5" fill="#c9a24a"/>
+<line x1="180" y1="135" x2="180" y2="142" stroke="#14335a" stroke-width="1.5"/>
+<line x1="24" y1="143" x2="336" y2="143" stroke="#14335a" stroke-width="1.25"/>
+<circle cx="47" cy="159" r="5.5" fill="none" stroke="#14335a" stroke-width="1.75"/><path d="M36.0 179.0 C37.5 169.0 56.5 169.0 58.0 179.0" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="85" cy="159" r="5.5" fill="none" stroke="#14335a" stroke-width="1.75"/><path d="M74.0 179.0 C75.5 169.0 94.5 169.0 96.0 179.0" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="123" cy="159" r="5.5" fill="none" stroke="#14335a" stroke-width="1.75"/><path d="M112.0 179.0 C113.5 169.0 132.5 169.0 134.0 179.0" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="161" cy="159" r="5.5" fill="none" stroke="#14335a" stroke-width="1.75"/><path d="M150.0 179.0 C151.5 169.0 170.5 169.0 172.0 179.0" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="199" cy="159" r="5.5" fill="none" stroke="#14335a" stroke-width="1.75"/><path d="M188.0 179.0 C189.5 169.0 208.5 169.0 210.0 179.0" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="237" cy="159" r="5.5" fill="none" stroke="#14335a" stroke-width="1.75"/><path d="M226.0 179.0 C227.5 169.0 246.5 169.0 248.0 179.0" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="275" cy="159" r="5.5" fill="none" stroke="#14335a" stroke-width="1.75"/><path d="M264.0 179.0 C265.5 169.0 284.5 169.0 286.0 179.0" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="313" cy="159" r="5.5" fill="none" stroke="#14335a" stroke-width="1.75"/><path d="M302.0 179.0 C303.5 169.0 322.5 169.0 324.0 179.0" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="206" font-size="13" text-anchor="middle" font-weight="bold" fill="#14335a">Identified hospital patient cohort</text>
+<line x1="180" y1="216" x2="180" y2="236" stroke="#5f6b7a" stroke-width="1.25"/>
+<circle cx="180" cy="242" r="4.5" fill="#14335a"/>
+<text x="180" y="268" font-size="13" text-anchor="middle" fill="#5f6b7a">Filtered to the agreed scope</text>
+<text x="180" y="285" font-size="13" text-anchor="middle" fill="#5f6b7a">of the pathway model</text>
+</svg>
