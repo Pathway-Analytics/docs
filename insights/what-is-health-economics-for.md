@@ -56,7 +56,7 @@ Research for Public Health England estimated that more than one in five excess w
 
 For an individual budget-holder, declining to invest may be entirely rational. For society, it is short-sighted. What is financially efficient for one organisation is not necessarily economically efficient for the system as a whole, and the gap between the two is where much of the human cost of poor housing sits.
 
-<img src="/assets/images/cold-homes-payback.svg" alt="Owners, landlords and councils would pay about £5.9bn to fix excess cold; the NHS would save about £857m a year, paying back the cost in about seven years" style="display: block; max-width: 100%; height: auto; margin: 32px auto;">
+<img src="/assets/images/cold-homes-payback.svg" alt="Owners, landlords and councils would pay about £5.9bn to fix excess cold; the NHS would save about £857m a year, paying back the cost in about seven years" style="display: block; width: 100%; height: auto; margin: 32px auto;">
 
 ## The hidden influence of funding systems
 
@@ -84,18 +84,16 @@ Sexual assault services sit across health, local government, police and justice.
 
 A technically elegant funding model will achieve very little if it ignores the institutional realities into which it is introduced. Good analysis starts from how organisations actually behave, and from the people who fall between them.
 
-<div class="pa-chain">
-<p class="pa-label">How split budgets can turn into unequal health</p>
-<div class="pa-chain-step">Public money is split between organisations, each with its own budget and targets</div>
-<div class="pa-chain-arrow">↓</div>
-<div class="pa-chain-step">Each is judged on its own costs, not the whole system's</div>
-<div class="pa-chain-arrow">↓</div>
-<div class="pa-chain-step">Services can drift towards the people who are cheapest and easiest to reach</div>
-<div class="pa-chain-arrow">↓</div>
-<div class="pa-chain-step">People facing the most barriers can fall between services</div>
-<div class="pa-chain-arrow">↓</div>
-<div class="pa-chain-step pa-chain-step-result">The result can be later diagnosis, worse outcomes and higher costs somewhere else</div>
-</div>
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">How split budgets can turn into unequal health</p>
+<ol class="pa-steps">
+<li><p>Public money is split between organisations, each with its own budget and targets</p></li>
+<li><p>Each is judged on its own costs, not the whole system's</p></li>
+<li><p>Services can drift towards the people who are cheapest and easiest to reach</p></li>
+<li><p>People facing the most barriers can fall between services</p></li>
+<li><p>The result can be later diagnosis, worse outcomes and higher costs somewhere else</p></li>
+</ol>
+</figure>
 
 ## Who benefits and who is left behind
 
@@ -144,7 +142,7 @@ I do not think the answer is to discard the analytical tools that health economi
 
 It helps to think about three levels of action. The first is treating inequality: making sure people facing disadvantage can reach effective care. The second is preventing it, by tackling the social and commercial conditions that produce avoidable illness. The third is changing the structures that sustain it, including how public money is divided and what organisations are rewarded for. Most of my work has sat in the first two, with funding reform reaching into the third. I think health economics needs to spend more of its time there.
 
-<img src="/assets/images/three-levels-rings.svg" alt="Three levels of action: treating at the centre, preventing around it, changing structures outermost. Most health economics works at the centre; the causes sit further out." style="display: block; max-width: 100%; height: auto; margin: 32px auto;">
+<img src="/assets/images/three-levels-rings.svg" alt="Three levels of action: treating at the centre, preventing around it, changing structures outermost. Most health economics works at the centre; the causes sit further out." style="display: block; width: 100%; height: auto; margin: 32px auto;">
 
 When public resources are being allocated, I would add four questions to the usual ones about cost and efficiency:
 

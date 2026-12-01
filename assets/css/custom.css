@@ -1907,6 +1907,9 @@ body.page-editorial .markdown-section > :is(p, ul, ol:not(.pa-index), blockquote
   max-width: var(--pa-measure);
 }
 body.page-editorial .markdown-section h1 { text-wrap: balance; }
+/* An image on its own line is a figure: it runs to the figure column, not the
+   text measure, so its labels keep their size (Insights articles). */
+body.page-editorial .markdown-section > p:has(> img:only-child) { max-width: none; }
 
 /* Figure: heading, drawing, then "Figure n." caption and source. Fine rules
    above and below; no card, shadow or rounded panel. */
@@ -2019,6 +2022,8 @@ html[data-theme="dark"] .markdown-section figure.pa-figure img.cs-fig-narrow {
   line-height: 1.5;
   color: var(--pa-text-muted);
 }
+/* A sequence of statements: one plain sentence per step, regular weight */
+.markdown-section ol.pa-steps > li > p:not([class]) { grid-column: 2; margin: 0; line-height: 1.5; color: var(--pa-text); }
 /* Dated sequence: a date in the margin instead of a number */
 .markdown-section ol.pa-steps.pa-dated { --pa-step-col: 8.5em; }
 .markdown-section ol.pa-steps.pa-dated > li::before { content: none; }

@@ -109,7 +109,7 @@ Typography sets the hierarchy. A figure supports the argument, so its text is sm
 
 The site has one visual identity and two treatments.
 
-**Editorial pages** are the case studies and the case study index. Insight articles follow when they are next revised. They use the editorial layout (`page-editorial`): 17px prose at about 68 characters a line, figures to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. The index is a contents list: years and disciplines in the margin, the title, one line and a verified finding where there is one.
+**Editorial pages** are the case studies, the case study index and Insights articles. They use the editorial layout (`page-editorial`): 17px prose at about 68 characters a line, figures to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. The index is a contents list: years and disciplines in the margin, the title, one line and a verified finding where there is one.
 
 **Functional pages** are the Tariff Grouper guidance, the Health Economics Toolkit and any calculator. They keep their interface styles. Purposeful panels, inputs, controls, tables and primary product actions are allowed: the editorial exclusions below are not a ban on usable software. In a calculator, keep inputs and results clearly separate and label illustrative figures as illustrative.
 
@@ -153,6 +153,8 @@ This is the preferred model for processes, methods and chronologies, and the vis
 - Margin numerals in Playfair Display, dark gold, one treatment for every step. No filled squares, badges or arrows, and no alternating colours.
 - Semibold step titles, regular explanatory text, fine rules that start at the text column, modest white space. No enclosing card.
 - For a chronology, put the date in the margin instead of the number (`<ol class="pa-steps pa-dated">` with `<span class="pa-step-date">`).
+- For a chain of statements, such as an argument in an article, give each step one plain sentence (`<li><p>...</p></li>`): regular weight, no title.
+- An image on its own line in an article runs to the figure column, not the text measure, so its labels keep their size.
 
 ### Graphics (SVG files)
 

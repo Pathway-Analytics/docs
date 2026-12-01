@@ -112,13 +112,16 @@ On the pale panel `#F4F6F8`, ochre falls to 2.97:1, so charts sit on white. In s
 
 ## Status: v1.2
 
-Version 1.2 is the frozen standard. Applied so far: the tokens, editorial layout and figure styles; the sexual health tariff case study (figures numbered with captions and sources, the timeline as a dated sequence, graphics redrawn with the label floors); the case study index; the home page refinements.
+Version 1.2 is the frozen standard. The illustrated reference is `PWA_Website_Design_Guide_v1.2.pdf` in this folder.
 
-Still to bring up to v1.2, each when its page is next revised:
+Applied: the tokens, editorial layout and figure styles; the sexual health tariff case study (figures numbered with captions and sources, the timeline as a dated sequence, graphics redrawn with the label floors); the case study index; the home page refinements; the sexual assault services case study (figures numbered with captions and sources, its set drawn to v1.2, two phone graphics relaid so 13px labels fit, two desktop graphics given more room); the Fast-Track Cities London case study's figure blocks and the cascade graphic's label floor; the Insights article, now an editorial page, with its boxed chain rebuilt as an editorial sequence of statements.
 
-- **Sexual assault services case study:** number the figures and add sources; add `DESIGN_SYSTEM = '1.2'` to its set. Two phone graphics need small layout changes first: at the floor, the level names collide in `sas-cost-by-need-mobile` and "12 and under" runs off `sas-needs-over-time-mobile`.
-- **Fast-Track Cities London case study:** phone versions of three graphics (`ftc-synthesis`, `ftc-cascade-2030`, `ftc-funding-gaps` use the desktop file on phones, so their labels are about 6px), a graphics set in `infra/graphics/sets/`, gallery entries, numbered figures and sources. Labels in `ftc-funding-gaps` go down to 10 units; the cascade uses filled chevrons.
-- **Insight article, What is health economics for?:** the "How split budgets can turn into unequal health" chain is a boxed sequence with arrows; redraw it as an `ol.pa-steps` sequence. Then add `/insights/` articles to the editorial layout.
+Measured in a browser at 1280px and 390px, light and dark: prose 17px at about 68 characters a line on editorial pages; figure headings 15px, captions 14px, sources 13px; no sideways scrolling; Playfair Display and Inter loaded.
+
+Still below the 13px label floor, to be fixed when each page is next revised:
+
+- **Fast-Track Cities London:** `ftc-synthesis`, `ftc-cascade-2030` and `ftc-funding-gaps` have no phone versions, so on a phone their labels are about 5 to 6px. `ftc-funding-gaps` also needs its columns respaced: its labels go down to 10 units (about 11px on desktop), and raising them makes the column headings collide. These graphics have no set yet; draw them as `infra/graphics/sets/fast-track-cities-london.py` and add them to the gallery.
+- **Insights, What is health economics for?:** `upstream-downstream`, `cold-homes-payback` and `three-levels-rings` were drawn before the design system: the old blue `#1F4788` and other colours outside the palette, rounded 8px panels, spaced capitals in one, and no phone versions (about 6px on a phone). On desktop they now run to the figure column, at 13px or more. Redraw them in a set with the Fast-Track Cities London graphics.
 - **`assets/images/case-studies/tariff-approach.svg`:** a boxed five-step graphic used on no page. Superseded; do not use it as a template.
 - **The v1.2 PDF:** its dark-mode specimen on page 7 sets the figure title in light text on the light canvas. The rule is the opposite: text inside the canvas stays dark.
 

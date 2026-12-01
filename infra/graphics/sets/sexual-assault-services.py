@@ -1,6 +1,8 @@
 """Sexual assault services case study graphics (case-studies/sexual-assault-services.md)."""
 from pwa_style import *  # noqa: F401,F403  colours, font and drawing helpers
 
+DESIGN_SYSTEM = '1.2'   # drawn with the v1.2 label floors (13px on screen)
+
 # Levels of need are ordered, so they use the sequential chart colours from the
 # design system guide (style-guide/README.md, "Charts"; tokens --pa-seq-1 to 5),
 # lightest for the lowest level. Steps 1, 3, 4 and 5 keep text readable on every
@@ -58,7 +60,7 @@ NT_TITLE = ("Three illustrative victims and their level of need at each of nine 
 
 
 def need_over_time():
-    X0, W, G = 104, 66, 1.5            # first chevron, chevron width, gap
+    X0, W, G = 96, 67.5, 1.5           # first chevron, chevron width, gap (v1.2: room for 12-unit step names)
     xs = [X0 + i * (W + G) for i in range(9)]
     d = [label(10, 16, 'Level of need at each step')]
     for x, (a, b) in zip(xs, STEPS_2):
@@ -93,15 +95,19 @@ def need_over_time():
         d.append(key(x, ky + 14, k))
     d.append(key(576, ky + 14, 'N'))
 
-    # Phone: steps down the side, one column per victim
-    CX, CW = [154, 222, 290], 64
+    # Phone: steps down the side, one column per victim. v1.2: columns wide
+    # enough for 13px labels, so step names take two lines.
+    CX, CW = [110, 192, 274], 80
     m = [label(12, 16, 'Level of need at each step')]
     for x, (name, sub, _) in zip(CX, VICTIMS):
-        m += [T(x + CW / 2, 44, name, 12, NAVY, 'middle', 'bold'), T(x + CW / 2, 59, sub, 10.5, MUTED, 'middle')]
-    m.append(L(12, 68, 354, 68))
-    Y0, RH = 78, 30
-    for i, s in enumerate(STEPS):
-        m.append(T(12, Y0 + RH * i + 18, s, 11.5, NAVY))
+        m += [T(x + CW / 2, 44, name, 13, NAVY, 'middle', 'bold'), T(x + CW / 2, 60, sub, 13, MUTED, 'middle')]
+    m.append(L(12, 70, 354, 70))
+    Y0, RH = 80, 36
+    for i, (a, b) in enumerate(STEPS_2):
+        if b:
+            m += [T(12, Y0 + RH * i + 15, a, 13, NAVY), T(12, Y0 + RH * i + 30, b, 13, NAVY)]
+        else:
+            m.append(T(12, Y0 + RH * i + 22, a, 13, NAVY))
     for x, (_, _, seq) in zip(CX, VICTIMS):
         for k, a, b in runs(seq):
             y, h = Y0 + RH * a, RH * (b - a + 1) - 2
@@ -109,12 +115,12 @@ def need_over_time():
                 m.append(R(x + 0.5, y + 0.5, CW - 1, h - 1, WHITE, MUTED, 1, 0, '3 2.5'))
             else:
                 name, fill, ink = LV[k]
-                m += [R(x, y, CW, h, fill), T(x + CW / 2, y + h / 2 + 4, name, 10.5, ink, 'middle', 'bold')]
+                m += [R(x, y, CW, h, fill), T(x + CW / 2, y + h / 2 + 4.5, name, 13, ink, 'middle', 'bold')]
     ky = Y0 + RH * 9 + 8
-    m += [L(12, ky, 354, ky), T(12, ky + 24, 'Level of need, lowest to highest:', 12, MUTED)]
-    for (x, y), k in zip(((12, ky + 36), (110, ky + 36), (214, ky + 36), (12, ky + 60)), 'OVCA'):
+    m += [L(12, ky, 354, ky), T(12, ky + 24, 'Level of need, lowest to highest:', 13, MUTED)]
+    for (x, y), k in zip(((12, ky + 36), (122, ky + 36), (232, ky + 36), (12, ky + 60)), 'OVCA'):
         m.append(key(x, y, k))
-    m.append(key(110, ky + 60, 'N'))
+    m.append(key(122, ky + 60, 'N'))
     return svg(720, ky + 36, NT_TITLE, d), svg(360, ky + 82, NT_TITLE, m)
 
 
@@ -123,6 +129,7 @@ FS_TITLE = ("The national budgetary assessment in four steps: national surveys o
             "and voluntary organisations in August and September 2014; pathway workshops in October 2014 that "
             "mapped 72 good-practice pathways; agreement in November 2014 on 29 core pathways; and a funding "
             "model in December 2014 and January 2015 sharing the modelled cost between six public bodies.")
+FOUR_DESKTOP_DESC = {0: ['Commissioners, SARC', 'managers and voluntary', 'organisations']}
 FOUR = [('Aug to Sep 2014', 'National survey', ['Commissioners, SARC managers', 'and voluntary organisations'],
          '3', ['national surveys: funding,', 'activity, case mix, staffing', 'and costs']),
         ('Oct 2014', 'Pathway workshops', ['100+ stakeholders, six areas', 'of England, 30+ hours'],
@@ -144,6 +151,7 @@ def four_steps():
         d.append(focus(x + 6, Y) if last else dot(x + 6, Y, TEAL, 5))
         d += [T(x, 26, date, 12, GOLD_T if last else TEAL_D, weight='bold'),
               T(x, 82, name, 16, NAVY, weight='bold')]
+        desc = FOUR_DESKTOP_DESC.get(i, desc)   # v1.2: rewrapped so no line runs into the next column
         d += [T(x, 104 + j * 16, s, 11.5, MUTED) for j, s in enumerate(desc)]
         d += [L(x, 162, x + 160, 162), T(x, 196, num, 28, NAVY, weight='bold')]
         d += [T(x, 218 + j * 16, s, 11.5, NAVY) for j, s in enumerate(numl)]
@@ -262,13 +270,15 @@ def cost_by_need():
             12, MUTED)]
 
     mx = [163, 217, 271, 325]
-    top, RH = 74, 40
+    top, RH = 76, 40
     bottom = top + RH * len(COMPONENTS)
     m = [R(mx[CHOSEN] - 27, 30, 54, bottom - 30, PANEL),
          focus(mx[CHOSEN] - 16, 16), T(mx[CHOSEN] - 5, 20.5, 'Level chosen', 11.5, GOLD_T, weight='bold'),
-         label(12, 56, 'Level of need', size=11)]
-    for x, (name, fill, _) in zip(mx, LEVELS):
-        m += [T(x, 56, name, 10, NAVY, 'middle', 'bold'), R(x - 22, 62, 44, 4, fill)]
+         label(12, 58, 'Level of need', size=13)]
+    # v1.2: 13px names are wider than a column, so they sit on two tiers,
+    # each centred over its own bar
+    for i, (x, (name, fill, _)) in enumerate(zip(mx, LEVELS)):
+        m += [T(x, 42 if i % 2 == 0 else 58, name, 13, NAVY, 'middle', 'bold'), R(x - 22, 64, 44, 4, fill)]
     for r, comp in enumerate(COMPONENTS):
         y = top + RH * r
         m.append(L(12, y, 352, y))

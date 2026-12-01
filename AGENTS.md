@@ -19,7 +19,7 @@ All styling follows the **Website Design System v1.2**: [`style-guide/README.md`
 
 ### Editorial pages and functional tools
 
-- **Editorial pages** (case studies and the case study index; insight articles when next revised) use the editorial layout: 17px prose, about 68 characters a line, figures to 800px. `index.html` adds `body.page-editorial` on `/case-studies/` pages.
+- **Editorial pages** (case studies, the case study index and Insights articles) use the editorial layout: 17px prose, about 68 characters a line, figures to 800px. `index.html` adds `body.page-editorial` on `/case-studies/` pages and on Insights articles.
 - **Functional pages** (Tariff Grouper guidance, Health Economics Toolkit, calculators) keep their interface styles. Panels, inputs, controls and product buttons are allowed there.
 - **Home page:** keep its architecture. The Tariff Grouper and Health Economics Toolkit stay the primary actions in the hero.
 
@@ -27,7 +27,7 @@ All styling follows the **Website Design System v1.2**: [`style-guide/README.md`
 
 - Every figure is a `<figure class="pa-figure">`: a short heading (`pa-figure-title`), the drawing or HTML, then `<figcaption>` with `<span class="pa-fig-num">Figure n.</span>`, the caption, and `<span class="pa-source">Source: ...</span>`. Number figures in page order. No blank lines inside the block.
 - Sizes as shown on screen: figure heading 15px, caption 14px, source note 13px (never below 12px), labels inside graphics 13px minimum. Figure text is smaller than the prose.
-- The preferred reference for processes, methods and chronologies is the editorial sequence, `ol.pa-steps` (dated: `pa-dated`): Playfair numerals in dark gold, semibold step titles, regular text, fine rules, no box. It is shown in the guide and the gallery.
+- The preferred reference for processes, methods and chronologies is the editorial sequence, `ol.pa-steps` (dated: `pa-dated`): Playfair numerals in dark gold, semibold step titles, regular text, fine rules, no box. For a chain of statements, one plain `<p>` per step. It is shown in the guide and the gallery.
 - State units, period, denominator, comparator and source where they apply, and whether figures are illustrative, modelled or observed. Every source must be published or cleared; "Pathway Analytics schematic" for a diagram of a method.
 
 ### What to avoid on editorial pages and in figures

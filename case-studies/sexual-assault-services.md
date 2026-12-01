@@ -13,10 +13,12 @@ image_alt: Case study: Who should pay for sexual assault services? From a four-s
 
 <p class="cs-standfirst">Between 2012 and 2015 Pathway Analytics led two linked national commissions on a problem no single body owned: how to organise and pay for care for victims of sexual assault when responsibility is split between health, policing, criminal justice, local government and the voluntary sector. The work agreed what good practice looks like, built an economic model that reflects each victim's level of need, and proposed how the cost should be shared. The principle was that funding should follow need, not historical budgets and organisational boundaries.</p>
 
+<figure class="pa-figure">
+<p class="pa-figure-title">Three illustrative victims</p>
 <img class="cs-fig cs-fig-wide" src="/assets/images/case-studies/sas-needs-over-time.svg" alt="Three illustrative victims. An adult's need moves from acute at first contact and forensic examination, to complex, vulnerable and then ongoing for later counselling. An adolescent is vulnerable at several steps and does not need others. A child is acute at every step.">
 <img class="cs-fig cs-fig-narrow" src="/assets/images/case-studies/sas-needs-over-time-mobile.svg" alt="Three illustrative victims. An adult's need moves from acute at first contact and forensic examination, to complex, vulnerable and then ongoing for later counselling. An adolescent is vulnerable at several steps and does not need others. A child is acute at every step.">
-
-<p class="figure-caption">Illustrative scenarios, not typical pathways for each age group.</p>
+<figcaption><span class="pa-fig-num">Figure 1.</span> Illustrative scenarios, not typical pathways for each age group. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
 
 <div class="cs-stats">
 <div><b>29</b><span>core pathways agreed, from 72 mapped with stakeholders</span></div>
@@ -58,10 +60,12 @@ The work started from what victims need at each step and what practitioners do t
 
 **A national budgetary assessment, 2014 to 2015.** NHS England commissioned the second stage to build on the first, extending it to adolescents, children and long-term therapeutic care. It ran in four steps.
 
+<figure class="pa-figure">
+<p class="pa-figure-title">The national budgetary assessment in four steps</p>
 <img class="cs-fig cs-fig-wide" src="/assets/images/case-studies/sas-four-steps.svg" alt="Four steps: a national survey of commissioners, SARC managers and voluntary organisations in August and September 2014; pathway workshops in October 2014 that mapped 72 good-practice pathways; agreement in November 2014 on 29 core pathways; and a funding model in December 2014 and January 2015 sharing the modelled cost between six public bodies">
 <img class="cs-fig cs-fig-narrow" src="/assets/images/case-studies/sas-four-steps-mobile.svg" alt="Four steps: a national survey of commissioners, SARC managers and voluntary organisations in August and September 2014; pathway workshops in October 2014 that mapped 72 good-practice pathways; agreement in November 2014 on 29 core pathways; and a funding model in December 2014 and January 2015 sharing the modelled cost between six public bodies">
-
-<p class="figure-caption">Figures and dates from the 2015 national budgetary assessment.</p>
+<figcaption><span class="pa-fig-num">Figure 2.</span> Figures and dates from the 2015 national budgetary assessment.</figcaption>
+</figure>
 
 **Every hidden cost counted.** Police evidence kits, pathology, sample storage, volunteer time, free premises and forensic contracts buried in custody contracts were all brought into the figures.
 
@@ -75,10 +79,12 @@ The organisations involved had different statutory duties, budgets, boundaries a
 
 **Funding discussed step by step.** The proposed allocation looked at each step of each pathway and asked which body is responsible for the need it meets. Working at that level keeps the discussion on what each activity achieves for the victim, and avoids the deadlock that comes from negotiating over whole budgets.
 
+<figure class="pa-figure">
+<p class="pa-figure-title">Funding discussed step by step</p>
 <img class="cs-fig cs-fig-wide" src="/assets/images/case-studies/sas-who-pays.svg" alt="Each step of the pathway, from initial contact to court support, is costed and multiplied by the number of victims who use it. The steps add up to the total cost of the pathways, which is split step by step between NHS England, clinical commissioning groups, local authorities, the police, Police and Crime Commissioners and the Ministry of Justice">
 <img class="cs-fig cs-fig-narrow" src="/assets/images/case-studies/sas-who-pays-mobile.svg" alt="Each step of the pathway, from initial contact to court support, is costed and multiplied by the number of victims who use it. The steps add up to the total cost of the pathways, which is split step by step between NHS England, clinical commissioning groups, local authorities, the police, Police and Crime Commissioners and the Ministry of Justice">
-
-<p class="figure-caption">A proposed allocation, not an agreed settlement.</p>
+<figcaption><span class="pa-fig-num">Figure 3.</span> A proposed allocation, not an agreed settlement. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
 
 ## The solution
 
@@ -89,10 +95,12 @@ The assessment gave commissioners an agreed set of pathways and the tools to cos
 - **A case-mix model** that scales individual pathways up to a national picture of demand and cost.
 - **A proposed commissioning matrix** showing which body should fund each step.
 
+<figure class="pa-figure">
+<p class="pa-figure-title">Cost at four levels of need</p>
 <img class="cs-fig cs-fig-wide" src="/assets/images/case-studies/sas-cost-by-need.svg" alt="A grid of pathway components against four levels of need, from ongoing to acute, with relative costs rising from one to four pound signs. Ongoing clients need no verbal evidence or forensic examination. Choosing a level gives the cost of one client's pathway at that level.">
 <img class="cs-fig cs-fig-narrow" src="/assets/images/case-studies/sas-cost-by-need-mobile.svg" alt="A grid of pathway components against four levels of need, from ongoing to acute, with relative costs rising from one to four pound signs. Ongoing clients need no verbal evidence or forensic examination. Choosing a level gives the cost of one client's pathway at that level.">
-
-<p class="figure-caption">Relative costs only, illustrative.</p>
+<figcaption><span class="pa-fig-num">Figure 4.</span> Relative costs only, illustrative. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
 
 ## What the economics revealed
 
@@ -102,10 +110,12 @@ The assessment gave commissioners an agreed set of pathways and the tools to cos
 
 **Current provision fell short of good practice.** Services were spending less than the model said good practice would cost, and the report judged current spending to be under-reported, with costs hidden in other budgets.
 
+<figure class="pa-figure">
+<p class="pa-figure-title">Three ways of sharing the cost</p>
 <img class="cs-fig cs-fig-wide" src="/assets/images/case-studies/sas-three-approaches.svg" alt="Three ways of sharing the same cost: current funding, based on 2014/15 survey returns, shows historical contracts, grants and budgets; policy-based allocation, based on statutory responsibilities and national policy, shows responsibilities as written; pathway-based allocation, based on each step of the 29 core pathways, shows funding that follows the victim's need. The three gave very different splits between the funding bodies.">
 <img class="cs-fig cs-fig-narrow" src="/assets/images/case-studies/sas-three-approaches-mobile.svg" alt="Three ways of sharing the same cost: current funding, based on 2014/15 survey returns, shows historical contracts, grants and budgets; policy-based allocation, based on statutory responsibilities and national policy, shows responsibilities as written; pathway-based allocation, based on each step of the 29 core pathways, shows funding that follows the victim's need. The three gave very different splits between the funding bodies.">
-
-<p class="figure-caption">Illustrative: no proportions shown.</p>
+<figcaption><span class="pa-fig-num">Figure 5.</span> Illustrative: no proportions shown. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
 
 **Three ways of sharing the cost.** The team compared who pays now, who should pay under current policy, and who should pay according to the need each step meets. The three gave very different splits. The pathway-based view put the largest share on clinical commissioning groups, which commission talking therapies. The choice between them lay with the programme board.
 
