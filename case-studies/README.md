@@ -1,6 +1,6 @@
 # Case studies
 
-<p class="cs-standfirst">Pathway Analytics delivers healthcare economics consultancy across the NHS, supporting commissioners and providers with data-driven approaches to tariff implementation, pathway costing, and service transformation. The case studies below illustrate how our work has delivered measurable improvements for clients.</p>
+<p class="cs-standfirst">Pathway Analytics designs how health and care services are funded, starting from the patient pathway. These case studies show that work in practice, from national funding frameworks to the digital tools that put them into use.</p>
 
 <ol class="pa-index">
 <li>
