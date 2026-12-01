@@ -15,6 +15,10 @@
 <h2 class="pa-index-title"><a href="/case-studies/sexual-assault-services">Who should pay for sexual assault services?</a></h2>
 <p class="pa-index-text">Agreeing good-practice pathways for victims of sexual assault, modelling their cost, and proposing how health, policing, justice and local government should share it.</p>
 </li>
+<li>
+<h2 class="pa-index-title"><a href="/case-studies/diabetes-care-out-of-hospital">What would it take to move diabetes care out of hospital?</a></h2>
+<p class="pa-index-text">Finding the diabetes population across hospital records and modelling what moving routine care into the community would mean.</p>
+</li>
 </ol>
 
 > More case studies are being developed and will be published here as they are completed. [Contact us](mailto:enquiries@pathwayanalytics.com) to discuss how we can support your organisation.
