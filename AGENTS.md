@@ -67,7 +67,7 @@ Each case study is its own branch and pull request, independent of the others.
    - sources
 3. Draw its graphics in `infra/graphics/sets/<slug>.py` with `DESIGN_SYSTEM = '1.2'`. Run `python3 infra/graphics/pwa_graphics.py <slug>`.
 4. Add a 1200 × 627 PNG sharing image to `assets/images/og/`.
-5. Add the case study to the index in `case-studies/README.md`: an `ol.pa-index` entry with its years, disciplines, title, one line and a verified finding where there is one.
+5. Add the case study to the index in `case-studies/README.md`: an `ol.pa-index` entry with its title and one sentence that does not repeat the title. Order the index by importance, not date. No dates, disciplines or headline numbers on the index: they belong on the case study page.
 6. Regenerate pages and search, check desktop and phone in light and dark, then open the pull request.
 
 ## Writing
