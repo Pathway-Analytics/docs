@@ -4,7 +4,7 @@ description: The Pathway Analytics website design system: colours, type, editori
 
 # Website design system
 
-Version 1.2, November 2026, frozen. One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
+Version 1.2, November 2026, frozen, with one amendment in December 2026 (1.2.1, the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
 
 Version 1.2 refines version 1.0. It is not a rebrand: the logo, colours, typefaces, navigation, site structure and approved case study content are unchanged. It adds editorial rules for case studies and their figures: reading size and line length, figure type, journal-style captions and source notes, one numbering treatment, and a list of what to avoid. The illustrated reference is the [Website Design Guide v1.2](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/PWA_Website_Design_Guide_v1.2.pdf) (PDF). Version 1.0 is kept for the record in [`style-guide/_v1.0.md`](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/_v1.0.md).
 
@@ -109,7 +109,7 @@ Typography sets the hierarchy. A figure supports the argument, so its text is sm
 
 The site has one visual identity and two treatments.
 
-**Editorial pages** are the case studies, the case study index and Insights articles. They use the editorial layout (`page-editorial`): 17px prose at about 68 characters a line, figures to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. The index is a contents list: years and disciplines in the margin, the title, one line and a verified finding where there is one.
+**Editorial pages** are the case studies, the case study index and Insights articles. They use the editorial layout (`page-editorial`): 17px prose at about 68 characters a line, figures to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. The index is a plain list: each entry is the title and one sentence, and the whole entry is the link. Order it by importance, not date. Dates, disciplines and headline numbers belong on each case study page, not the index.
 
 **Functional pages** are the Tariff Grouper guidance, the Health Economics Toolkit and any calculator. They keep their interface styles. Purposeful panels, inputs, controls, tables and primary product actions are allowed: the editorial exclusions below are not a ban on usable software. In a calculator, keep inputs and results clearly separate and label illustrative figures as illustrative.
 
@@ -262,6 +262,7 @@ Everything in this repository can be read by anyone on GitHub, including files k
 
 | Version | Date | What changed | Status |
 | --- | --- | --- | --- |
+| 1.2.1 | December 2026 | The case study index: title and one sentence per entry, ordered by importance; no dates, disciplines or findings. Supersedes the index concept in the v1.2 PDF | Current |
 | 1.2 | November 2026 | Editorial pages, figure type, captions and sources, the editorial sequence, exclusions, the editorial and functional distinction | Current, frozen |
 | 1.1 | November 2026 | A boxed visual treatment, proposed and not merged | Superseded |
 | 1.0 | November 2026 | Tokens, colours, dark mode, graphics rules, chart colours, vector gallery | Kept in `_v1.0.md` |

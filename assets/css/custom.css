@@ -2055,37 +2055,15 @@ html[data-theme="dark"] .markdown-section figure.pa-figure img.cs-fig-narrow {
   padding: 0;
   border-top: 1px solid var(--pa-border);
 }
+/* Each entry is the title and one sentence. The title's link covers the whole
+   entry, so the entry is the link; no dates, disciplines or findings (v1.2.1). */
 .markdown-section ol.pa-index > li {
-  display: grid;
-  grid-template-columns: 10em minmax(0, 1fr);
-  column-gap: var(--space-lg);
+  position: relative;
   margin: 0;
-  padding: var(--space-md) 0 26px;
+  padding: 20px 0 22px;
   border-bottom: 1px solid var(--pa-border);
 }
-.markdown-section .pa-index-meta {
-  grid-column: 1;
-  grid-row: 1 / span 3;
-  margin: 2px 0 0;
-  font-size: 0.85em;
-  line-height: 1.5;
-  color: var(--pa-text-muted);
-}
-.markdown-section .pa-index-years {
-  display: block;
-  margin-bottom: 6px;
-  font-family: var(--font-display);
-  font-size: 1.3em;
-  line-height: 1.25;
-  font-variant-numeric: oldstyle-nums;
-  color: var(--pa-numeral);
-}
-.markdown-section .pa-index-tags > span { display: block; font-weight: 600; }
-.markdown-section .pa-index-tags .cs-navy { color: var(--pa-navy-text); }
-.markdown-section .pa-index-tags .cs-teal { color: var(--pa-teal-text); }
-.markdown-section .pa-index-tags .cs-gold { color: var(--pa-gold-text); }
 .markdown-section h2.pa-index-title {
-  grid-column: 2;
   max-width: none;
   margin: 0 0 8px;
   padding: 0;
@@ -2097,37 +2075,14 @@ html[data-theme="dark"] .markdown-section figure.pa-figure img.cs-fig-narrow {
   color: var(--pa-navy-text);
 }
 .markdown-section h2.pa-index-title a { text-decoration: none; }
-.markdown-section h2.pa-index-title a:hover,
+.markdown-section h2.pa-index-title a::after { content: ''; position: absolute; inset: 0; }
+.markdown-section ol.pa-index > li:hover h2.pa-index-title a,
 .markdown-section h2.pa-index-title a:focus-visible {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
-.markdown-section .pa-index-text { grid-column: 2; max-width: var(--pa-measure); margin: 0 0 10px; }
-.markdown-section .pa-index-finding {
-  grid-column: 2;
-  max-width: var(--pa-measure);
-  margin: 0;
-  font-size: 0.9em;
-  line-height: 1.5;
-  color: var(--pa-text-muted);
-}
-.markdown-section .pa-index-finding b {
-  margin-right: 4px;
-  font-family: var(--font-display);
-  font-size: 1.4em;
-  font-weight: 400;
-  font-variant-numeric: lining-nums;
-  color: var(--pa-navy-text);
-}
-@media (max-width: 700px) {
-  .markdown-section ol.pa-index > li { grid-template-columns: minmax(0, 1fr); }
-  .markdown-section ol.pa-index > li > * { grid-column: 1; grid-row: auto; }
-  .markdown-section .pa-index-meta { margin: 0 0 8px; }
-  .markdown-section .pa-index-years { display: inline; margin: 0 10px 0 0; font-size: 1.15em; }
-  .markdown-section .pa-index-tags > span { display: inline; }
-  .markdown-section .pa-index-tags > span + span::before { content: ' \00B7  '; color: var(--pa-text-muted); font-weight: 400; }
-}
+.markdown-section .pa-index-text { max-width: var(--pa-measure); margin: 0; }
 
 /* Home page: an optional dated case-study lead beside product access */
 .markdown-section .home-latest {
