@@ -15,7 +15,7 @@ image_alt: Case study: What would it take to move diabetes care out of hospital?
 
 <div class="cs-stats">
 <div><b>70+</b><span>clinical pathways mapped with clinicians at two teaching hospitals</span></div>
-<div><b>50+</b><span>stakeholders consulted across the programme</span></div>
+<div><b>200+</b><span>stakeholders consulted across the programme</span></div>
 <div><b>5</b><span>strategic applications of the economic model</span></div>
 </div>
 
@@ -58,7 +58,7 @@ Clinical teams mapped care separately for the two hospitals, specifying the reso
 
 ## Leadership and influence
 
-Pathway Analytics led the pathway economics commission. More than 50 stakeholders contributed, from clinical teams, finance and information teams and the programme's executive team. The work ran through a clinical working group, one-to-one sessions, iterative clinical reviews and a wider pathway mapping workshop.
+Pathway Analytics led the pathway economics commission. More than 200 stakeholders contributed, from clinical teams, finance and information teams and the programme's executive team. The work ran through a clinical working group, one-to-one sessions, iterative clinical reviews and a wider pathway mapping workshop.
 
 Rather than impose a single model, the team worked with clinicians to agree core and additional pathways for each hospital: more than 70 in all.
 
