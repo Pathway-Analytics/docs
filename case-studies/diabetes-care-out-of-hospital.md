@@ -14,8 +14,8 @@ image_alt: Case study: What would it take to move diabetes care out of hospital?
 <p class="cs-standfirst">In 2013 and 2014 Pathway Analytics led the pathway economics for i3-diabetes, a programme exploring how routine diabetes care could move from two teaching hospitals into the community. The work found the patient population across hospital records, mapped care with clinicians at each hospital, and built a model of the activity, workforce and cost of care at different levels of need. Its starting point was that moving care takes more than a change of location: it means understanding who needs care, how their needs change, what resources their care consumes and how the financial consequences fall across the health system.</p>
 
 <div class="cs-stats">
-<div><b>70+</b><span>clinical pathways mapped with clinicians at two teaching hospitals</span></div>
-<div><b>200+</b><span>stakeholders consulted across the programme</span></div>
+<div><b>70</b><span>clinical pathways mapped with clinicians at two teaching hospitals</span></div>
+<div><b>200</b><span>stakeholders consulted across the programme</span></div>
 <div><b>5</b><span>strategic applications of the economic model</span></div>
 </div>
 
