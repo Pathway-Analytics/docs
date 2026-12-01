@@ -104,6 +104,7 @@
     <p class="home-lead">Pathway Analytics builds the case for change and then delivers it: designing funding systems, redesigning care pathways, evaluating what works and building the digital platforms that keep new arrangements running.</p>
     <p class="home-lead">Since 2009 that has included the integrated sexual health tariff used across England, national reviews of sexual assault services, and evaluations for the NHS, government and international funders.</p>
     <p class="home-actions"><a class="btn-primary" href="/sexual-health-tariff/">Tariff Grouper</a><a class="btn-primary" href="/healthcare-economics-toolkit/">Health Economics Toolkit</a></p>
+    <p class="home-latest">Latest case study: <a href="/case-studies/fast-track-cities-london">Fast-Track Cities London: Shaping the strategy to get to zero</a> (2018)</p>
   </div>
 </div><div class="pathway-graphic">
   <h2 class="pg-caption">Connecting patient needs with the systems that shape their care</h2>
@@ -620,11 +621,15 @@
     // Article Layout Plugin
     // Marks Insights article pages (not the Insights index) with a body class so
     // CSS can give them a readable line length without narrowing other pages.
+    // Design System v1.2: case study pages, the case study index and Insights
+    // articles are editorial pages (page-editorial): prose at reading size and measure, with
+    // figures allowed to run wider. See assets/css/custom.css, section 17.
     function articleLayoutPlugin(hook, vm) {
       hook.doneEach(function () {
         var path = (vm.route && vm.route.path) || '';
         var isArticle = /^\/insights\/[^/]+/.test(path) && !/\/README\.md$/.test(path);
         document.body.classList.toggle('page-article', isArticle);
+        document.body.classList.toggle('page-editorial', isArticle || /^\/case-studies\//.test(path));
       });
     }
 

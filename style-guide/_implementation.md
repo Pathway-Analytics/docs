@@ -9,6 +9,8 @@ The rules are in [README.md](README.md). This file covers where they live, how t
 | What | Where | Public web page? |
 | --- | --- | --- |
 | Design system guide | `style-guide/README.md` | Yes, `/style-guide/`, in the sitemap and search, not in the menu |
+| Illustrated reference (v1.2) | `style-guide/PWA_Website_Design_Guide_v1.2.pdf` | No: a file on GitHub, linked from the guide |
+| Version 1.0 guide, kept for the record | `style-guide/_v1.0.md` | No |
 | Design tokens | `assets/css/custom.css`, section 1: the `:root` block and the `html[data-theme="dark"]` block | No: the stylesheet |
 | Vector gallery | `style-guide/vector-gallery.html` | Reachable at `/style-guide/vector-gallery.html`; not in the menu, search or sitemap; `noindex` |
 | These notes | `style-guide/_implementation.md` | No |
@@ -29,8 +31,39 @@ The tokens keep the variable names the stylesheet already used (`--pa-*`), so ex
 - Figures: `--pa-figure-panel`, `--pa-figure-pad`. Images with class `cs-fig` or `pa-figure` get a white panel in dark mode.
 - Charts: `--pa-cat-1` to `--pa-cat-6`, `--pa-seq-1` to `--pa-seq-5`.
 - Type: `--font-display` (Playfair Display), `--font-graphic` (Arial).
+- v1.2 editorial layout: `--pa-prose-size` (17px), `--pa-prose-line` (1.6), `--pa-measure` (578px, about 68 characters), `--pa-editorial-width` (800px).
+- v1.2 figure type: `--pa-fig-heading` (15px), `--pa-fig-text` (14px), `--pa-source-size` (13px), `--pa-fig-label-min` (13px, for reference).
+- v1.2 numbering: `--pa-numeral`, the gold text colour, for step numerals, dates and the index years.
 
 Values that changed: primary from the old blue `#1F4788` to navy; links from bright blue `#2563EB` to navy, underlined in running text; dark mode primary from bright blue to `#E8EEF8`; dark panel `#172033`; body text `#1F2933`; secondary text `#5F6B7A`; dividers `#E3E6EA`; corners from 6px and 8px to 4px.
+
+## Version 1.2: editorial pages and figures
+
+The v1.2 styles are in `assets/css/custom.css`, section 17. Nothing in v1.0 was removed; a few values changed (listed below).
+
+| Class | What it is |
+| --- | --- |
+| `body.page-editorial` | Added by the article layout plugin in `index.html` to every `/case-studies/` page, including the index. Sets 17px prose, the 68-character measure and the 800px column |
+| `figure.pa-figure` | A figure: fine rules above and below, heading, drawing, caption |
+| `.pa-figure-title` | The figure heading, Inter 600. Add `pa-serif` for the understated Playfair title of an editorial sequence |
+| `figcaption`, `.pa-fig-num`, `.pa-source` | The caption, its "Figure n." and the source note, all inside `figcaption` (a `figcaption` must be the first or last child of its figure) |
+| `ol.pa-steps` | The editorial sequence: counter numerals in the margin. `pa-dated` with `.pa-step-date` puts a date there instead |
+| `ol.pa-index` | The case study index: `.pa-index-meta` holding `.pa-index-years` and `.pa-index-tags` (one span per discipline, no separators: the CSS adds them on phones), `h2.pa-index-title`, `.pa-index-text`, `.pa-index-finding` |
+| `.home-latest` | A dated case study lead under the home page product buttons |
+
+Existing styles changed in v1.2:
+
+- `.figure-caption` is left-aligned at 14px in the secondary text colour (was centred at 0.82em).
+- The home page client band, product buttons and resource links use 4px or square corners (were 12px, 6px and 10px); the resource links are columns under a fine rule, not bordered cards.
+- The home page "Five questions" numerals use the editorial treatment: Playfair Display 400, old-style figures, dark gold (were bold teal).
+- In dark mode, a figure's white canvas grows outwards by its 16px padding, so the drawing keeps its width.
+
+To bring a case study up to v1.2:
+
+1. Wrap each graphic, its caption and its source in a `<figure class="pa-figure">`, with a short heading, numbered in page order. Keep each figure block free of blank lines.
+2. Replace a process or chronology drawn as text in an SVG with an `ol.pa-steps` sequence, keeping the same wording.
+3. Add `DESIGN_SYSTEM = '1.2'` to the page's graphics set, redraw it, and run the label check: no label clipped or overlapping, none below the floors.
+4. Check the page at 1280px and 390px, light and dark, and at 200% zoom.
 
 ## Graphics
 
@@ -38,11 +71,16 @@ All website graphics are drawn from the same rules, in `infra/graphics/pwa_style
 
 1. For a new case study, copy `sets/tariff.py` to `sets/<slug>.py`. Use the helpers and colour constants only, and draw a desktop version (720 wide) and a phone version (360 wide) of each graphic.
 2. Run `python3 infra/graphics/pwa_graphics.py <slug>` from the repository root. It writes that set's SVG files. With no name, it draws every set.
+   A set with `DESIGN_SYSTEM = '1.2'` is drawn with the v1.2 label floors: no font size below 12 units in a desktop drawing or 13 units in a phone drawing, so every label is at least 13px on screen. Sets without it are drawn to v1.0 sizes, unchanged, until they are brought up to v1.2.
 3. Check both versions at full size for overlapping or clipped labels, and the phone version at 390px.
-4. Put the graphic on the page as a pair of images:
+4. Put the graphic on the page as a pair of images inside a figure:
    ```html
+   <figure class="pa-figure">
+   <p class="pa-figure-title">Heading</p>
    <img class="cs-fig cs-fig-wide" src="/assets/images/case-studies/NAME.svg" alt="What it shows">
    <img class="cs-fig cs-fig-narrow" src="/assets/images/case-studies/NAME-mobile.svg" alt="What it shows">
+   <figcaption><span class="pa-fig-num">Figure 1.</span> Caption. <span class="pa-source">Source: ...</span></figcaption>
+   </figure>
    ```
 5. Add an `<article>` for it in the gallery, in its family.
 
@@ -72,6 +110,21 @@ The categorical order was found by testing every order of six candidate colour f
 
 On the pale panel `#F4F6F8`, ochre falls to 2.97:1, so charts sit on white. In scatter plots and maps any two colours can touch; there, only slots 1 and 2 stay distinct enough, which is why the guide limits those charts to two colours. The sequential ramp is one hue, gets steadily darker, and its lightest step is 2.4:1 on white.
 
+## Status: v1.2
+
+Version 1.2 is the frozen standard. The illustrated reference is `PWA_Website_Design_Guide_v1.2.pdf` in this folder.
+
+Applied: the tokens, editorial layout and figure styles; the sexual health tariff case study (figures numbered with captions and sources, the timeline as a dated sequence, graphics redrawn with the label floors); the case study index; the home page refinements; the sexual assault services case study (figures numbered with captions and sources, its set drawn to v1.2, two phone graphics relaid so 13px labels fit, two desktop graphics given more room); the Fast-Track Cities London case study's figure blocks and the cascade graphic's label floor; the Insights article, now an editorial page, with its boxed chain rebuilt as an editorial sequence of statements.
+
+Measured in a browser at 1280px and 390px, light and dark: prose 17px at about 68 characters a line on editorial pages; figure headings 15px, captions 14px, sources 13px; no sideways scrolling; Playfair Display and Inter loaded.
+
+Still below the 13px label floor, to be fixed when each page is next revised:
+
+- **Fast-Track Cities London:** `ftc-synthesis`, `ftc-cascade-2030` and `ftc-funding-gaps` have no phone versions, so on a phone their labels are about 5 to 6px. `ftc-funding-gaps` also needs its columns respaced: its labels go down to 10 units (about 11px on desktop), and raising them makes the column headings collide. These graphics have no set yet; draw them as `infra/graphics/sets/fast-track-cities-london.py` and add them to the gallery.
+- **Insights, What is health economics for?:** `upstream-downstream`, `cold-homes-payback` and `three-levels-rings` were drawn before the design system: the old blue `#1F4788` and other colours outside the palette, rounded 8px panels, spaced capitals in one, and no phone versions (about 6px on a phone). On desktop they now run to the figure column, at 13px or more. Redraw them in a set with the Fast-Track Cities London graphics.
+- **`assets/images/case-studies/tariff-approach.svg`:** a boxed five-step graphic used on no page. Superseded; do not use it as a template.
+- **The v1.2 PDF:** its dark-mode specimen on page 7 sets the figure title in light text on the light canvas. The rule is the opposite: text inside the canvas stays dark.
+
 ## Status: v1.0 implemented and frozen
 
 Implemented in November 2026 (pull request #5):
@@ -94,4 +147,4 @@ Still to come:
 - Graphics for further case studies, drawn as their own sets and added to the gallery.
 - Further refinements, made one at a time as new content needs them.
 
-The previous style guide (Roboto, the old blue palette, examples of callouts, navigation cards and code blocks) is in the git history: `git show 84e9618:style-guide/README.md`.
+The version 1.0 guide is kept in `style-guide/_v1.0.md`. The guide before that (Roboto, the old blue palette, examples of callouts, navigation cards and code blocks) is in the git history: `git show 84e9618:style-guide/README.md`.
