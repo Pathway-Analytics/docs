@@ -314,7 +314,7 @@
 </ul>
 <h2>Editorial pages and functional tools</h2>
 <p>The site has one visual identity and two treatments.</p>
-<p><strong>Editorial pages</strong> are the case studies and the case study index. Insight articles follow when they are next revised. They use the editorial layout (<code>page-editorial</code>): 17px prose at about 68 characters a line, figures to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. The index is a contents list: years and disciplines in the margin, the title, one line and a verified finding where there is one.</p>
+<p><strong>Editorial pages</strong> are the case studies, the case study index and Insights articles. They use the editorial layout (<code>page-editorial</code>): 17px prose at about 68 characters a line, figures to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. The index is a contents list: years and disciplines in the margin, the title, one line and a verified finding where there is one.</p>
 <p><strong>Functional pages</strong> are the Tariff Grouper guidance, the Health Economics Toolkit and any calculator. They keep their interface styles. Purposeful panels, inputs, controls, tables and primary product actions are allowed: the editorial exclusions below are not a ban on usable software. In a calculator, keep inputs and results clearly separate and label illustrative figures as illustrative.</p>
 <p><strong>The home page</strong> keeps its architecture. The Tariff Grouper and the Health Economics Toolkit stay as the primary actions in the hero. A dated, cleared case study lead may sit beside them, never in place of them.</p>
 <h2>Figures</h2>
@@ -349,6 +349,8 @@
 <li>Margin numerals in Playfair Display, dark gold, one treatment for every step. No filled squares, badges or arrows, and no alternating colours.</li>
 <li>Semibold step titles, regular explanatory text, fine rules that start at the text column, modest white space. No enclosing card.</li>
 <li>For a chronology, put the date in the margin instead of the number (<code>&lt;ol class=&quot;pa-steps pa-dated&quot;&gt;</code> with <code>&lt;span class=&quot;pa-step-date&quot;&gt;</code>).</li>
+<li>For a chain of statements, such as an argument in an article, give each step one plain sentence (<code>&lt;li&gt;&lt;p&gt;...&lt;/p&gt;&lt;/li&gt;</code>): regular weight, no title.</li>
+<li>An image on its own line in an article runs to the figure column, not the text measure, so its labels keep their size.</li>
 </ul>
 <h3>Graphics (SVG files)</h3>
 <ul>
@@ -974,15 +976,15 @@
     // Article Layout Plugin
     // Marks Insights article pages (not the Insights index) with a body class so
     // CSS can give them a readable line length without narrowing other pages.
-    // Design System v1.2: case study pages and the case study index are
-    // editorial pages (page-editorial): prose at reading size and measure, with
+    // Design System v1.2: case study pages, the case study index and Insights
+    // articles are editorial pages (page-editorial): prose at reading size and measure, with
     // figures allowed to run wider. See assets/css/custom.css, section 17.
     function articleLayoutPlugin(hook, vm) {
       hook.doneEach(function () {
         var path = (vm.route && vm.route.path) || '';
         var isArticle = /^\/insights\/[^/]+/.test(path) && !/\/README\.md$/.test(path);
         document.body.classList.toggle('page-article', isArticle);
-        document.body.classList.toggle('page-editorial', /^\/case-studies\//.test(path));
+        document.body.classList.toggle('page-editorial', isArticle || /^\/case-studies\//.test(path));
       });
     }
 
