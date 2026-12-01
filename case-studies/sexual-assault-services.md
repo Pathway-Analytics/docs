@@ -5,7 +5,7 @@ image_alt: Case study: Who should pay for sexual assault services? From a four-s
 -->
 
 <div class="cs-rule"><span class="cs-navy"></span><span class="cs-teal"></span><span class="cs-gold"></span></div>
-<p class="cs-tags"><span class="cs-navy">Strategy</span> · <span class="cs-teal">Health Economics</span></p>
+<p class="cs-tags"><span class="cs-navy">Strategy</span> · <span class="cs-teal">Health Economics</span> · <span class="cs-gold">Digital Solutions</span></p>
 
 # Who should pay for sexual assault services?
 
