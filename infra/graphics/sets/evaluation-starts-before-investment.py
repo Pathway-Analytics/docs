@@ -46,9 +46,11 @@ def design():
     # fragmented: four separate segments, one after another
     d += [T(12, 28, 'Fragmented', 13, MUTED, weight='bold'), T(12, 44, 'investment design', 13, MUTED, weight='bold'),
           T(12, 62, 'Decisions made separately', 12, MUTED)]
+    SEGL, SEGG = 105, 34
     for i, s in enumerate(FRAG):
-        x = 186 + 136 * i
-        d += [T(x - 4.5, 30, s, 13, NAVY), L(x, 46, x + 112, 46, MUTED, 1.5), dot(x, 46, MUTED, 4.5)]
+        x = 186 + (SEGL + SEGG) * i
+        d += [T(x - 4.5, 30, s, 13, NAVY), L(x, 46, x + SEGL, 46, MUTED, 1.5), dot(x, 46, MUTED, 4.5),
+              L(x + SEGL, 40, x + SEGL, 52, MUTED, 1.5)]
     d.append(L(12, 86, 708, 86))
     # integrated: three strands converge, then one line to the decision
     d += [T(12, 120, 'Integrated', 13, NAVY, weight='bold'), T(12, 136, 'investment design', 13, NAVY, weight='bold'),
@@ -62,12 +64,12 @@ def design():
             d.append(L(x0, CY, CX, CY, TEAL, 1.75))
         else:
             d.append(P(f'M{x0} {y} L{CX - 34} {y} C{CX - 14} {y} {CX - 8} {CY} {CX} {CY}', TEAL, 1.75))
-    xs = [418, 528, 606]
+    xs = [418, 520, 603]
     d += [L(CX, CY, xs[-1], CY, NAVY, 1.75), dot(xs[0], CY, NAVY, 4.5), dot(xs[1], CY, NAVY, 4.5), focus(xs[2], CY)]
     d += lines_at(xs[0] - 4.5, CY + 26, ['Implementation', 'and learning'], 12, NAVY, 15, weight='bold')
     d += lines_at(xs[1] - 4.5, CY + 26, ['Evaluation'], 12, NAVY, 15, weight='bold')
-    d += lines_at(xs[2] - 6, CY + 26, ['Evidence-informed', 'commissioning', 'decisions'], 12, GOLD_T, 15, weight='bold')
-    d += lines_at(xs[2] - 6, CY + 74, ['Continue, adapt,', 'scale or withdraw'], 12, MUTED, 15)
+    d += lines_at(xs[2] - 4.5, CY + 26, ['Evidence-informed', 'commissioning', 'decisions'], 12, GOLD_T, 15, weight='bold')
+    d += lines_at(xs[2] - 4.5, CY + 74, ['Continue, adapt,', 'scale or withdraw'], 12, MUTED, 15)
     desk = svg(720, 246, F1_TITLE, d)
 
     # phone: fragmented first, then integrated, both running down the page
@@ -196,10 +198,10 @@ KEY3 = [('diff', 'Additionality: the difference can arise at any stage'),
 
 def key3(kind, x, y):
     if kind == 'diff':
-        return [L(x + 8, y - 12, x + 8, y + 2, NAVY, 1.25)]
+        return [L(x + 4.5, y - 12, x + 4.5, y + 2, NAVY, 1.25)]
     if kind == 'cf':
         return [L(x, y - 4, x + 18, y - 4, MUTED, 1.5, '5 4')]
-    return ddot(x + 1, y - 4, x + 17, y - 4, TEAL, 1.5, 4)
+    return ddot(x, y - 4, x + 18, y - 4, TEAL, 1.5, 4)
 
 
 def pathway():
@@ -291,7 +293,7 @@ def cost():
         x += 22 + {'r': 107, 'm': 112, 's': 179}[kind] + 22
     desk = svg(720, 272, F4_TITLE, d)
 
-    X0, S, H = 10, 1.9, 28
+    X0, S, H = 10, 2.1, 28
     m, y = [], 20
     for names, sub, parts, total in ROWS:
         m += [T(6, y, ' '.join(names), 14, NAVY, weight='bold'), T(6, y + 18, sub, 13, MUTED)]
@@ -329,18 +331,18 @@ F5_TITLE = ('The dashboard is only the visible part. Above the surface: decision
 def dashboard():
     d = [T(12, 24, 'Decision support and dashboards', 14, NAVY, weight='bold'),
          T(12, 43, 'Reports, visualisations and interactive scenarios', 12, MUTED),
-         T(520, 52, 'Visible', 12, MUTED, 'end'),
-         L(12, 60, 520, 60, NAVY, 2.5),
-         T(520, 76, 'Underneath', 12, MUTED, 'end'),
+         T(508, 52, 'Visible', 12, MUTED, 'end'),
+         L(12, 60, 508, 60, NAVY, 2.5),
+         T(508, 76, 'Underneath', 12, MUTED, 'end'),
          T(12, 92, 'Analytical infrastructure', 12, MUTED, weight='bold'),
-         L(12, 104, 250, 104, TEAL, 2), L(276, 104, 520, 104, TEAL, 2), L(263, 112, 263, 160, LINE, 1),
+         L(12, 104, 250, 104, TEAL, 2), L(276, 104, 508, 104, TEAL, 2), L(263, 112, 263, 160, LINE, 1),
          T(12, 124, 'Economic and evaluation methods', 13, NAVY, weight='bold'),
          T(276, 124, 'Clinical and pathway logic', 13, NAVY, weight='bold')]
     d += lines_at(12, 142, ['Resource use, costs, additionality', 'and value for money'], 12, MUTED, 15)
     d += lines_at(276, 142, ['Patient journeys, activity and', 'service definitions'], 12, MUTED, 15)
-    d += [L(12, 176, 520, 176), T(12, 196, 'Data integration, validation and governance', 13, NAVY, weight='bold'),
+    d += [L(12, 176, 508, 176), T(12, 196, 'Data integration, validation and governance', 13, NAVY, weight='bold'),
           T(12, 214, 'Linkage, consistent definitions, quality assurance and secure access', 12, MUTED),
-          L(12, 230, 520, 230), T(12, 250, 'Underlying data sources', 13, NAVY, weight='bold'),
+          L(12, 230, 508, 230), T(12, 250, 'Underlying data sources', 13, NAVY, weight='bold'),
           T(12, 268, 'Patient activity, workforce, finance and outcomes', 12, MUTED)]
     d.append(P('M532 104 L540 104 L540 272 L532 272', TEAL, 1.5, '4 4'))
     d += lines_at(554, 124, ['AI can assist across', 'these layers'], 13, NAVY, 16, weight='bold')

@@ -46,12 +46,12 @@
 <line x1="576.5" y1="84" x2="576.5" y2="141" stroke="#14335a" stroke-width="1.25"/>
 <circle cx="576.5" cy="146" r="3.5" fill="#5f6b7a"/>
 <circle cx="576.5" cy="78" r="4.5" fill="#14335a"/>
-<line x1="20" y1="170" x2="20" y2="184" stroke="#14335a" stroke-width="1.25"/>
+<line x1="16.5" y1="170" x2="16.5" y2="184" stroke="#14335a" stroke-width="1.25"/>
 <text x="40" y="182" font-size="12" fill="#14335a">Additionality: the difference can arise at any stage</text>
 <line x1="12" y1="198" x2="30" y2="198" stroke="#5f6b7a" stroke-width="1.5" stroke-dasharray="5 4"/>
 <text x="40" y="202" font-size="12" fill="#5f6b7a">Counterfactual: what would have happened without the intervention</text>
-<line x1="13" y1="218" x2="29" y2="218" stroke="#518386" stroke-width="1.5" stroke-dasharray="3 3"/>
-<path d="M25.4 219.7 L29 218 L25.4 216.3" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16.6 216.3 L13 218 L16.6 219.7" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="12" y1="218" x2="30" y2="218" stroke="#518386" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M26.4 219.7 L30 218 L26.4 216.3" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.6 216.3 L12 218 L15.6 219.7" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="40" y="222" font-size="12" fill="#5f6b7a">People may enter, leave or re-enter at any stage</text>
 </svg>
