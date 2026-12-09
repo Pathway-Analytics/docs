@@ -10,6 +10,9 @@ date: 2026-12-09
 
 *Bella Grant, Pathway Analytics | December 2026 | 21-minute read*
 
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-shift.svg" alt="Evaluation planned late compared with evaluation planned from the start. Planned late: investment approved, procurement and award, service launch, then evaluation commissioned, one step at a time and often by different teams, with baseline and comparator left until the end. Planned from the start: clinical pathways, funding mechanisms and information requirements designed together before award, leading to Gate 1 before award, Gate 2 before launch and Gate 3 before scale.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-shift-mobile.svg" alt="Evaluation planned late compared with evaluation planned from the start. Planned late: investment approved, procurement and award, service launch, then evaluation commissioned, one step at a time and often by different teams, with baseline and comparator left until the end. Planned from the start: clinical pathways, funding mechanisms and information requirements designed together before award, leading to Gate 1 before award, Gate 2 before launch and Gate 3 before scale.">
+
 ## Summary
 
 When we invest in healthcare innovation, it is worth being clear about what we are investing in: a new technology, a different way of delivering care, better patient outcomes, or the chance to learn whether a better approach is possible.

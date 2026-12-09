@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 206" width="720" height="206" role="img" aria-label="Evaluation planned late compared with evaluation planned from the start. Planned late: investment approved, procurement and award, service launch, then evaluation commissioned, one step at a time and often by different teams, with baseline and comparator left until the end. Planned from the start: clinical pathways, funding mechanisms and information requirements designed together before award, leading to Gate 1 before award, Gate 2 before launch and Gate 3 before scale." font-family="Arial, Helvetica, sans-serif">
+<title>Evaluation planned late compared with evaluation planned from the start. Planned late: investment approved, procurement and award, service launch, then evaluation commissioned, one step at a time and often by different teams, with baseline and comparator left until the end. Planned from the start: clinical pathways, funding mechanisms and information requirements designed together before award, leading to Gate 1 before award, Gate 2 before launch and Gate 3 before scale.</title>
+<rect width="720" height="206" fill="#ffffff"/>
+<text x="14" y="22" font-size="13" font-weight="bold" fill="#5f6b7a">Evaluation planned late</text>
+<text x="14" y="40" font-size="12" fill="#5f6b7a">One step at a time</text>
+<text x="386" y="22" font-size="13" font-weight="bold" fill="#14335a">Evaluation planned from the start</text>
+<text x="386" y="40" font-size="12" fill="#5f6b7a">Designed together before award</text>
+<line x1="360" y1="10" x2="360" y2="200" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="20" y1="96" x2="262" y2="96" stroke="#5f6b7a" stroke-width="1.5"/>
+<circle cx="20" cy="96" r="4.5" fill="#5f6b7a"/>
+<text x="15.5" y="120" font-size="12" fill="#14335a">Investment</text>
+<text x="15.5" y="135" font-size="12" fill="#14335a">approved</text>
+<circle cx="104" cy="96" r="4.5" fill="#5f6b7a"/>
+<text x="99.5" y="120" font-size="12" fill="#14335a">Procurement</text>
+<text x="99.5" y="135" font-size="12" fill="#14335a">and award</text>
+<circle cx="188" cy="96" r="4.5" fill="#5f6b7a"/>
+<text x="183.5" y="120" font-size="12" fill="#14335a">Service</text>
+<text x="183.5" y="135" font-size="12" fill="#14335a">launch</text>
+<circle cx="262" cy="96" r="4.5" fill="#5f6b7a"/>
+<text x="257.5" y="120" font-size="12" fill="#14335a">Evaluation</text>
+<text x="257.5" y="135" font-size="12" fill="#14335a">commissioned</text>
+<line x1="14" y1="162" x2="22" y2="162" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="30" y="166" font-size="12" fill="#5f6b7a">Often a different team at each step</text>
+<line x1="14" y1="182" x2="22" y2="182" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="30" y="186" font-size="12" fill="#5f6b7a">Baseline and comparator left until the end</text>
+<line x1="340" y1="96" x2="376" y2="96" stroke="#14335a" stroke-width="1.5"/>
+<path d="M373.7 99.0 L380 96 L373.7 93.0" fill="none" stroke="#14335a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="430" y="60" font-size="12" text-anchor="middle" font-weight="bold" fill="#3f6b6e">Clinical</text>
+<text x="430" y="75" font-size="12" text-anchor="middle" font-weight="bold" fill="#3f6b6e">pathways</text>
+<text x="546" y="60" font-size="12" text-anchor="middle" font-weight="bold" fill="#3f6b6e">Funding</text>
+<text x="546" y="75" font-size="12" text-anchor="middle" font-weight="bold" fill="#3f6b6e">mechanisms</text>
+<text x="662" y="60" font-size="12" text-anchor="middle" font-weight="bold" fill="#3f6b6e">Information</text>
+<text x="662" y="75" font-size="12" text-anchor="middle" font-weight="bold" fill="#3f6b6e">requirements</text>
+<line x1="430" y1="97" x2="430" y2="120" stroke="#518386" stroke-width="1.75"/>
+<circle cx="430" cy="92" r="4.5" fill="#518386"/>
+<line x1="546" y1="97" x2="546" y2="120" stroke="#518386" stroke-width="1.75"/>
+<circle cx="546" cy="92" r="4.5" fill="#518386"/>
+<line x1="662" y1="97" x2="662" y2="120" stroke="#518386" stroke-width="1.75"/>
+<circle cx="662" cy="92" r="4.5" fill="#518386"/>
+<line x1="406" y1="120" x2="662" y2="120" stroke="#518386" stroke-width="1.75"/>
+<line x1="406" y1="120" x2="406" y2="142" stroke="#518386" stroke-width="1.75"/>
+<line x1="413" y1="150" x2="700" y2="150" stroke="#14335a" stroke-width="1.75"/>
+<path d="M698.8 153.5 L706 150 L698.8 146.5" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="406" cy="150" r="6.5" fill="#c9a24a"/>
+<text x="406" y="174" font-size="13" text-anchor="middle" font-weight="bold" fill="#7a5c1a">Gate 1</text>
+<text x="406" y="190" font-size="12" text-anchor="middle" fill="#5f6b7a">Before award</text>
+<circle cx="532" cy="150" r="4.5" fill="#14335a"/>
+<text x="532" y="174" font-size="13" text-anchor="middle" font-weight="bold" fill="#14335a">Gate 2</text>
+<text x="532" y="190" font-size="12" text-anchor="middle" fill="#5f6b7a">Before launch</text>
+<circle cx="658" cy="150" r="4.5" fill="#14335a"/>
+<text x="658" y="174" font-size="13" text-anchor="middle" font-weight="bold" fill="#14335a">Gate 3</text>
+<text x="658" y="190" font-size="12" text-anchor="middle" fill="#5f6b7a">Before scale</text>
+</svg>

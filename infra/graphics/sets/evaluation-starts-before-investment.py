@@ -179,7 +179,85 @@ def evidence_model():
     return desk, svg(360, y - 4, EM_TITLE, m)
 
 
+# ============================================================ 0. opening graphic
+SH_TITLE = ('Evaluation planned late compared with evaluation planned from the start. Planned late: investment '
+            'approved, procurement and award, service launch, then evaluation commissioned, one step at a time and '
+            'often by different teams, with baseline and comparator left until the end. Planned from the start: '
+            'clinical pathways, funding mechanisms and information requirements designed together before award, '
+            'leading to Gate 1 before award, Gate 2 before launch and Gate 3 before scale.')
+LATE = [('Investment', 'approved'), ('Procurement', 'and award'), ('Service', 'launch'), ('Evaluation', 'commissioned')]
+PARTS = [('Clinical', 'pathways'), ('Funding', 'mechanisms'), ('Information', 'requirements')]
+SHIFT_GATES = [('Gate 1', 'Before award'), ('Gate 2', 'Before launch'), ('Gate 3', 'Before scale')]
+LATE_NOTES = ['Often a different team at each step', 'Baseline and comparator left until the end']
+
+
+def shift():
+    # desktop: two panels side by side, the same idea planned late (left) and from the start (right)
+    d = [T(14, 22, 'Evaluation planned late', 13, MUTED, weight='bold'),
+         T(14, 40, 'One step at a time', 12, MUTED),
+         T(386, 22, 'Evaluation planned from the start', 13, NAVY, weight='bold'),
+         T(386, 40, 'Designed together before award', 12, MUTED),
+         L(360, 10, 360, 200)]
+    # left: a straight, inactive line; the steps follow one another
+    LY, lxs = 96, [20, 104, 188, 262]
+    d.append(L(lxs[0], LY, lxs[-1], LY, MUTED, 1.5))
+    for x, (a, b) in zip(lxs, LATE):
+        d += [dot(x, LY, MUTED, 4.5), T(x - 4.5, LY + 24, a, 12, NAVY), T(x - 4.5, LY + 39, b, 12, NAVY)]
+    for j, s in enumerate(LATE_NOTES):
+        d += [L(14, 162 + 20 * j, 22, 162 + 20 * j, MUTED, 1.5), T(30, 166 + 20 * j, s, 12, MUTED)]
+    # the shift
+    d += [L(340, LY, 376, LY, NAVY, 1.5), arrow(380, LY, 0, NAVY, 1.5, 7)]
+    # right: three parts designed together, meeting at Gate 1, then the later gates on one line
+    GY, gxs, pxs, PT = 150, [406, 532, 658], [430, 546, 662], 92
+    for x, (a, b) in zip(pxs, PARTS):
+        d += [T(x, 60, a, 12, TEAL_D, 'middle', 'bold'), T(x, 75, b, 12, TEAL_D, 'middle', 'bold')]
+    BUS = 120   # the three parts join one line, which leads to Gate 1
+    for x in pxs:
+        d += [L(x, PT + 5, x, BUS, TEAL, 1.75), dot(x, PT, TEAL, 4.5)]
+    d += [L(gxs[0], BUS, pxs[-1], BUS, TEAL, 1.75), L(gxs[0], BUS, gxs[0], GY - 8, TEAL, 1.75)]
+    d += [L(gxs[0] + 7, GY, 700, GY, NAVY, 1.75), arrow(706, GY, 0, NAVY), focus(gxs[0], GY)]
+    for i, (x, (g, when)) in enumerate(zip(gxs, SHIFT_GATES)):
+        if i:
+            d.append(dot(x, GY, NAVY, 4.5))
+        d += [T(x, GY + 24, g, 13, GOLD_T if i == 0 else NAVY, 'middle', 'bold'), T(x, GY + 40, when, 12, MUTED, 'middle')]
+    desk = svg(720, 206, SH_TITLE, d)
+
+    # phone: planned late first, then planned from the start
+    X, TX = 18, 38
+    m = [T(6, 20, 'Evaluation planned late', 15, MUTED, weight='bold'), T(6, 40, 'One step at a time', 13, MUTED)]
+    y0 = 66
+    m.append(L(X, y0, X, y0 + 26 * 3, MUTED, 1.5))
+    for i, (a, b) in enumerate(LATE):
+        m += [dot(X, y0 + 26 * i, MUTED, 4.5), T(TX, y0 + 26 * i + 5, f'{a} {b}', 13, NAVY)]
+    y = y0 + 26 * 3 + 32
+    for s in LATE_NOTES:
+        m += [L(8, y - 4, 22, y - 4, MUTED, 1.5), T(TX, y, s, 13, MUTED)]
+        y += 20
+    y += 6
+    m += [L(6, y, 354, y), L(180, y + 8, 180, y + 26, NAVY, 1.5), arrow(180, y + 30, 90, NAVY, 1.5, 7)]
+    y += 56
+    m += [T(6, y, 'Evaluation planned from the start', 15, NAVY, weight='bold'),
+          T(6, y + 20, 'Designed together before award', 13, MUTED)]
+    y += 48
+    top = y - 5
+    for a, b in PARTS:
+        m += [dot(X, y - 5, TEAL, 4.5), T(TX, y, f'{a} {b}', 13, TEAL_D, weight='bold')]
+        y += 24
+    gy = y + 10
+    m.append(L(X, top, X, gy - 7, TEAL, 1.75))
+    m.append(focus(X, gy))
+    m += [T(TX, gy + 5, 'Gate 1: before award', 13, GOLD_T, weight='bold')]
+    y = gy
+    for g, when in SHIFT_GATES[1:]:
+        m.append(L(X, y + 7, X, y + 34, NAVY, 1.75))
+        y += 40
+        m += [dot(X, y, NAVY, 4.5), T(TX, y + 5, f'{g}: {when.lower()}', 13, NAVY, weight='bold')]
+    m += [L(X, y + 5, X, y + 24, NAVY, 1.75), arrow(X, y + 28, 90, NAVY)]
+    return desk, svg(360, y + 40, SH_TITLE, m)
+
+
 GRAPHICS = [
+    (INSIGHTS, 'esbi-shift', shift),
     (INSIGHTS, 'esbi-investment-to-impact', lifecycle),
     (INSIGHTS, 'esbi-evidence-model', evidence_model),
 ]
