@@ -12,6 +12,13 @@ date: 2026-12-09
 
 *Bella Grant, Pathway Analytics | December 2026 | 20-minute read*
 
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">Fragmented and integrated investment design</p>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig1-design.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig1-design-mobile.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
+<figcaption><span class="pa-fig-num">Figure 1.</span> Connecting the decisions that determine what we can learn. Concept only. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
+
 ## Summary
 
 When funders invest in healthcare innovation, they want to know whether it improves patient outcomes, extends access, reduces inequalities, represents value for money and can be sustained at scale.
@@ -25,13 +32,6 @@ Without reliable evidence, promising services may struggle to secure recurrent f
 This paper proposes a more integrated approach to healthcare investment, bringing together strategic appraisal, patient pathways, health economics, procurement, evidence generation and digital infrastructure. It sets out an investment-to-impact framework, three decision gates and practical ways to build evidence requirements into funding agreements.
 
 The aim is better healthcare investment decisions, and better evidence on which to base them.
-
-<figure class="pa-figure">
-<p class="pa-figure-title pa-serif">Fragmented and integrated investment design</p>
-<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig1-design.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
-<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig1-design-mobile.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
-<figcaption><span class="pa-fig-num">Figure 1.</span> Connecting the decisions that determine what we can learn. Concept only. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
-</figure>
 
 ## The gap between ambition and evidence
 
