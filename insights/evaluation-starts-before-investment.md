@@ -10,7 +10,14 @@ date: 2026-12-09
 
 **Why we need to rethink how healthcare innovation is commissioned**
 
-*Bella Grant, Pathway Analytics | December 2026 | 19-minute read*
+*Bella Grant, Pathway Analytics | December 2026 | 20-minute read*
+
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">Fragmented and integrated investment design</p>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig1-design.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig1-design-mobile.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
+<figcaption><span class="pa-fig-num">Figure 1.</span> Connecting the decisions that determine what we can learn. Concept only. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
 
 ## Summary
 
@@ -25,13 +32,6 @@ Without reliable evidence, promising services may struggle to secure recurrent f
 This paper proposes a more integrated approach to healthcare investment, bringing together strategic appraisal, patient pathways, health economics, procurement, evidence generation and digital infrastructure. It sets out an investment-to-impact framework, three decision gates and practical ways to build evidence requirements into funding agreements.
 
 The aim is better healthcare investment decisions, and better evidence on which to base them.
-
-<figure class="pa-figure">
-<p class="pa-figure-title pa-serif">Fragmented and integrated investment design</p>
-<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig1-design.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
-<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig1-design-mobile.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
-<figcaption><span class="pa-fig-num">Figure 1.</span> Connecting the decisions that determine what we can learn. Concept only. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
-</figure>
 
 ## The gap between ambition and evidence
 
@@ -106,6 +106,30 @@ The decision should draw on:
 Possible decisions include scaling the intervention, adapting and retesting it, continuing at its existing level, or withdrawing investment.
 
 The depth of assessment at each gate should reflect the size, maturity and risk of the investment. An exploratory pilot might first need to show feasibility and acceptability. A programme intended for widespread adoption needs stronger comparative evidence and a more developed financing case. This is consistent with the Treasury's Five Case Model and its guidance on proportionate business cases [4, 5].
+
+<div class="pa-example">
+
+<p class="pa-example-label">Illustration: a lighter-touch approach to innovation funding</p>
+
+Consider a small grant to test a community-based falls prevention service for older people. At this stage, the funder's principal interest is whether the service is feasible, acceptable to patients and sufficiently promising to warrant further investment.
+
+Before awarding funding, the funder and delivery team agree a small number of questions:
+
+- Who is the service intended to reach?
+- Can the intended population be recruited and retained?
+- What changes in participants' mobility, confidence and wellbeing can be observed?
+- What staff time and other resources are required to deliver the service?
+- What would justify a larger investment?
+
+Much of the information could be collected through routine service records, a short assessment at entry and completion, and simple resource-use reporting. Existing evidence on falls prevention could inform the original investment case and help interpret the findings.
+
+A full comparative economic evaluation would not necessarily be justified at this stage. The findings would help determine whether a more substantial evaluation, with a suitable comparator, was warranted. Observed improvements alone would not establish that the service caused them.
+
+The additional burden on the delivery organisation could be modest. What matters is that the questions, information requirements and decision criteria are agreed before delivery begins.
+
+*Hypothetical illustration of proportionate investment and evaluation design.*
+
+</div>
 
 Innovation involves uncertainty. Often, uncertainty is the reason for investing in the first place. The question is which uncertainties the investment is meant to resolve, and how much evidence is needed before the next decision.
 
