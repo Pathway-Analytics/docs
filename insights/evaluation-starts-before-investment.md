@@ -117,7 +117,7 @@ It is surprisingly easy to focus on a proposed service without first understandi
 
 <p class="pa-example-label">From practice: moving diabetes care into the community</p>
 
-In 2013 and 2014, Pathway Analytics led the pathway economics work for King's Health Partners' i3-diabetes programme, which was exploring how routine diabetes care could be moved from two teaching hospitals into the community.
+Pathway Analytics led the pathway economics work for King's Health Partners' i3-diabetes programme, which was exploring how routine diabetes care could be moved from two teaching hospitals into the community.
 
 The starting point was the population itself. Diabetes outpatient records alone would have missed patients receiving hospital care through other specialties. We brought together different sources of hospital information, worked with clinicians to map care pathways and built an economic model reflecting different levels of patient need. Clinical and finance teams could then explore changes in service delivery, workforce requirements and the distribution of costs across the system.
 
@@ -191,7 +191,7 @@ Payment systems can also create unintended incentives. Providers quite reasonabl
 
 <p class="pa-example-label">From practice: redesigning sexual health funding</p>
 
-When we began working on sexual health funding reform in 2009, clinicians and commissioners wanted to develop more integrated services. The funding arrangements worked against them.
+When we began working on sexual health funding reform, clinicians and commissioners wanted to develop more integrated services. The funding arrangements worked against them.
 
 Hospital genitourinary medicine services were generally paid through an attendance-based tariff, while contraception and reproductive health services were largely funded through block contracts. The two mechanisms created very different financial incentives, despite considerable overlap in patients' needs.
 
@@ -360,13 +360,13 @@ A successful pilot still needs a viable route to mainstream delivery. The body t
 
 <p class="pa-example-label">From practice: who should pay for sexual assault services?</p>
 
-Between 2012 and 2015, Pathway Analytics led two linked national commissions on the organisation and funding of sexual assault services.
+Pathway Analytics led two linked national commissions on the organisation and funding of sexual assault services.
 
 The pathway crosses many organisational boundaries, including healthcare, policing, criminal justice, local government and the voluntary sector, each with different responsibilities and funding arrangements.
 
 We started by working with stakeholders to agree what good-practice care should look like from the victim's perspective. We then examined the resources needed to deliver that care and proposed a model for sharing funding responsibilities.
 
-One of the most striking findings was that advocacy and talking therapies accounted for more than 70% of the modelled cost of good-practice care, at 2014/15 prices. That mattered for discussions about commissioning responsibilities, given the attention traditionally paid to forensic examination and the services delivered within Sexual Assault Referral Centres.
+One of the most striking findings was that advocacy and talking therapies accounted for more than 70% of the modelled cost of good-practice care. That mattered for discussions about commissioning responsibilities, given the attention traditionally paid to forensic examination and the services delivered within Sexual Assault Referral Centres.
 
 Looking at the whole pathway changed the funding discussion. Instead of starting with existing organisational budgets, the work considered what services were needed, what they would cost and which organisations were responsible for meeting those needs.
 
