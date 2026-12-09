@@ -4,9 +4,16 @@ Analysis and commentary on health economics, commissioning and public health pol
 
 ## Latest
 
-[Evaluation Starts Before Investment](/insights/evaluation-starts-before-investment): why we need to rethink how healthcare innovation is commissioned. December 2026.
-
-[What Is Health Economics For?](/insights/what-is-health-economics-for): beyond efficiency: rethinking health, fairness and the value of public resources. November 2026.
+<ol class="pa-index">
+<li>
+<h2 class="pa-index-title"><a href="/insights/evaluation-starts-before-investment">Evaluation starts before investment</a></h2>
+<p class="pa-index-text">Why we need to rethink how healthcare innovation is commissioned.</p>
+</li>
+<li>
+<h2 class="pa-index-title"><a href="/insights/what-is-health-economics-for">What is health economics for?</a></h2>
+<p class="pa-index-text">Beyond efficiency: rethinking health, fairness and the value of public resources.</p>
+</li>
+</ol>
 
 > [Contact us](mailto:enquiries@pathwayanalytics.com) to discuss any of the topics covered.
 
@@ -21,8 +28,9 @@ Analysis and commentary on health economics, commissioning and public health pol
    date: 2026-11-23
    - ->
    (written here with spaced dashes; use normal comment dashes in the article)
-2. Add a line for it under "Latest" below:
-   [Article title](/insights/my-article-title): one-sentence summary. Month Year.
+2. Add it at the top of the list under "Latest", in the same format as the
+   case study index: an ol.pa-index entry with the title in sentence case and
+   one sentence that does not repeat the title. Newest first.
 3. Add the same link to insights/_sidebar.md
 4. Push to main. The page file, preview tags and search index are generated
    automatically (see infra/gen-pages.mjs). After it is live, paste the URL into
