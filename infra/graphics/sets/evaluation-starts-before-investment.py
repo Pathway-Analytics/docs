@@ -1,8 +1,15 @@
 """Insights article graphics (insights/evaluation-starts-before-investment.md).
 
-Two conceptual figures. Neither shows data. All wording is taken from the
-article: the stage descriptions and outputs, the gate names, and the five
-stages of the pathway-based evidence model.
+Five conceptual figures, drawn from the author's brief and the article text:
+  1. Fragmented and integrated investment design
+  2. From investment to impact: seven stages and three decision gates
+  3. The whole patient pathway and the counterfactual
+  4. What the innovation actually costs: a hypothetical worked example
+  5. The dashboard is only the visible part
+
+Colour has one meaning throughout: navy for the main line and text, teal for
+analytical and implementation processes, gold only for genuine decision points.
+Figure 4 uses the article's own hypothetical figures; nothing else shows data.
 """
 import os
 
@@ -12,55 +19,104 @@ DESIGN_SYSTEM = '1.2'   # drawn with the v1.2 label floors (13px on screen)
 
 INSIGHTS = os.path.join(ROOT, 'assets', 'images', 'insights')
 
-# ============================================================ 1. lifecycle
-LC_TITLE = ('From investment to impact: seven stages and three decision gates. 1 Define: understand patient need, '
-            'inequalities and the underlying system problem; output, an agreed problem statement. 2 Appraise: map '
-            'existing pathways, assess alternatives and examine the investment case; output, an initial investment '
-            'case. 3 Design: develop the intervention, implementation model and evaluation together; output, an '
-            'intervention design and evaluation framework. Gate 1, before award. 4 Embed: agree evidence '
-            'requirements, datasets, resource reporting and governance; output, operational and evidence readiness. '
-            'Gate 2, before launch. 5 Learn and adapt: review delivery, quality, costs and emerging findings with '
-            'partners; output, documented learning and adaptations. 6 Evaluate: assess outcomes, additionality, '
-            'equity and value for money; output, independent evaluation findings. Gate 3, before scale. 7 Decide: '
-            'assess affordability, sustainability and the case for further investment; output, a decision to '
-            'continue, adapt, scale or withdraw. Learning may lead back to earlier stages. Patient involvement, '
-            'partnership working, economic analysis, independent challenge and digital infrastructure run '
-            'throughout.')
 
-# (name lines, description lines, output lines) wrapped for the 85-unit desktop columns
-STAGES = [
-    (['Define'], ['Understand', 'patient need,', 'inequalities', 'and the', 'underlying', 'system', 'problem.'],
-     ['An agreed', 'problem', 'statement']),
-    (['Appraise'], ['Map existing', 'pathways,', 'assess', 'alternatives', 'and examine', 'the investment', 'case.'],
-     ['An initial', 'investment', 'case']),
-    (['Design'], ['Develop the', 'intervention,', 'implementation', 'model and', 'evaluation', 'together.'],
-     ['An intervention', 'design and', 'evaluation', 'framework']),
-    (['Embed'], ['Agree', 'evidence', 'requirements,', 'datasets,', 'resource', 'reporting and', 'governance.'],
-     ['Operational', 'and evidence', 'readiness']),
-    (['Learn and', 'adapt'], ['Review', 'delivery,', 'quality, costs', 'and emerging', 'findings with', 'partners.'],
-     ['Documented', 'learning and', 'adaptations']),
-    (['Evaluate'], ['Assess', 'outcomes,', 'additionality,', 'equity and', 'value for', 'money.'],
-     ['Independent', 'evaluation', 'findings']),
-    (['Decide'], ['Assess', 'affordability,', 'sustainability', 'and the case', 'for further', 'investment.'],
-     ['A decision to', 'continue,', 'adapt, scale or', 'withdraw']),
-]
-# phone wording: the same text, wrapped for one 290-unit column
-PHONE_STAGES = [
-    ('Define', ['Understand patient need, inequalities and the', 'underlying system problem.'],
-     ['an agreed problem statement']),
-    ('Appraise', ['Map existing pathways, assess alternatives and', 'examine the investment case.'],
-     ['an initial investment case']),
-    ('Design', ['Develop the intervention, implementation model', 'and evaluation together.'],
-     ['an intervention design and evaluation', 'framework']),
-    ('Embed', ['Agree evidence requirements, datasets, resource', 'reporting and governance.'],
-     ['operational and evidence readiness']),
-    ('Learn and adapt', ['Review delivery, quality, costs and emerging', 'findings with partners.'],
-     ['documented learning and adaptations']),
-    ('Evaluate', ['Assess outcomes, additionality, equity and value', 'for money.'],
-     ['independent evaluation findings']),
-    ('Decide', ['Assess affordability, sustainability and the case for', 'further investment.'],
-     ['a decision to continue, adapt, scale or', 'withdraw']),
-]
+def lines_at(x, y, items, size=12, fill=MUTED, step=15, anchor='start', weight=None):
+    return [T(x, y + step * j, s, size, fill, anchor, weight) for j, s in enumerate(items)]
+
+
+def ddot(x1, y1, x2, y2, colour=TEAL, sw=1.5, size=5):
+    """A short dashed line with an arrowhead at each end: movement both ways."""
+    import math
+    ang = math.degrees(math.atan2(y2 - y1, x2 - x1))
+    return [L(x1, y1, x2, y2, colour, sw, '3 3'), arrow(x2, y2, ang, colour, sw, size), arrow(x1, y1, ang + 180, colour, sw, size)]
+
+
+# ============================================================ 1. fragmented and integrated design
+F1_TITLE = ('Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and '
+            'evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and '
+            'information requirements designed together before award, then implementation and learning, evaluation, '
+            'and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.')
+FRAG = ['Appraisal', 'Procurement', 'Service delivery', 'Evaluation']
+STRANDS = ['Clinical pathways', 'Funding mechanisms', 'Information requirements']
+STRAND_W = [109, 134, 157]   # widths at 13 bold, Arial metrics
+
+
+def design():
+    d = []
+    # fragmented: four separate segments, one after another
+    d += [T(12, 28, 'Fragmented', 13, MUTED, weight='bold'), T(12, 44, 'investment design', 13, MUTED, weight='bold'),
+          T(12, 62, 'Decisions made separately', 12, MUTED)]
+    for i, s in enumerate(FRAG):
+        x = 186 + 136 * i
+        d += [T(x - 4.5, 30, s, 13, NAVY), L(x, 46, x + 112, 46, MUTED, 1.5), dot(x, 46, MUTED, 4.5)]
+    d.append(L(12, 86, 708, 86))
+    # integrated: three strands converge, then one line to the decision
+    d += [T(12, 120, 'Integrated', 13, NAVY, weight='bold'), T(12, 136, 'investment design', 13, NAVY, weight='bold'),
+          T(12, 154, 'Designed together', 12, MUTED), T(12, 169, 'before award', 12, MUTED)]
+    CX, CY = 400, 150
+    for j, (s, sw) in enumerate(zip(STRANDS, STRAND_W)):
+        y = 118 + 32 * j
+        d.append(T(186, y + 4, s, 13, TEAL_D, weight='bold'))
+        x0 = 186 + sw + 10
+        if j == 1:
+            d.append(L(x0, CY, CX, CY, TEAL, 1.75))
+        else:
+            d.append(P(f'M{x0} {y} L{CX - 34} {y} C{CX - 14} {y} {CX - 8} {CY} {CX} {CY}', TEAL, 1.75))
+    xs = [418, 528, 606]
+    d += [L(CX, CY, xs[-1], CY, NAVY, 1.75), dot(xs[0], CY, NAVY, 4.5), dot(xs[1], CY, NAVY, 4.5), focus(xs[2], CY)]
+    d += lines_at(xs[0] - 4.5, CY + 26, ['Implementation', 'and learning'], 12, NAVY, 15, weight='bold')
+    d += lines_at(xs[1] - 4.5, CY + 26, ['Evaluation'], 12, NAVY, 15, weight='bold')
+    d += lines_at(xs[2] - 6, CY + 26, ['Evidence-informed', 'commissioning', 'decisions'], 12, GOLD_T, 15, weight='bold')
+    d += lines_at(xs[2] - 6, CY + 74, ['Continue, adapt,', 'scale or withdraw'], 12, MUTED, 15)
+    desk = svg(720, 246, F1_TITLE, d)
+
+    # phone: fragmented first, then integrated, both running down the page
+    X, TX = 18, 38
+    m = [T(6, 20, 'Fragmented investment design', 15, MUTED, weight='bold'), T(6, 39, 'Decisions made separately', 13, MUTED)]
+    y = 66
+    for s in FRAG:
+        m += [L(X, y, X, y + 16, MUTED, 1.5), dot(X, y, MUTED, 4.5), T(TX, y + 5, s, 13, NAVY)]
+        y += 30
+    y += 4
+    m.append(L(6, y, 354, y))
+    y += 28
+    m += [T(6, y, 'Integrated investment design', 15, NAVY, weight='bold'), T(6, y + 19, 'Designed together before award', 13, MUTED)]
+    y += 46
+    top = y - 5
+    for s in STRANDS:
+        m += [dot(X, y - 5, TEAL, 4.5), T(TX, y, s, 13, TEAL_D, weight='bold')]
+        y += 24
+    cy = y + 6
+    m += [L(X, top, X, cy, TEAL, 1.75), L(X, cy, X, cy + 92, NAVY, 1.75)]
+    for i, s in enumerate(['Implementation and learning', 'Evaluation']):
+        yy = cy + 24 + 34 * i
+        m += [dot(X, yy, NAVY, 4.5), T(TX, yy + 5, s, 13, NAVY, weight='bold')]
+    yy = cy + 92
+    m += [focus(X, yy), T(TX, yy + 5, 'Evidence-informed commissioning', 13, GOLD_T, weight='bold'),
+          T(TX, yy + 22, 'decisions', 13, GOLD_T, weight='bold'),
+          T(TX, yy + 41, 'Continue, adapt, scale or withdraw', 13, MUTED)]
+    return desk, svg(360, yy + 56, F1_TITLE, m)
+
+
+# ============================================================ 2. lifecycle
+F2_TITLE = ('From investment to impact: seven stages and three decision gates. 1 Define: an agreed problem statement. '
+            '2 Appraise: an initial investment case. 3 Design: an intervention design and evaluation framework. Gate 1, '
+            'before award. 4 Embed: operational and evidence readiness. Gate 2, before launch. 5 Learn and adapt: '
+            'documented learning and adaptations. 6 Evaluate: independent evaluation findings. Gate 3, before scale. '
+            '7 Decide: a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. '
+            'Patient involvement, partnership working, economic analysis, independent challenge and digital '
+            'infrastructure run throughout.')
+STAGES = [(['Define'], ['Agreed problem', 'statement']),
+          (['Appraise'], ['Initial', 'investment case']),
+          (['Design'], ['Intervention', 'design and', 'evaluation', 'framework']),
+          (['Embed'], ['Operational and', 'evidence', 'readiness']),
+          (['Learn and', 'adapt'], ['Documented', 'learning and', 'adaptations']),
+          (['Evaluate'], ['Independent', 'evaluation', 'findings']),
+          (['Decide'], ['Continue, adapt,', 'scale or', 'withdraw'])]
+PHONE_STAGES = [('Define', 'Agreed problem statement'), ('Appraise', 'Initial investment case'),
+                ('Design', 'Intervention design and evaluation framework'), ('Embed', 'Operational and evidence readiness'),
+                ('Learn and adapt', 'Documented learning and adaptations'), ('Evaluate', 'Independent evaluation findings'),
+                ('Decide', 'Continue, adapt, scale or withdraw')]
 GATES = {2: ('Gate 1', 'Before award'), 3: ('Gate 2', 'Before launch'), 5: ('Gate 3', 'Before scale')}
 FOUNDATIONS = ['Patient involvement', 'Partnership working', 'Economic analysis', 'Independent challenge',
                'Digital infrastructure']
@@ -69,195 +125,259 @@ LOOP_LABEL = 'Learning may lead back to earlier stages'
 
 
 def lifecycle():
-    # desktop: one straight line through seven stages; each gate is a gold rule between two stages
     W, w, g, G = 720, 85, 12, 22
     xs, x = [], 12
     for i in range(7):
         xs.append(x)
         x += w + (G if i in GATES else g)
     gate_x = {i: xs[i] + w + G / 2 for i in GATES}
-    Y, NAME, DESC, OUT_L = 70, 96, 134, 250
-    BOTTOM = 318
+    Y, NAME, OUT, BOTTOM = 70, 96, 132, 186
     d = []
     for i, (gname, when) in GATES.items():
         gx = gate_x[i]
         d += [T(gx, 24, gname, 13, GOLD_T, 'middle', 'bold'), T(gx, 40, when, 12, GOLD_T, 'middle'),
               L(gx, 48, gx, BOTTOM, GOLD, 1.75)]
-    d += [L(12, Y, 702, Y, NAVY, 1.75), arrow(708, Y, 0, NAVY)]
-    for i, (x, (names, desc, out)) in enumerate(zip(xs, STAGES)):
-        d.append(dot(x + 4.5, Y, NAVY, 4.5))
-        d.append(T(x, NAME, str(i + 1), 13, TEAL_D, weight='bold'))
+    d += [L(12, Y, 702, Y, TEAL, 1.75), arrow(708, Y, 0, TEAL)]
+    for i, (x, (names, out)) in enumerate(zip(xs, STAGES)):
+        d += [dot(x + 4.5, Y, TEAL, 4.5), T(x, NAME, str(i + 1), 13, TEAL_D, weight='bold')]
         d += [T(x + 12, NAME + 16 * j, s, 13, NAVY, weight='bold') for j, s in enumerate(names)]
-        d += [T(x, DESC + 15 * j, s, 12, MUTED) for j, s in enumerate(desc)]
-        d.append(T(x, OUT_L, 'Output', 12, NAVY, weight='bold'))
-        d += [T(x, OUT_L + 16 + 15 * j, s, 12, NAVY) for j, s in enumerate(out)]
-    # iteration: learning during implementation may lead back to the start
-    lx, rx, ly = xs[0] + 4.5, xs[4] + 4.5, 340
-    d += [P(f'M{rx:g} {BOTTOM + 6} L{rx:g} {ly} L{lx:g} {ly} L{lx:g} {BOTTOM + 10}', TEAL, 1.5, '4 4'),
-          arrow(lx, BOTTOM + 6, -90, TEAL, 1.5, 7),
-          T((lx + rx) / 2, ly + 20, LOOP_LABEL, 12, TEAL_D, 'middle')]
-    # cross-cutting foundations
-    d += [L(12, 378, 708, 378), T(12, 402, 'Running throughout', 12, MUTED, weight='bold')]
+        d += lines_at(x, OUT, out, 12, NAVY, 15)
+    lx, rx, ly = xs[0] + 4.5, xs[4] + 4.5, 206
+    d += [P(f'M{rx:g} {BOTTOM + 4} L{rx:g} {ly} L{lx:g} {ly} L{lx:g} {BOTTOM + 8}', TEAL, 1.5, '4 4'),
+          arrow(lx, BOTTOM + 4, -90, TEAL, 1.5, 7), T((lx + rx) / 2, ly + 20, LOOP_LABEL, 12, TEAL_D, 'middle')]
+    d += [L(12, 246, 708, 246), T(12, 270, 'Running throughout', 12, MUTED, weight='bold')]
     x = 12
     for s, sw in zip(FOUNDATIONS, FOUND_W):
-        d += [dot(x + 4.5, 419.5, TEAL, 4.5), T(x + 14, 424, s, 12, NAVY)]
+        d += [dot(x + 4.5, 287.5, MUTED, 4), T(x + 14, 292, s, 12, NAVY)]
         x += 14 + sw + 18
-    desk = svg(W, 440, LC_TITLE, d)
+    desk = svg(W, 306, F2_TITLE, d)
 
-    # phone: the line runs down the left; gates cross it as gold rules
     X, TX = 18, 38
-    m, y, dots = [], 8, []
-    stage_y = {}
-    for i, (name, desc, out) in enumerate(PHONE_STAGES):
+    m, y, dots, stage_y = [], 8, [], {}
+    for i, (name, out) in enumerate(PHONE_STAGES):
         stage_y[i] = y + 11
         dots.append(y + 11)
-        m += [T(TX, y + 16, f'{i + 1}', 15, TEAL_D, weight='bold'), T(TX + 16, y + 16, name, 15, NAVY, weight='bold')]
-        yy = y + 36
-        for s in desc:
-            m.append(T(TX, yy, s, 13, MUTED))
-            yy += 17
-        for j, s in enumerate(out):
-            if j == 0:
-                m.append(f'<text x="{TX}" y="{yy:g}" font-size="13" fill="{NAVY}"><tspan font-weight="bold">Output:</tspan> {esc(s)}</text>')
-            else:
-                m.append(T(TX, yy, s, 13, NAVY))
-            yy += 17
-        y = yy + 10
+        m += [T(TX, y + 16, f'{i + 1}', 15, TEAL_D, weight='bold'), T(TX + 16, y + 16, name, 15, NAVY, weight='bold'),
+              T(TX, y + 36, out, 13, NAVY)]
+        y += 52
         if i in GATES:
             gname, when = GATES[i]
-            m += [L(6, y + 4, 330, y + 4, GOLD, 1.75),
-                  T(TX, y + 24, f'{gname}: {when.lower()}', 13, GOLD_T, weight='bold')]
-            y += 44
-    end = y - 4
-    m = [L(X, stage_y[0], X, end, NAVY, 1.75), arrow(X, end + 6, 90, NAVY)] + [dot(X, cy, NAVY, 5) for cy in dots] + m
-    # iteration, drawn down the right-hand edge
-    RX = 346
-    m += [P(f'M330 {stage_y[4]:g} L{RX} {stage_y[4]:g} L{RX} {stage_y[0]:g} L334 {stage_y[0]:g}', TEAL, 1.5, '4 4'),
+            m += [L(6, y, 330, y, GOLD, 1.75), T(TX, y + 20, f'{gname}: {when.lower()}', 13, GOLD_T, weight='bold')]
+            y += 36
+    end = y - 6
+    m = [L(X, stage_y[0], X, end, TEAL, 1.75), arrow(X, end + 6, 90, TEAL)] + [dot(X, cy, TEAL, 5) for cy in dots] + m
+    m += [P(f'M330 {stage_y[4]:g} L346 {stage_y[4]:g} L346 {stage_y[0]:g} L334 {stage_y[0]:g}', TEAL, 1.5, '4 4'),
           arrow(330, stage_y[0], 180, TEAL, 1.5, 7)]
-    y = end + 30
+    y = end + 32
     m += [P(f'M8 {y - 4} L30 {y - 4}', TEAL, 1.5, '4 4'), T(TX, y, LOOP_LABEL, 13, TEAL_D)]
     y += 26
     m += [L(6, y, 354, y), T(6, y + 24, 'Running throughout', 13, MUTED, weight='bold')]
     y += 24
     for s in FOUNDATIONS:
         y += 22
-        m += [dot(X, y - 4.5, TEAL, 4.5), T(TX, y, s, 13, NAVY)]
-    return desk, svg(360, y + 14, LC_TITLE, m)
+        m += [dot(X, y - 4.5, MUTED, 4), T(TX, y, s, 13, NAVY)]
+    return desk, svg(360, y + 14, F2_TITLE, m)
 
 
-# ============================================================ 2. evidence model
-EM_TITLE = ('A pathway-based evidence model in five stages. Reach: unique people and priority populations. Engage: '
-            'assessment and eligibility. Link: referral and attendance. Treat: treatment initiation and continuity. '
-            'Outcome: health, access and equity.')
-EVIDENCE = [('Reach', ['Unique people and', 'priority populations'], 'Unique people and priority populations'),
-            ('Engage', ['Assessment and', 'eligibility'], 'Assessment and eligibility'),
-            ('Link', ['Referral and', 'attendance'], 'Referral and attendance'),
-            ('Treat', ['Treatment initiation', 'and continuity'], 'Treatment initiation and continuity'),
-            ('Outcome', ['Health, access and', 'equity'], 'Health, access and equity')]
+# ============================================================ 3. patient pathway
+F3_TITLE = ('The whole patient pathway in five stages: reach, unique people and priority populations; engage, assessment '
+            'and eligibility; link, referral and attendance; treat, treatment initiation and continuity; outcome, '
+            'health, access and equity. Beneath it runs the counterfactual, what would have happened without the '
+            'intervention. The difference can arise at any stage. People may enter, leave or re-enter at any stage.')
+PATH = [('Reach', ['Unique people and', 'priority populations'], 'Unique people and priority populations'),
+        ('Engage', ['Assessment and', 'eligibility'], 'Assessment and eligibility'),
+        ('Link', ['Referral and', 'attendance'], 'Referral and attendance'),
+        ('Treat', ['Treatment initiation', 'and continuity'], 'Treatment initiation and continuity'),
+        ('Outcome', ['Health, access and', 'equity'], 'Health, access and equity')]
+KEY3 = [('diff', 'Additionality: the difference can arise at any stage'),
+        ('cf', 'Counterfactual: what would have happened without the intervention'),
+        ('move', 'People may enter, leave or re-enter at any stage')]
 
 
-def evidence_model():
-    # desktop: five stages on one straight line; the gold dot marks the outcome
-    Y = 30
+def key3(kind, x, y):
+    if kind == 'diff':
+        return [L(x + 8, y - 12, x + 8, y + 2, NAVY, 1.25)]
+    if kind == 'cf':
+        return [L(x, y - 4, x + 18, y - 4, MUTED, 1.5, '5 4')]
+    return ddot(x + 1, y - 4, x + 17, y - 4, TEAL, 1.5, 4)
+
+
+def pathway():
     xs = [12 + 140 * i for i in range(5)]
-    d = [L(12, Y, 702, Y, NAVY, 1.75), arrow(708, Y, 0, NAVY)]
-    for i, (x, (name, lines, _)) in enumerate(zip(xs, EVIDENCE)):
-        last = i == 4
-        d.append(focus(x + 6, Y) if last else dot(x + 4.5, Y, NAVY, 4.5))
-        d.append(T(x, Y + 32, name, 16, GOLD_T if last else NAVY, weight='bold'))
-        d += [T(x, Y + 54 + 16 * j, s, 12.5, MUTED) for j, s in enumerate(lines)]
-    desk = svg(720, 112, EM_TITLE, d)
-
-    X, TX = 18, 38
-    m, dots, y = [], [], 8
-    for i, (name, _, line) in enumerate(EVIDENCE):
-        dots.append((y + 11, i == 4))
-        m += [T(TX, y + 16, name, 16, GOLD_T if i == 4 else NAVY, weight='bold'), T(TX, y + 36, line, 13, MUTED)]
-        y += 58
-    m = [L(X, dots[0][0], X, dots[-1][0], NAVY, 1.75)] + \
-        [focus(X, cy) if last else dot(X, cy, NAVY, 5) for cy, last in dots] + m
-    return desk, svg(360, y - 4, EM_TITLE, m)
-
-
-# ============================================================ 0. opening graphic
-SH_TITLE = ('Evaluation planned late compared with evaluation planned from the start. Planned late: investment '
-            'approved, procurement and award, service launch, then evaluation commissioned, one step at a time and '
-            'often by different teams, with baseline and comparator left until the end. Planned from the start: '
-            'clinical pathways, funding mechanisms and information requirements designed together before award, '
-            'leading to Gate 1 before award, Gate 2 before launch and Gate 3 before scale.')
-LATE = [('Investment', 'approved'), ('Procurement', 'and award'), ('Service', 'launch'), ('Evaluation', 'commissioned')]
-PARTS = [('Clinical', 'pathways'), ('Funding', 'mechanisms'), ('Information', 'requirements')]
-SHIFT_GATES = [('Gate 1', 'Before award'), ('Gate 2', 'Before launch'), ('Gate 3', 'Before scale')]
-LATE_NOTES = ['Often a different team at each step', 'Baseline and comparator left until the end']
-
-
-def shift():
-    # desktop: two panels side by side, the same idea planned late (left) and from the start (right)
-    d = [T(14, 22, 'Evaluation planned late', 13, MUTED, weight='bold'),
-         T(14, 40, 'One step at a time', 12, MUTED),
-         T(386, 22, 'Evaluation planned from the start', 13, NAVY, weight='bold'),
-         T(386, 40, 'Designed together before award', 12, MUTED),
-         L(360, 10, 360, 200)]
-    # left: a straight, inactive line; the steps follow one another
-    LY, lxs = 96, [20, 104, 188, 262]
-    d.append(L(lxs[0], LY, lxs[-1], LY, MUTED, 1.5))
-    for x, (a, b) in zip(lxs, LATE):
-        d += [dot(x, LY, MUTED, 4.5), T(x - 4.5, LY + 24, a, 12, NAVY), T(x - 4.5, LY + 39, b, 12, NAVY)]
-    for j, s in enumerate(LATE_NOTES):
-        d += [L(14, 162 + 20 * j, 22, 162 + 20 * j, MUTED, 1.5), T(30, 166 + 20 * j, s, 12, MUTED)]
-    # the shift
-    d += [L(340, LY, 376, LY, NAVY, 1.5), arrow(380, LY, 0, NAVY, 1.5, 7)]
-    # right: three parts designed together, meeting at Gate 1, then the later gates on one line
-    GY, gxs, pxs, PT = 150, [406, 532, 658], [430, 546, 662], 92
-    for x, (a, b) in zip(pxs, PARTS):
-        d += [T(x, 60, a, 12, TEAL_D, 'middle', 'bold'), T(x, 75, b, 12, TEAL_D, 'middle', 'bold')]
-    BUS = 120   # the three parts join one line, which leads to Gate 1
-    for x in pxs:
-        d += [L(x, PT + 5, x, BUS, TEAL, 1.75), dot(x, PT, TEAL, 4.5)]
-    d += [L(gxs[0], BUS, pxs[-1], BUS, TEAL, 1.75), L(gxs[0], BUS, gxs[0], GY - 8, TEAL, 1.75)]
-    d += [L(gxs[0] + 7, GY, 700, GY, NAVY, 1.75), arrow(706, GY, 0, NAVY), focus(gxs[0], GY)]
-    for i, (x, (g, when)) in enumerate(zip(gxs, SHIFT_GATES)):
-        if i:
-            d.append(dot(x, GY, NAVY, 4.5))
-        d += [T(x, GY + 24, g, 13, GOLD_T if i == 0 else NAVY, 'middle', 'bold'), T(x, GY + 40, when, 12, MUTED, 'middle')]
-    desk = svg(720, 206, SH_TITLE, d)
-
-    # phone: planned late first, then planned from the start
-    X, TX = 18, 38
-    m = [T(6, 20, 'Evaluation planned late', 15, MUTED, weight='bold'), T(6, 40, 'One step at a time', 13, MUTED)]
-    y0 = 66
-    m.append(L(X, y0, X, y0 + 26 * 3, MUTED, 1.5))
-    for i, (a, b) in enumerate(LATE):
-        m += [dot(X, y0 + 26 * i, MUTED, 4.5), T(TX, y0 + 26 * i + 5, f'{a} {b}', 13, NAVY)]
-    y = y0 + 26 * 3 + 32
-    for s in LATE_NOTES:
-        m += [L(8, y - 4, 22, y - 4, MUTED, 1.5), T(TX, y, s, 13, MUTED)]
+    Y, CF = 78, 146
+    d = [L(14, Y, 700, Y, NAVY, 1.75), arrow(706, Y, 0, NAVY), L(14, CF, 700, CF, MUTED, 1.5, '5 4')]
+    for i, (x, (name, lines, _)) in enumerate(zip(xs, PATH)):
+        cx = x + 4.5
+        d += [T(x, 20, name, 15, NAVY, weight='bold')] + lines_at(x, 40, lines, 12, MUTED, 15)
+        d += [L(cx, Y + 6, cx, CF - 5, NAVY, 1.25), dot(cx, CF, MUTED, 3.5), dot(cx, Y, NAVY, 4.5)]
+        if i < 4:
+            d += ddot(cx + 70, Y + 10, cx + 70, Y + 34, TEAL, 1.5, 4)
+    y = 182
+    for kind, s in KEY3:
+        d += key3(kind, 12, y) + [T(40, y, s, 12, NAVY if kind == 'diff' else MUTED)]
         y += 20
-    y += 6
-    m += [L(6, y, 354, y), L(180, y + 8, 180, y + 26, NAVY, 1.5), arrow(180, y + 30, 90, NAVY, 1.5, 7)]
-    y += 56
-    m += [T(6, y, 'Evaluation planned from the start', 15, NAVY, weight='bold'),
-          T(6, y + 20, 'Designed together before award', 13, MUTED)]
-    y += 48
-    top = y - 5
-    for a, b in PARTS:
-        m += [dot(X, y - 5, TEAL, 4.5), T(TX, y, f'{a} {b}', 13, TEAL_D, weight='bold')]
-        y += 24
-    gy = y + 10
-    m.append(L(X, top, X, gy - 7, TEAL, 1.75))
-    m.append(focus(X, gy))
-    m += [T(TX, gy + 5, 'Gate 1: before award', 13, GOLD_T, weight='bold')]
-    y = gy
-    for g, when in SHIFT_GATES[1:]:
-        m.append(L(X, y + 7, X, y + 34, NAVY, 1.75))
-        y += 40
-        m += [dot(X, y, NAVY, 4.5), T(TX, y + 5, f'{g}: {when.lower()}', 13, NAVY, weight='bold')]
-    m += [L(X, y + 5, X, y + 24, NAVY, 1.75), arrow(X, y + 28, 90, NAVY)]
-    return desk, svg(360, y + 40, SH_TITLE, m)
+    desk = svg(720, 232, F3_TITLE, d)
+
+    XC, XP, TX = 10, 28, 46
+    m, ys, y = [], [], 18
+    for i, (name, _, line) in enumerate(PATH):
+        ys.append(y)
+        m += [T(TX, y + 5, name, 15, NAVY, weight='bold'), T(TX, y + 24, line, 13, MUTED)]
+        if i < 4:
+            m += ddot(XP + 6, y + 40, XP + 30, y + 40, TEAL, 1.5, 4)
+        y += 62
+    end = ys[-1]
+    m = [L(XP, ys[0], XP, end + 22, NAVY, 1.75), arrow(XP, end + 28, 90, NAVY),
+         L(XC, ys[0], XC, end + 24, MUTED, 1.5, '5 4')] + \
+        [e for yy in ys for e in (L(XC + 4, yy, XP - 5, yy, NAVY, 1.25), dot(XC, yy, MUTED, 3.5), dot(XP, yy, NAVY, 4.5))] + m
+    y = end + 62
+    m.append(L(6, y - 20, 354, y - 20))
+    for kind, s in [('diff', ['Additionality: the difference can', 'arise at any stage']),
+                    ('cf', ['Counterfactual: what would have', 'happened without the intervention']),
+                    ('move', ['People may enter, leave or', 're-enter at any stage'])]:
+        if kind == 'diff':
+            m.append(L(16, y - 6, 34, y - 6, NAVY, 1.25))
+        else:
+            m += key3(kind, 14, y)
+        m += lines_at(TX, y, s, 13, NAVY if kind == 'diff' else MUTED, 17)
+        y += 44
+    return desk, svg(360, y - 14, F3_TITLE, m)
+
+
+# ============================================================ 4. cost
+F4_TITLE = ('What does the innovation actually cost? A hypothetical worked example in thousands of pounds. Grant '
+            'expenditure, the amount spent from the grant: 100, of which 80 routine expenditure and 20 one-off '
+            'mobilisation. Illustrative economic cost, all resources used: 130, adding 30 of staff resources funded '
+            'elsewhere. Recurrent resource requirement, excluding one-off mobilisation: 110, made up of 80 routine '
+            'expenditure and 30 staff resources funded elsewhere.')
+ROWS = [(['Grant expenditure'], 'Spent from the grant', [('r', 80), ('m', 20)], 100),
+        (['Illustrative economic cost'], 'All resources used', [('r', 80), ('m', 20), ('s', 30)], 130),
+        (['Recurrent resource', 'requirement'], 'Excluding one-off mobilisation', [('r', 80), ('s', 30)], 110)]
+SEG = {'r': ('Routine expenditure', NAVY, WHITE), 'm': ('Mobilisation (one-off)', PANEL, NAVY),
+       's': ('Staff resources funded elsewhere', TEAL_D, WHITE)}
+
+
+def seg(kind, x, y, w, h):
+    _, fill, text = SEG[kind]
+    out = [R(x, y, w, h, fill)]
+    if kind == 'm':
+        out.append(R(x + 0.75, y + 0.75, w - 1.5, h - 1.5, None, MUTED, 1.25, dash='4 3'))
+    return out, text
+
+
+def cost():
+    X0, S, H = 212, 2.9, 30
+    tops = [14, 80, 146]
+    d = []
+    for k in range(0, 141, 20):
+        x = X0 + k * S
+        d += [L(x, 6, x, 190, LINE, 1), T(x, 210, str(k), 12, MUTED, 'middle')]
+    d += [L(X0, 190, X0 + 140 * S, 190, MUTED, 1), T(X0 + 140 * S, 228, '£ thousands', 12, MUTED, 'end')]
+    for top, (names, sub, parts, total) in zip(tops, ROWS):
+        ny = top + 12 if len(names) == 1 else top + 4
+        d += lines_at(198, ny, names, 13, NAVY, 15, 'end', 'bold')
+        d.append(T(198, ny + 15 * len(names) + 2, sub, 12, MUTED, 'end'))
+        x = X0
+        for kind, v in parts:
+            shapes, tcol = seg(kind, x, top, v * S, H)
+            d += shapes + [T(x + v * S / 2, top + 20, f'£{v}k', 13, tcol, 'middle', 'bold')]
+            x += v * S
+        d.append(T(x + 8, top + 20, f'£{total}k', 14, NAVY, weight='bold'))
+    x = 12
+    for kind in ('r', 'm', 's'):
+        name, fill, _ = SEG[kind]
+        shapes, _ = seg(kind, x, 248, 16, 12)
+        d += shapes + [T(x + 22, 259, name, 12, NAVY)]
+        x += 22 + {'r': 107, 'm': 112, 's': 179}[kind] + 22
+    desk = svg(720, 272, F4_TITLE, d)
+
+    X0, S, H = 10, 1.9, 28
+    m, y = [], 20
+    for names, sub, parts, total in ROWS:
+        m += [T(6, y, ' '.join(names), 14, NAVY, weight='bold'), T(6, y + 18, sub, 13, MUTED)]
+        top = y + 28
+        x = X0
+        for kind, v in parts:
+            shapes, tcol = seg(kind, x, top, v * S, H)
+            m += shapes + [T(x + v * S / 2, top + 19, f'£{v}k', 13, tcol, 'middle', 'bold')]
+            x += v * S
+        m.append(T(x + 6, top + 19, f'£{total}k', 14, NAVY, weight='bold'))
+        y = top + H + 34
+    ax = y - 16
+    m.append(L(X0, ax, X0 + 140 * S, ax, MUTED, 1))
+    for k in range(0, 141, 20):
+        m += [L(X0 + k * S, ax, X0 + k * S, ax + 4, MUTED, 1), T(X0 + k * S, ax + 20, str(k), 13, MUTED, 'middle')]
+    m.append(T(X0 + 140 * S, ax + 40, '£ thousands', 13, MUTED, 'end'))
+    y = ax + 66
+    for kind in ('r', 'm', 's'):
+        shapes, _ = seg(kind, 6, y - 11, 16, 12)
+        m += shapes + [T(30, y, SEG[kind][0], 13, NAVY)]
+        y += 22
+    return desk, svg(360, y - 6, F4_TITLE, m)
+
+
+# ============================================================ 5. dashboard
+F5_TITLE = ('The dashboard is only the visible part. Above the surface: decision support and dashboards, with reports, '
+            'visualisations and interactive scenarios. Underneath, the analytical infrastructure: economic and '
+            'evaluation methods (resource use, costs, additionality and value for money) and clinical and pathway '
+            'logic (patient journeys, activity and service definitions), side by side; data integration, validation '
+            'and governance (linkage, consistent definitions, quality assurance and secure access); and the underlying '
+            'data sources (patient activity, workforce, finance and outcomes). AI can assist across these layers: '
+            'extraction, classification, quality checks and analysis.')
+
+
+def dashboard():
+    d = [T(12, 24, 'Decision support and dashboards', 14, NAVY, weight='bold'),
+         T(12, 43, 'Reports, visualisations and interactive scenarios', 12, MUTED),
+         T(520, 52, 'Visible', 12, MUTED, 'end'),
+         L(12, 60, 520, 60, NAVY, 2.5),
+         T(520, 76, 'Underneath', 12, MUTED, 'end'),
+         T(12, 92, 'Analytical infrastructure', 12, MUTED, weight='bold'),
+         L(12, 104, 250, 104, TEAL, 2), L(276, 104, 520, 104, TEAL, 2), L(263, 112, 263, 160, LINE, 1),
+         T(12, 124, 'Economic and evaluation methods', 13, NAVY, weight='bold'),
+         T(276, 124, 'Clinical and pathway logic', 13, NAVY, weight='bold')]
+    d += lines_at(12, 142, ['Resource use, costs, additionality', 'and value for money'], 12, MUTED, 15)
+    d += lines_at(276, 142, ['Patient journeys, activity and', 'service definitions'], 12, MUTED, 15)
+    d += [L(12, 176, 520, 176), T(12, 196, 'Data integration, validation and governance', 13, NAVY, weight='bold'),
+          T(12, 214, 'Linkage, consistent definitions, quality assurance and secure access', 12, MUTED),
+          L(12, 230, 520, 230), T(12, 250, 'Underlying data sources', 13, NAVY, weight='bold'),
+          T(12, 268, 'Patient activity, workforce, finance and outcomes', 12, MUTED)]
+    d.append(P('M532 104 L540 104 L540 272 L532 272', TEAL, 1.5, '4 4'))
+    d += lines_at(554, 124, ['AI can assist across', 'these layers'], 13, NAVY, 16, weight='bold')
+    d += lines_at(554, 162, ['Extraction, classification,', 'quality checks and analysis'], 12, MUTED, 15)
+    desk = svg(720, 284, F5_TITLE, d)
+
+    m = [T(6, 22, 'Decision support and dashboards', 15, NAVY, weight='bold'),
+         T(6, 42, 'Reports, visualisations and interactive', 13, MUTED), T(6, 59, 'scenarios', 13, MUTED),
+         T(354, 72, 'Visible', 13, MUTED, 'end'), L(6, 80, 354, 80, NAVY, 2.5), T(354, 98, 'Underneath', 13, MUTED, 'end')]
+    y, TX = 122, 20
+    blocks = [('Economic and evaluation methods', ['Resource use, costs, additionality and', 'value for money'], True),
+              ('Clinical and pathway logic', ['Patient journeys, activity and service', 'definitions'], True),
+              ('Data integration, validation and', ['Linkage, consistent definitions, quality', 'assurance and secure access'], False),
+              ('Underlying data sources', ['Patient activity, workforce, finance and', 'outcomes'], False)]
+    top = y - 14
+    for i, (h, ls, analytical) in enumerate(blocks):
+        if analytical:
+            m.append(L(TX, y - 18, 200, y - 18, TEAL, 2))
+        m.append(T(TX, y, h, 14, NAVY, weight='bold'))
+        if i == 2:
+            y += 18
+            m.append(T(TX, y, 'governance', 14, NAVY, weight='bold'))
+        m += lines_at(TX, y + 19, ls, 13, MUTED, 17)
+        y += 19 + 17 * len(ls) + 26
+    bottom = y - 30
+    m.append(P(f'M10 {top} L6 {top} L6 {bottom} L10 {bottom}', TEAL, 1.5, '4 4'))
+    y += 4
+    m += [L(6, y - 18, 354, y - 18), P(f'M6 {y - 4} L22 {y - 4}', TEAL, 1.5, '4 4'),
+          T(TX + 10, y, 'AI can assist across these layers', 14, NAVY, weight='bold'),
+          T(TX + 10, y + 19, 'Extraction, classification, quality checks', 13, MUTED), T(TX + 10, y + 36, 'and analysis', 13, MUTED)]
+    return desk, svg(360, y + 50, F5_TITLE, m)
 
 
 GRAPHICS = [
-    (INSIGHTS, 'esbi-shift', shift),
-    (INSIGHTS, 'esbi-investment-to-impact', lifecycle),
-    (INSIGHTS, 'esbi-evidence-model', evidence_model),
+    (INSIGHTS, 'esbi-fig1-design', design),
+    (INSIGHTS, 'esbi-fig2-investment-to-impact', lifecycle),
+    (INSIGHTS, 'esbi-fig3-patient-pathway', pathway),
+    (INSIGHTS, 'esbi-fig4-cost', cost),
+    (INSIGHTS, 'esbi-fig5-dashboard', dashboard),
 ]

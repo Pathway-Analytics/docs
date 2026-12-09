@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 490" width="360" height="490" role="img" aria-label="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw." font-family="Arial, Helvetica, sans-serif">
+<title>Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.</title>
+<rect width="360" height="490" fill="#ffffff"/>
+<text x="6" y="20" font-size="15" font-weight="bold" fill="#5f6b7a">Fragmented investment design</text>
+<text x="6" y="39" font-size="13" fill="#5f6b7a">Decisions made separately</text>
+<line x1="18" y1="66" x2="18" y2="82" stroke="#5f6b7a" stroke-width="1.5"/>
+<circle cx="18" cy="66" r="4.5" fill="#5f6b7a"/>
+<text x="38" y="71" font-size="13" fill="#14335a">Appraisal</text>
+<line x1="18" y1="96" x2="18" y2="112" stroke="#5f6b7a" stroke-width="1.5"/>
+<circle cx="18" cy="96" r="4.5" fill="#5f6b7a"/>
+<text x="38" y="101" font-size="13" fill="#14335a">Procurement</text>
+<line x1="18" y1="126" x2="18" y2="142" stroke="#5f6b7a" stroke-width="1.5"/>
+<circle cx="18" cy="126" r="4.5" fill="#5f6b7a"/>
+<text x="38" y="131" font-size="13" fill="#14335a">Service delivery</text>
+<line x1="18" y1="156" x2="18" y2="172" stroke="#5f6b7a" stroke-width="1.5"/>
+<circle cx="18" cy="156" r="4.5" fill="#5f6b7a"/>
+<text x="38" y="161" font-size="13" fill="#14335a">Evaluation</text>
+<line x1="6" y1="190" x2="354" y2="190" stroke="#e3e6ea" stroke-width="1"/>
+<text x="6" y="218" font-size="15" font-weight="bold" fill="#14335a">Integrated investment design</text>
+<text x="6" y="237" font-size="13" fill="#5f6b7a">Designed together before award</text>
+<circle cx="18" cy="259" r="4.5" fill="#518386"/>
+<text x="38" y="264" font-size="13" font-weight="bold" fill="#3f6b6e">Clinical pathways</text>
+<circle cx="18" cy="283" r="4.5" fill="#518386"/>
+<text x="38" y="288" font-size="13" font-weight="bold" fill="#3f6b6e">Funding mechanisms</text>
+<circle cx="18" cy="307" r="4.5" fill="#518386"/>
+<text x="38" y="312" font-size="13" font-weight="bold" fill="#3f6b6e">Information requirements</text>
+<line x1="18" y1="259" x2="18" y2="342" stroke="#518386" stroke-width="1.75"/>
+<line x1="18" y1="342" x2="18" y2="434" stroke="#14335a" stroke-width="1.75"/>
+<circle cx="18" cy="366" r="4.5" fill="#14335a"/>
+<text x="38" y="371" font-size="13" font-weight="bold" fill="#14335a">Implementation and learning</text>
+<circle cx="18" cy="400" r="4.5" fill="#14335a"/>
+<text x="38" y="405" font-size="13" font-weight="bold" fill="#14335a">Evaluation</text>
+<circle cx="18" cy="434" r="6.5" fill="#c9a24a"/>
+<text x="38" y="439" font-size="13" font-weight="bold" fill="#7a5c1a">Evidence-informed commissioning</text>
+<text x="38" y="456" font-size="13" font-weight="bold" fill="#7a5c1a">decisions</text>
+<text x="38" y="475" font-size="13" fill="#5f6b7a">Continue, adapt, scale or withdraw</text>
+</svg>
