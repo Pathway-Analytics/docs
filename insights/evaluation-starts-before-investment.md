@@ -61,15 +61,8 @@ The framework in Figure 1 brings together seven stages of work and three investm
 
 <figure class="pa-figure">
 <p class="pa-figure-title pa-serif">From investment to impact</p>
-<ol class="pa-steps">
-<li><p class="pa-step-title">Define</p><p class="pa-step-text">Understand patient need, inequalities and the underlying system problem. Output: an agreed problem statement.</p></li>
-<li><p class="pa-step-title">Appraise</p><p class="pa-step-text">Map existing pathways, assess alternatives and examine the investment case. Output: an initial investment case.</p></li>
-<li><p class="pa-step-title">Design</p><p class="pa-step-text">Develop the intervention, implementation model and evaluation together. Output: an intervention design and evaluation framework.</p><p class="pa-step-text"><strong>Gate 1: before award</strong></p></li>
-<li><p class="pa-step-title">Embed</p><p class="pa-step-text">Agree evidence requirements, datasets, resource reporting and governance. Output: operational and evidence readiness.</p><p class="pa-step-text"><strong>Gate 2: before launch</strong></p></li>
-<li><p class="pa-step-title">Learn and adapt</p><p class="pa-step-text">Review delivery, quality, costs and emerging findings with partners. Output: documented learning and adaptations.</p></li>
-<li><p class="pa-step-title">Evaluate</p><p class="pa-step-text">Assess outcomes, additionality, equity and value for money. Output: independent evaluation findings.</p><p class="pa-step-text"><strong>Gate 3: before scale</strong></p></li>
-<li><p class="pa-step-title">Decide</p><p class="pa-step-text">Assess affordability, sustainability and the case for further investment. Output: a decision to continue, adapt, scale or withdraw.</p></li>
-</ol>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-investment-to-impact.svg" alt="From investment to impact: seven stages and three decision gates. 1 Define: understand patient need, inequalities and the underlying system problem; output, an agreed problem statement. 2 Appraise: map existing pathways, assess alternatives and examine the investment case; output, an initial investment case. 3 Design: develop the intervention, implementation model and evaluation together; output, an intervention design and evaluation framework. Gate 1, before award. 4 Embed: agree evidence requirements, datasets, resource reporting and governance; output, operational and evidence readiness. Gate 2, before launch. 5 Learn and adapt: review delivery, quality, costs and emerging findings with partners; output, documented learning and adaptations. 6 Evaluate: assess outcomes, additionality, equity and value for money; output, independent evaluation findings. Gate 3, before scale. 7 Decide: assess affordability, sustainability and the case for further investment; output, a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-investment-to-impact-mobile.svg" alt="From investment to impact: seven stages and three decision gates. 1 Define: understand patient need, inequalities and the underlying system problem; output, an agreed problem statement. 2 Appraise: map existing pathways, assess alternatives and examine the investment case; output, an initial investment case. 3 Design: develop the intervention, implementation model and evaluation together; output, an intervention design and evaluation framework. Gate 1, before award. 4 Embed: agree evidence requirements, datasets, resource reporting and governance; output, operational and evidence readiness. Gate 2, before launch. 5 Learn and adapt: review delivery, quality, costs and emerging findings with partners; output, documented learning and adaptations. 6 Evaluate: assess outcomes, additionality, equity and value for money; output, independent evaluation findings. Gate 3, before scale. 7 Decide: assess affordability, sustainability and the case for further investment; output, a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout.">
 <figcaption><span class="pa-fig-num">Figure 1.</span> A proposed investment-to-impact lifecycle. The stages are iterative. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
 </figure>
 
@@ -149,9 +142,12 @@ Moving care from one setting to another is more complicated than moving a volume
 
 A simple pathway-based evidence model helps identify the information needed to assess an intervention.
 
-| Reach | Engage | Link | Treat | Outcome |
-|---|---|---|---|---|
-| Unique people and priority populations | Assessment and eligibility | Referral and attendance | Treatment initiation and continuity | Health, access and equity |
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">A pathway-based evidence model</p>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-evidence-model.svg" alt="A pathway-based evidence model in five stages. Reach: unique people and priority populations. Engage: assessment and eligibility. Link: referral and attendance. Treat: treatment initiation and continuity. Outcome: health, access and equity.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-evidence-model-mobile.svg" alt="A pathway-based evidence model in five stages. Reach: unique people and priority populations. Engage: assessment and eligibility. Link: referral and attendance. Treat: treatment initiation and continuity. Outcome: health, access and equity.">
+<figcaption><span class="pa-fig-num">Figure 2.</span> Five stages from reaching people to outcomes. A conceptual model: no data are shown. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
 
 Take a hypothetical outreach programme reporting 1,000 contacts, 200 referrals and 100 treatment starts. Before drawing conclusions, we need to know whether the contacts are distinct individuals, whether the treatment starts relate to the people referred, and over what period the activity took place.
 
