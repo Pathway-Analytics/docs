@@ -142,9 +142,17 @@ A central question in evaluating healthcare innovation is additionality: what ha
 
 An increase in activity might be genuinely additional access. It might also be existing patients moving between providers or delivery channels. Both can have value, but they mean different things for investment.
 
-The choice of counterfactual depends on the intervention, the evidence available and the decision in question. Randomised or phased implementation may be possible in some settings. Matched comparison groups, interrupted time-series analysis and other quasi-experimental approaches may be more practical in others. Theory-based evaluation can help explain how an intervention contributed to the changes observed.
+The choice of counterfactual depends on the intervention, the evidence available and the decision in question. The main approaches support different levels of inference.
 
-These approaches support different levels of inference. An uncontrolled before-and-after comparison cannot, on its own, show that the intervention caused the change. The comparator is therefore part of investment design, and leaving it until the end can severely limit what can be learned.
+| Approach | What it can tell you |
+|---|---|
+| Randomised or phased implementation | Whether the change is due to the intervention, by comparing people who receive it with those who do not, or not yet. Possible in some settings |
+| Matched comparison groups | How outcomes compare with similar people or areas without the intervention |
+| Interrupted time-series analysis | Whether an established trend changed when the intervention began |
+| Theory-based evaluation | How the intervention contributed to the changes observed |
+| Uncontrolled before-and-after comparison | Whether things changed. It cannot, on its own, show that the intervention caused the change |
+
+Quasi-experimental approaches, such as matched comparisons and time-series analysis, are often more practical than randomisation. The comparator is therefore part of investment design, and leaving it until the end can severely limit what can be learned.
 
 Equity needs to be considered from the outset too. A modest improvement across the whole population may hide a substantial benefit for a group facing barriers to care. High activity volumes, equally, may say little about whether an intervention is reaching the people whose needs prompted the investment. Patient involvement, clinical insight and qualitative research help to show which is happening.
 
@@ -267,7 +275,15 @@ In public procurement, early market engagement and collaborative specification d
 
 In England, the Provider Selection Regime (PSR), in force since 1 January 2024, governs how specified NHS bodies and local authorities arrange relevant healthcare services. It includes certain local authority public health services, such as sexual and reproductive health and substance use services [7, 8].
 
-The regime provides five provider selection processes. Under three of them, direct award process C, the most suitable provider process and the competitive process, decisions are made against five key criteria: quality and innovation; value; integration, collaboration and service sustainability; improving access, reducing health inequalities and facilitating choice; and social value. Under direct award process C, where its conditions are met, commissioners must also consider whether the existing provider is satisfying its current contract and is likely to satisfy the proposed contract to a sufficient standard, and the proposed arrangements must not be changing considerably, within the meaning of the regulations.
+The regime provides five provider selection processes. Under three of them, direct award process C, the most suitable provider process and the competitive process, decisions are made against five key criteria:
+
+1. quality and innovation
+2. value
+3. integration, collaboration and service sustainability
+4. improving access, reducing health inequalities and facilitating choice
+5. social value.
+
+Under direct award process C, where its conditions are met, commissioners must also consider whether the existing provider is satisfying its current contract and is likely to satisfy the proposed contract to a sufficient standard, and the proposed arrangements must not be changing considerably, within the meaning of the regulations.
 
 Commissioners therefore have good reason, when writing the original service specification, to plan how quality, value, innovation, integration and health inequalities will be evidenced, and who will supply that evidence.
 
@@ -376,11 +392,13 @@ In international healthcare programmes, financing mechanisms, institutional resp
 
 ### Five practical changes funders can make now
 
-1. **Introduce proportionate investment due diligence.** Test need, alternatives, delivery capability, economics, evidence feasibility and the route to financing before making substantial commitments. Where important questions remain, fund further design work first.
-2. **Build evidence requirements into funding agreements.** Agree the questions, the information needed, who is responsible and the resources required. Even relatively modest evidence requirements, agreed before implementation, can substantially improve the quality and usefulness of a subsequent evaluation.
-3. **Plan evaluation alongside implementation.** Involve clinical, economic, evaluation and information specialists early enough to shape the intervention, baseline and comparators.
-4. **Fund learning as well as delivery.** Review, adapt and analyse throughout implementation, while there is still time to influence the investment.
-5. **Involve prospective long-term funders early.** Establish what evidence, resources and arrangements they would need to adopt the innovation into routine care.
+<ol class="pa-steps">
+<li><p class="pa-step-title">Introduce proportionate investment due diligence</p><p class="pa-step-text">Test need, alternatives, delivery capability, economics, evidence feasibility and the route to financing before making substantial commitments. Where important questions remain, fund further design work first.</p></li>
+<li><p class="pa-step-title">Build evidence requirements into funding agreements</p><p class="pa-step-text">Agree the questions, the information needed, who is responsible and the resources required. Even relatively modest evidence requirements, agreed before implementation, can substantially improve the quality and usefulness of a subsequent evaluation.</p></li>
+<li><p class="pa-step-title">Plan evaluation alongside implementation</p><p class="pa-step-text">Involve clinical, economic, evaluation and information specialists early enough to shape the intervention, baseline and comparators.</p></li>
+<li><p class="pa-step-title">Fund learning as well as delivery</p><p class="pa-step-text">Review, adapt and analyse throughout implementation, while there is still time to influence the investment.</p></li>
+<li><p class="pa-step-title">Involve prospective long-term funders early</p><p class="pa-step-text">Establish what evidence, resources and arrangements they would need to adopt the innovation into routine care.</p></li>
+</ol>
 
 These changes can largely be built into existing investment, procurement and programme governance arrangements, scaled to the size, complexity and purpose of the investment.
 
