@@ -4,6 +4,8 @@ Analysis and commentary on health economics, commissioning and public health pol
 
 ## Latest
 
+[Evaluation Starts Before Investment](/insights/evaluation-starts-before-investment): why we need to rethink how healthcare innovation is commissioned. December 2026.
+
 [What Is Health Economics For?](/insights/what-is-health-economics-for): beyond efficiency: rethinking health, fairness and the value of public resources. November 2026.
 
 > [Contact us](mailto:enquiries@pathwayanalytics.com) to discuss any of the topics covered.
