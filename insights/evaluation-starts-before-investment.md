@@ -21,17 +21,13 @@ date: 2026-12-09
 
 ## Summary
 
-When funders invest in healthcare innovation, they want to know whether it improves patient outcomes, extends access, reduces inequalities, represents value for money and can be sustained at scale.
+Funders want to know whether healthcare innovation works. Too often they decide how to find out after the money has been spent. By then there is no baseline, no comparator and no data on what the service really cost.
 
-The foundations for answering these questions are laid long before an evaluation begins. Is the problem properly understood? Is the proposed intervention the right response? What would happen without it? Can the necessary evidence be collected? And if the intervention succeeds, who will pay for it?
+That is expensive. Services that work struggle to secure recurrent funding because they cannot prove it. Services that do not work carry on. And policy does not change without evidence.
 
-Investment appraisal, procurement, clinical service design, information management and evaluation are often handled by different teams. Each may do its work well, yet the pieces do not necessarily fit together.
+This paper argues that evaluation starts before investment. It sets out an investment-to-impact framework with three decision gates, proportionate due diligence before award, and practical ways to write evidence requirements into funding agreements.
 
-Without reliable evidence, promising services may struggle to secure recurrent funding, while less effective approaches may continue to consume resources. Building proportionate health economics and evaluation requirements into the design of an innovation gives funders a stronger basis for deciding what to sustain, adapt or discontinue.
-
-This paper proposes a more integrated approach to healthcare investment, bringing together strategic appraisal, patient pathways, health economics, procurement, evidence generation and digital infrastructure. It sets out an investment-to-impact framework, three decision gates and practical ways to build evidence requirements into funding agreements.
-
-The aim is better healthcare investment decisions, and better evidence on which to base them.
+None of this needs a bigger evaluation budget. It needs better decisions at the start.
 
 ## The gap between ambition and evidence
 
