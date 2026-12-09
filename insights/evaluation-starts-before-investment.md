@@ -23,11 +23,11 @@ date: 2026-12-09
 
 Funders want to know whether healthcare innovation works. Too often they decide how to find out after the money has been spent. By then there is no baseline, no comparator and no data on what the service really cost.
 
-That is expensive. Services that work struggle to secure recurrent funding because they cannot prove it. Services that do not work carry on. And policy does not change without evidence.
+Services that work then struggle to secure recurrent funding because they cannot demonstrate their benefits. Services that do not work carry on. And policy does not change without evidence.
 
-This paper argues that evaluation starts before investment. It sets out an investment-to-impact framework with three decision gates, proportionate due diligence before award, and practical ways to write evidence requirements into funding agreements.
+How a service is designed and funded shapes what can later be learned about it. This paper argues that evaluation therefore starts before investment. It sets out an investment-to-impact framework with three decision gates, proportionate due diligence before award, and practical ways to write evidence requirements into funding agreements.
 
-None of this needs a bigger evaluation budget. It needs better decisions at the start.
+Building evaluation into a pilot from the start saves money. It can be light touch for a small exploratory grant and more robust at later gates. Either way, it avoids paying for evaluations that cannot answer the question, and for services that should have been adapted or stopped.
 
 ## The gap between ambition and evidence
 
