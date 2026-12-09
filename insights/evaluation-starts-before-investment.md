@@ -1,5 +1,7 @@
 <!-- meta
 description: Funders want to know whether healthcare innovation works. Bella Grant argues they should decide how they will find out before they invest.
+image: /assets/images/og/evaluation-starts-before-investment.png
+image_alt: Evaluation starts before investment. Clinical pathways, funding mechanisms and information requirements, designed together before award, converge on evidence-informed decisions.
 author: Bella Grant
 date: 2026-12-09
 -->
@@ -8,26 +10,19 @@ date: 2026-12-09
 
 **Why we need to rethink how healthcare innovation is commissioned**
 
-*Bella Grant, Pathway Analytics | December 2026 | 21-minute read*
+*Bella Grant, Pathway Analytics | December 2026 | 19-minute read*
 
 ## Summary
 
-When we invest in healthcare innovation, it is worth being clear about what we are investing in: a new technology, a different way of delivering care, better patient outcomes, or the chance to learn whether a better approach is possible.
+When funders invest in healthcare innovation, they want to know whether it improves patient outcomes, extends access, reduces inequalities, represents value for money and can be sustained at scale.
 
-These are different propositions, and the difference is not always reflected in the way innovation is appraised, funded, commissioned and evaluated.
+The foundations for answering these questions are laid long before an evaluation begins. Is the problem properly understood? Is the proposed intervention the right response? What would happen without it? Can the necessary evidence be collected? And if the intervention succeeds, who will pay for it?
 
-Funders want to know whether their investments improve access, reduce inequalities, deliver value for money and can be sustained at scale. The answers depend on decisions taken long before an evaluation begins. Is the underlying problem properly understood? Is the proposed innovation the right response? What would happen without it? Can the evidence needed to assess its contribution be collected? And, if it succeeds, who will pay for it?
+Investment appraisal, procurement, clinical service design, information management and evaluation are often handled by different teams. Each may do its work well, yet the pieces do not necessarily fit together.
 
-Since I set up Pathway Analytics in 2009, much of our work has brought together the clinical, economic, strategic and operational sides of healthcare. Across different areas of care, we have seen how much depends on the relationships between patient needs, service delivery, funding arrangements and information systems.
+Without reliable evidence, promising services may struggle to secure recurrent funding, while less effective approaches may continue to consume resources. Building proportionate health economics and evaluation requirements into the design of an innovation gives funders a stronger basis for deciding what to sustain, adapt or discontinue.
 
-This paper looks at how those relationships could be better reflected in healthcare investment decisions. It proposes:
-
-- proportionate due diligence before funding is awarded
-- a seven-stage investment-to-impact framework, governed by three decision gates
-- clinical pathways, funding mechanisms and information requirements designed together
-- evidence requirements built into procurement specifications, grant agreements and implementation plans
-- collaborative working and continuous learning, supported by digital analytical infrastructure
-- early attention to sustainable financing and mainstream commissioning.
+This paper proposes a more integrated approach to healthcare investment, bringing together strategic appraisal, patient pathways, health economics, procurement, evidence generation and digital infrastructure. It sets out an investment-to-impact framework, three decision gates and practical ways to build evidence requirements into funding agreements.
 
 The aim is better healthcare investment decisions, and better evidence on which to base them.
 
@@ -56,9 +51,7 @@ Activity measures become much more useful when they sit within a defined patient
 
 The principles of good investment appraisal and evaluation are already well established. The Treasury's Magenta Book advocates planning evaluation alongside intervention development, and its May 2026 revision includes expanded guidance on value for money evaluation and Test and Learn approaches [1]. The Medical Research Council's framework for complex interventions emphasises context, programme theory, stakeholder involvement and economic considerations [2]. The Green Book sets out the principles of options appraisal and investment assessment [3].
 
-The challenge is putting these principles into practice. Investment appraisal, procurement, clinical service design, information management and evaluation are often the responsibility of different teams. Each can do its work competently, yet the pieces may not fit together.
-
-There is an opportunity to connect these disciplines much earlier, while the investment case, procurement specification, funding agreement and implementation plan are still being developed.
+The challenge is putting these principles into practice. The disciplines involved need to connect much earlier, while the investment case, procurement specification, funding agreement and implementation plan are still being developed.
 
 ## From investment to impact
 
@@ -79,14 +72,7 @@ The seven stages describe the work involved. The three decision gates give funde
 
 **Is the proposed investment justified, and what do we expect to learn from it?**
 
-The decision should draw on:
-
-- patient need and existing provision
-- the proposed intervention and its theory of change
-- alternative approaches and the initial investment case
-- delivery capability and dependencies
-- evaluation questions, evidence feasibility and comparator options
-- the potential route to sustainable financing.
+The decision should draw on the six areas of due diligence set out later in this paper: need and strategic fit, the intervention and its theory of change, delivery capability, economics and investment risk, evidence readiness, and adoption and financing.
 
 The funder can then award funding, commission further design and feasibility work, revise the proposal or decide not to proceed.
 
@@ -123,13 +109,13 @@ The depth of assessment at each gate should reflect the size, maturity and risk 
 
 Innovation involves uncertainty. Often, uncertainty is the reason for investing in the first place. The question is which uncertainties the investment is meant to resolve, and how much evidence is needed before the next decision.
 
-The stages are also iterative. Learning during implementation may lead back to the original problem, challenge the assumptions behind the investment or suggest a different approach.
+Learning during implementation may also lead back to the original problem, challenge the assumptions behind the investment or suggest a different approach.
 
 ## Start with the patient, not the intervention
 
 One of the most useful starting points for healthcare investment is a map of the existing patient pathway. It shows where patients currently access care, where they are lost to follow-up, which organisations are involved, what resources are being used and where the real constraint in the system lies.
 
-It is surprisingly easy to focus on the service we propose to introduce without first understanding the services it will interact with. A new community service might depend on laboratory services, hospital specialists, primary care or voluntary-sector organisations. It might improve access at one stage of the pathway while increasing demand at another. Or it could enable earlier intervention and reduce the need for more complex care. Only the whole pathway shows which.
+It is surprisingly easy to focus on a proposed service without first understanding the services it will interact with. A new community service might depend on laboratory services, hospital specialists, primary care or voluntary-sector organisations. It might improve access at one stage of the pathway while increasing demand at another. Or it could enable earlier intervention and reduce the need for more complex care. Only the whole pathway shows which.
 
 <div class="pa-example">
 
@@ -156,11 +142,9 @@ A simple pathway-based evidence model helps identify the information needed to a
 <figcaption><span class="pa-fig-num">Figure 3.</span> The investment question: what has changed along the pathway, compared with what would otherwise have happened? Additionality can arise at any stage, not only at the outcome. Conceptual pathway: people may enter, leave or re-enter at different stages. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
 </figure>
 
-Take a hypothetical outreach programme reporting 1,000 contacts, 200 referrals and 100 treatment starts. Before drawing conclusions, we need to know whether the contacts are distinct individuals, whether the treatment starts relate to the people referred, and over what period the activity took place.
-
 Each stage of a pathway needs clear definitions and denominators. Where lawful and feasible, longitudinal patient-level linkage can show how patients progress through care, including where they are lost and where more support is needed.
 
-Aggregate data can also be valuable, provided its limits are understood, especially when activity across different organisations cannot be linked to individual patient journeys.
+Aggregate data can also be valuable, provided its limits are understood, especially when activity across organisations cannot be linked to individual patient journeys.
 
 ### What would have happened anyway?
 
@@ -178,11 +162,11 @@ Equity needs to be considered from the outset too. A modest improvement across t
 
 Before founding Pathway Analytics, I worked in corporate finance and strategy consulting. Much of that work involved examining investment propositions, challenging assumptions and assessing the financial and operational implications of strategic change.
 
-One of the most important lessons was the value of challenging the original question. A detailed financial model is of limited use if the assumptions behind the investment are wrong. I believe there is considerable scope to apply this discipline more systematically to healthcare innovation.
+One of the most important lessons was the value of challenging the original question. A detailed financial model is of limited use if the assumptions behind the investment are wrong. There is considerable scope to apply this discipline more systematically to healthcare innovation.
 
 Healthcare investment has a much wider purpose than financial return. Better health, fewer inequalities, patient experience and resilient health systems all matter, and many of the benefits are hard to express in money. The need to understand the proposition, test its assumptions and assess its risks is just as relevant.
 
-We propose six areas of healthcare investment due diligence.
+This paper proposes six areas of healthcare investment due diligence.
 
 | Area | Questions to consider before award |
 |---|---|
@@ -233,21 +217,13 @@ Grant milestones, for example, can include evidence readiness, data quality and 
 
 Procurement specifications and grant agreements connect investment ambitions with the practical realities of delivery. They set out what is being funded, what each organisation is responsible for, how the investment will be governed and what information will be available for future decisions.
 
-Careful design makes a difference in five areas.
+Careful design makes a difference in four areas.
 
-### Aligning delivery and evaluation timetables
+### Planning delivery and evaluation together
 
-Service commissioning and independent evaluation may need to be procured separately. The two processes should still be planned together, especially where the evaluation depends on information collected before implementation begins.
+Service commissioning and independent evaluation may need to be procured separately. The two should still be planned together, especially where the evaluation depends on information collected before implementation begins. Involving evaluation, economic and information specialists early helps define feasible questions, baseline requirements and comparator options, and helps delivery teams understand why particular information is needed.
 
-Involving evaluation, economic and information specialists early can help define feasible questions, identify baseline requirements and assess comparator options. It also helps delivery teams understand why particular information is needed and how it will be used.
-
-### Working with organisations across the pathway
-
-Healthcare outcomes are often recorded outside the organisation delivering an intervention. A community service may need hospital records, laboratory information or data from another provider to assess its contribution.
-
-These dependencies should be recognised in the specification. The organisations holding the information need to be involved, and the feasibility of access and linkage assessed within the relevant information governance arrangements.
-
-A tested data extract gives useful assurance before implementation begins. Where information cannot be obtained, the parties can consider alternative methods and agree which questions the evaluation will be able to answer.
+Outcomes are often recorded outside the organisation delivering an intervention. A community service may need hospital records, laboratory information or data from another provider to assess its contribution. These organisations need to be involved, and access and linkage assessed within the relevant information governance arrangements. A tested data extract gives useful assurance before implementation begins. Where information cannot be obtained, the parties can agree alternative methods and which questions the evaluation will be able to answer.
 
 ### Designing incentives around the purpose of the investment
 
@@ -272,7 +248,7 @@ Different decisions need different economic measures.
 | Incremental cost-effectiveness | How do additional costs compare with additional outcomes? |
 | Budget impact | What financial consequences would adoption have for the organisations involved? |
 
-Consider a hypothetical pilot with £100,000 of grant expenditure and a further £30,000 of staff time funded elsewhere. If those resources are correctly valued and additional to the grant expenditure, the full economic cost cannot be read from the grant accounts. If £20,000 of the expenditure was one-off mobilisation, the recurrent resource requirement is different again.
+Consider a hypothetical pilot with £100,000 of grant expenditure, £20,000 of it one-off mobilisation, and a further £30,000 of staff time funded elsewhere. Neither the full economic cost nor the recurrent resource requirement can be read from the grant accounts (Figure 4).
 
 <figure class="pa-figure">
 <p class="pa-figure-title pa-serif">What does the innovation actually cost?</p>
@@ -283,17 +259,11 @@ Consider a hypothetical pilot with £100,000 of grant expenditure and a further 
 
 An intervention can be cost-effective without being affordable within a particular budget. An efficiency may release clinical capacity without producing a cash saving. These distinctions matter when deciding whether an innovation can be adopted at scale.
 
-### Preparing for sustainable delivery
-
-Funding arrangements should recognise the difference between financing an innovation and financing its routine delivery. Different organisations may be responsible for each. The intervention may also create benefits in one part of the healthcare system while requiring more spending in another.
-
-Involving prospective commissioners and financing partners early helps make sure the evaluation answers the questions they will need answered.
-
 ### A more collaborative approach to procurement
 
 Many of these issues can be addressed by engaging earlier with the people who will deliver, use, evaluate and ultimately commission the service. This matters most for complex healthcare innovations, where the most effective delivery model may not be known when the funder first identifies the problem.
 
-There is merit in specifications that describe the needs to be addressed, the outcomes sought and the uncertainties to be investigated, while leaving room for alternative solutions. Where appropriate, investment can be structured in three phases:
+Specifications can describe the needs to be addressed, the outcomes sought and the uncertainties to be investigated, while leaving room for alternative solutions. Where appropriate, investment can be structured in three phases:
 
 1. Design and feasibility.
 2. Implementation, evidence generation and learning.
@@ -305,33 +275,15 @@ In public procurement, early market engagement and collaborative specification d
 
 ## NHS and local authority commissioning in England
 
-The Provider Selection Regime (PSR), in force since 1 January 2024, governs how specified NHS bodies and local authorities in England arrange relevant healthcare services. It includes certain local authority public health services, such as sexual and reproductive health and substance use services [7, 8].
+In England, the Provider Selection Regime (PSR), in force since 1 January 2024, governs how specified NHS bodies and local authorities arrange relevant healthcare services. It includes certain local authority public health services, such as sexual and reproductive health and substance use services [7, 8].
 
-The regime provides five provider selection processes:
+The regime provides five provider selection processes. Under three of them, direct award process C, the most suitable provider process and the competitive process, decisions are made against five key criteria: quality and innovation; value; integration, collaboration and service sustainability; improving access, reducing health inequalities and facilitating choice; and social value. Under direct award process C, where its conditions are met, commissioners must also consider whether the existing provider is satisfying its current contract and is likely to satisfy the proposed contract to a sufficient standard, and the proposed arrangements must not be changing considerably, within the meaning of the regulations.
 
-- direct award process A
-- direct award process B
-- direct award process C
-- the most suitable provider process
-- the competitive process.
+Commissioners therefore have good reason, when writing the original service specification, to plan how quality, value, innovation, integration and health inequalities will be evidenced, and who will supply that evidence.
 
-Five key criteria apply to direct award process C, the most suitable provider process and the competitive process:
+For relevant procurements outside the PSR, the Procurement Act 2023 provides preliminary market engagement and the competitive flexible procedure, which allow proposed delivery models and evidence requirements to be explored before award, subject to the applicable rules [9, 10].
 
-1. Quality and innovation.
-2. Value.
-3. Integration, collaboration and service sustainability.
-4. Improving access, reducing health inequalities and facilitating choice.
-5. Social value.
-
-Under direct award process C, where its conditions are met, commissioners must consider whether the existing provider is satisfying its current contract and is likely to satisfy the proposed contract to a sufficient standard. The proposed contracting arrangements must also not be changing considerably, within the meaning of the regulations.
-
-So when commissioners develop the original service specification, they have good reason to think about the evidence that will support future provider selection decisions: how quality, value, innovation, integration and health inequalities will be assessed, what routine information, patient experience and independent evaluation can contribute, and which organisations will supply that evidence.
-
-For relevant procurements outside the PSR, the Procurement Act 2023 provides mechanisms including preliminary market engagement and the competitive flexible procedure. These allow the feasibility of proposed delivery models and evidence requirements to be explored before award, subject to the applicable rules [9, 10].
-
-The evaluation may be procured under different arrangements from the healthcare service itself. Planning both as part of the same investment lifecycle helps keep their requirements aligned.
-
-The principles in this paper extend beyond any single procurement regime. How they apply will depend on local legislation, commissioning responsibilities and healthcare financing arrangements. This section discusses commissioning design and is not legal advice.
+How these principles apply will depend on local legislation, commissioning responsibilities and healthcare financing arrangements. This section discusses commissioning design and is not legal advice.
 
 ## Building the evidence infrastructure
 
@@ -373,7 +325,7 @@ Evidence generation is part of the work of delivering an innovation. The investm
 
 ### Learning during implementation
 
-Working across clinical, economic, strategic and information disciplines brings different views of the same problem. Clinicians understand the practicalities of patient care. Delivery teams understand operational constraints. Commissioners understand the wider system and funding responsibilities. Economists examine resource implications, while evaluators and data specialists can judge what the emerging evidence supports.
+Clinicians, delivery teams, commissioners, economists, evaluators and data specialists each see a different part of the same problem.
 
 Bringing these perspectives together regularly during implementation can refine the intervention and reveal opportunities that were not apparent at the design stage. Funding agreements need enough flexibility for this. Changes to delivery should be reviewed and documented, with their rationale and their implications for the evaluation. The 2026 Magenta Book's guidance on Test and Learn is useful context [1].
 
@@ -389,24 +341,24 @@ Delivery organisations should be able to check factual accuracy and respond to f
 
 Much of the analysis needed to understand a healthcare service draws on information from different sources: patient activity, clinical pathways, workforce, costs, funding, outcomes and implementation milestones. These analyses have often been built as separate models, or carried out at particular points in a programme. Digital infrastructure makes it possible to connect them in a shared analytical environment.
 
-That has practical advantages. Teams can review emerging findings throughout implementation, spot changes in activity or resource use, understand differences between delivery settings and explore the implications of alternative approaches. An economic model could use emerging service activity to examine recurrent resource requirements under different scenarios. A pathway analysis could show where more clinical capacity is needed or where patients are failing to progress through care. Both could inform operational and investment decisions.
+Teams can then review emerging findings throughout implementation, spot changes in activity or resource use and explore alternative approaches. An economic model can use emerging activity to examine recurrent resource requirements; a pathway analysis can show where patients are failing to progress through care. Both inform operational and investment decisions.
 
 The dashboard is only the visible part of such a system. Most of its value lies underneath, in data definitions, linkage, validation, economic methods, reproducible calculations and documented assumptions.
 
-Artificial intelligence can support parts of this work, including data extraction, classification, quality checks and the analysis of large volumes of information. It can reduce the time spent preparing information and increase the time available to understand it. It also has limits. AI cannot recover an outcome that was never recorded, reliably reconstruct a missing baseline or turn an unsuitable comparator into evidence of causal impact.
+Artificial intelligence can help with data extraction, classification, quality checks and the analysis of large volumes of information, reducing the time spent preparing information and increasing the time available to understand it. The strength of the conclusions will still depend on the quality of the underlying evidence and the evaluation design.
 
 <figure class="pa-figure">
 <p class="pa-figure-title pa-serif">The dashboard is only the visible part</p>
 <img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig5-dashboard.svg" alt="The dashboard is only the visible part. Above the surface: decision support and dashboards, with reports, visualisations and interactive scenarios. Underneath, the analytical infrastructure: economic and evaluation methods (resource use, costs, additionality and value for money) and clinical and pathway logic (patient journeys, activity and service definitions), side by side; data integration, validation and governance (linkage, consistent definitions, quality assurance and secure access); and the underlying data sources (patient activity, workforce, finance and outcomes). AI can assist across these layers: extraction, classification, quality checks and analysis.">
 <img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig5-dashboard-mobile.svg" alt="The dashboard is only the visible part. Above the surface: decision support and dashboards, with reports, visualisations and interactive scenarios. Underneath, the analytical infrastructure: economic and evaluation methods (resource use, costs, additionality and value for money) and clinical and pathway logic (patient journeys, activity and service definitions), side by side; data integration, validation and governance (linkage, consistent definitions, quality assurance and secure access); and the underlying data sources (patient activity, workforce, finance and outcomes). AI can assist across these layers: extraction, classification, quality checks and analysis.">
-<figcaption><span class="pa-fig-num">Figure 5.</span> AI can assist across the analytical layers, but reliable decision support depends on the underlying evidence and methodology. AI cannot manufacture missing evidence or compensate for an unsuitable evaluation design. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+<figcaption><span class="pa-fig-num">Figure 5.</span> The visible dashboard and the analytical infrastructure beneath it. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
 </figure>
 
-Digital solutions work best when they are developed alongside the clinical, economic and evaluation frameworks they support. Learning and analysis can then become a routine part of healthcare delivery and investment governance.
+Digital solutions work best when developed alongside the clinical, economic and evaluation frameworks they support, so that learning and analysis become a routine part of delivery and investment governance.
 
 ## From pilot to sustainable commissioning
 
-A successful pilot still needs a viable route to mainstream delivery. The body that funds an innovation may have no responsibility for financing it in the longer term, and the organisations that benefit may not be the ones expected to pay. These are strategic and economic questions to examine at the start of an investment.
+A successful pilot still needs a viable route to mainstream delivery. The body that funds an innovation may have no responsibility for financing it in the longer term, and the organisations that benefit may not be the ones expected to pay. The intervention may also create benefits in one part of the system while requiring more spending in another. These are strategic and economic questions to examine at the start of an investment.
 
 <div class="pa-example">
 
@@ -426,15 +378,7 @@ Looking at the whole pathway changed the funding discussion. Instead of starting
 
 </div>
 
-The same principles apply to the future of healthcare innovations. For an intervention with potential for wider adoption, funders and prospective commissioners should explore:
-
-- its relationship with existing patient pathways and services
-- the organisations that would take responsibility for delivery
-- recurrent resource requirements and financing arrangements
-- the distribution of costs and benefits across the system
-- workforce, infrastructure and operational capacity
-- the evidence needed to support adoption
-- the adaptations that might be needed in different settings.
+The same principles apply to healthcare innovations. For an intervention with potential for wider adoption, funders and prospective commissioners should explore how it fits existing pathways, who would deliver and pay for it, how costs and benefits fall across the system, what workforce and infrastructure it needs, what evidence would support adoption and how it might need to adapt in different settings.
 
 A commissioner does not have to commit to recurrent funding before the intervention has been evaluated. Early involvement helps ensure that the evaluation produces evidence relevant to the eventual decision.
 
@@ -442,11 +386,11 @@ In international healthcare programmes, financing mechanisms, institutional resp
 
 ### Five practical changes funders can make now
 
-1. **Introduce proportionate investment due diligence.** Examine patient need, alternative solutions, delivery capability, economics, evidence feasibility and the route to sustainable financing before making substantial commitments. Where important questions remain, consider funding further design and feasibility work.
-2. **Build evidence requirements into funding agreements.** Agree the questions to be answered, the information needed, who is responsible and the resources required to generate the evidence.
-3. **Plan evaluation alongside implementation.** Involve clinical, economic, evaluation and information specialists early enough to influence the design of the intervention, baseline arrangements, comparators and evidence infrastructure.
-4. **Fund learning as well as delivery.** Create opportunities for collaborative review, adaptation and analysis throughout implementation, and use emerging evidence while there is still time to influence the investment.
-5. **Involve prospective long-term funders early.** Understand what it would take for the innovation to become part of routine healthcare, including the evidence, resources and organisational arrangements needed for that transition.
+1. **Introduce proportionate investment due diligence.** Test need, alternatives, delivery capability, economics, evidence feasibility and the route to financing before making substantial commitments. Where important questions remain, fund further design work first.
+2. **Build evidence requirements into funding agreements.** Agree the questions, the information needed, who is responsible and the resources required. Even relatively modest evidence requirements, agreed before implementation, can substantially improve the quality and usefulness of a subsequent evaluation.
+3. **Plan evaluation alongside implementation.** Involve clinical, economic, evaluation and information specialists early enough to shape the intervention, baseline and comparators.
+4. **Fund learning as well as delivery.** Review, adapt and analyse throughout implementation, while there is still time to influence the investment.
+5. **Involve prospective long-term funders early.** Establish what evidence, resources and arrangements they would need to adopt the innovation into routine care.
 
 These changes can largely be built into existing investment, procurement and programme governance arrangements, scaled to the size, complexity and purpose of the investment.
 
@@ -454,9 +398,9 @@ These changes can largely be built into existing investment, procurement and pro
 
 Much of our work at Pathway Analytics has involved bringing together people who started from very different views of the same healthcare problem. Clinical teams, finance directors, commissioners, information specialists and patients each understand different parts of a healthcare system. Bringing those perspectives together can change the understanding of the problem and of the solutions available.
 
-There is a similar opportunity in how healthcare innovation is funded. By connecting investment appraisal, clinical pathways, health economics, procurement, evidence generation and digital infrastructure from the outset, funders can improve both the investments they make and their ability to learn from them.
+There is a similar opportunity in how healthcare innovation is funded. Connecting these disciplines from the outset improves both the investments funders make and their ability to learn from them.
 
-We should keep investing in promising ideas, including those whose benefits have yet to be shown. We should also be ready to adapt those ideas as understanding develops, support their wider adoption where it is justified and redirect resources where other approaches offer better value.
+Funders should keep investing in promising ideas, including those whose benefits have yet to be shown. They should also be ready to adapt those ideas as understanding develops, support their wider adoption where it is justified and redirect resources where other approaches offer better value.
 
 An evaluation should be judged by the decisions it makes possible.
 
