@@ -68,42 +68,14 @@ The framework in Figure 2 brings together seven stages of work and three investm
 
 The seven stages describe the work involved. The three decision gates give funders a point at which to review that work before making further commitments.
 
-### Gate 1: before award
+Each gate asks one question. The answer draws on evidence that should already exist by that point, and leads to a small number of possible decisions (Figure 3). The gates are not additional approval stages. They make sure the evidence needed for each commitment is available when the commitment is made.
 
-**Is the proposed investment justified, and what do we expect to learn from it?**
-
-The decision should draw on the six areas of due diligence set out later in this paper: need and strategic fit, the intervention and its theory of change, delivery capability, economics and investment risk, evidence readiness, and adoption and financing.
-
-The funder can then award funding, commission further design and feasibility work, revise the proposal or decide not to proceed.
-
-### Gate 2: before launch
-
-**Are the arrangements in place to deliver the intervention and generate the evidence required?**
-
-The decision should draw on:
-
-- agreed patient pathways and organisational responsibilities
-- data access, information governance and tested data extracts
-- baseline evidence and comparator arrangements
-- resource-use and financial reporting requirements
-- evaluation responsibilities and independence safeguards.
-
-Where material gaps remain, the parties can close them before launch or reconsider what the intervention and evaluation can reasonably be expected to achieve.
-
-### Gate 3: before scale
-
-**Do the findings and the financing case justify further investment?**
-
-The decision should draw on:
-
-- patient outcomes and reach among priority populations
-- evidence of additionality, where feasible
-- comparative economic findings
-- recurrent resource requirements and budget impact
-- implementation learning and delivery dependencies
-- the position of prospective commissioners and financing partners.
-
-Possible decisions include scaling the intervention, adapting and retesting it, continuing at its existing level, or withdrawing investment.
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">The three decision gates</p>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-gates.svg" alt="The three decision gates. Gate 1, before award: is the proposed investment justified, and what do we expect to learn from it? It draws on need and strategic fit, the intervention and its theory of change, delivery capability, economics and investment risk, evidence readiness, and adoption and financing; the funder can award funding, commission further design and feasibility work, revise the proposal or decide not to proceed. Gate 2, before launch: are the arrangements in place to deliver the intervention and generate the evidence required? It draws on agreed pathways and responsibilities, data access and tested extracts, baseline and comparator arrangements, resource-use and financial reporting, and evaluation responsibilities and independence safeguards; the parties can proceed, close material gaps before launch, or reconsider what can reasonably be achieved. Gate 3, before scale: do the findings and the financing case justify further investment? It draws on outcomes and reach, additionality where feasible, comparative economic findings, recurrent resources and budget impact, implementation learning and the position of prospective commissioners; the options are to scale, adapt and retest, continue at the existing level or withdraw.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-gates-mobile.svg" alt="The three decision gates. Gate 1, before award: is the proposed investment justified, and what do we expect to learn from it? It draws on need and strategic fit, the intervention and its theory of change, delivery capability, economics and investment risk, evidence readiness, and adoption and financing; the funder can award funding, commission further design and feasibility work, revise the proposal or decide not to proceed. Gate 2, before launch: are the arrangements in place to deliver the intervention and generate the evidence required? It draws on agreed pathways and responsibilities, data access and tested extracts, baseline and comparator arrangements, resource-use and financial reporting, and evaluation responsibilities and independence safeguards; the parties can proceed, close material gaps before launch, or reconsider what can reasonably be achieved. Gate 3, before scale: do the findings and the financing case justify further investment? It draws on outcomes and reach, additionality where feasible, comparative economic findings, recurrent resources and budget impact, implementation learning and the position of prospective commissioners; the options are to scale, adapt and retest, continue at the existing level or withdraw.">
+<figcaption><span class="pa-fig-num">Figure 3.</span> Questions, evidence and possible decisions at each gate. Gate 1 draws on the six areas of due diligence described later in this paper. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
 
 The depth of assessment at each gate should reflect the size, maturity and risk of the investment. An exploratory pilot might first need to show feasibility and acceptability. A programme intended for widespread adoption needs stronger comparative evidence and a more developed financing case. This is consistent with the Treasury's Five Case Model and its guidance on proportionate business cases [4, 5].
 
@@ -163,7 +135,7 @@ A simple pathway-based evidence model helps identify the information needed to a
 <p class="pa-figure-title pa-serif">Understanding the whole patient pathway</p>
 <img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig3-patient-pathway.svg" alt="The whole patient pathway in five stages: reach, unique people and priority populations; engage, assessment and eligibility; link, referral and attendance; treat, treatment initiation and continuity; outcome, health, access and equity. Beneath it runs the counterfactual, what would have happened without the intervention. The difference can arise at any stage. People may enter, leave or re-enter at any stage.">
 <img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig3-patient-pathway-mobile.svg" alt="The whole patient pathway in five stages: reach, unique people and priority populations; engage, assessment and eligibility; link, referral and attendance; treat, treatment initiation and continuity; outcome, health, access and equity. Beneath it runs the counterfactual, what would have happened without the intervention. The difference can arise at any stage. People may enter, leave or re-enter at any stage.">
-<figcaption><span class="pa-fig-num">Figure 3.</span> The investment question: what has changed along the pathway, compared with what would otherwise have happened? Additionality can arise at any stage, not only at the outcome. Conceptual pathway: people may enter, leave or re-enter at different stages. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+<figcaption><span class="pa-fig-num">Figure 4.</span> The investment question: what has changed along the pathway, compared with what would otherwise have happened? Additionality can arise at any stage, not only at the outcome. Conceptual pathway: people may enter, leave or re-enter at different stages. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
 </figure>
 
 Each stage of a pathway needs clear definitions and denominators. Where lawful and feasible, longitudinal patient-level linkage can show how patients progress through care, including where they are lost and where more support is needed.
@@ -272,13 +244,13 @@ Different decisions need different economic measures.
 | Incremental cost-effectiveness | How do additional costs compare with additional outcomes? |
 | Budget impact | What financial consequences would adoption have for the organisations involved? |
 
-Consider a hypothetical pilot with £100,000 of grant expenditure, £20,000 of it one-off mobilisation, and a further £30,000 of staff time funded elsewhere. Neither the full economic cost nor the recurrent resource requirement can be read from the grant accounts (Figure 4).
+Consider a hypothetical pilot with £100,000 of grant expenditure, £20,000 of it one-off mobilisation, and a further £30,000 of staff time funded elsewhere. Neither the full economic cost nor the recurrent resource requirement can be read from the grant accounts (Figure 5).
 
 <figure class="pa-figure">
 <p class="pa-figure-title pa-serif">What does the innovation actually cost?</p>
 <img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig4-cost.svg" alt="What does the innovation actually cost? A hypothetical worked example in thousands of pounds. Grant expenditure, the amount spent from the grant: 100, of which 80 routine expenditure and 20 one-off mobilisation. Illustrative economic cost, all resources used: 130, adding 30 of staff resources funded elsewhere. Recurrent resource requirement, excluding one-off mobilisation: 110, made up of 80 routine expenditure and 30 staff resources funded elsewhere.">
 <img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig4-cost-mobile.svg" alt="What does the innovation actually cost? A hypothetical worked example in thousands of pounds. Grant expenditure, the amount spent from the grant: 100, of which 80 routine expenditure and 20 one-off mobilisation. Illustrative economic cost, all resources used: 130, adding 30 of staff resources funded elsewhere. Recurrent resource requirement, excluding one-off mobilisation: 110, made up of 80 routine expenditure and 30 staff resources funded elsewhere.">
-<figcaption><span class="pa-fig-num">Figure 4.</span> Hypothetical worked example, £ thousands. Assumes expenditure reflects economic resource costs, staff resources are correctly valued and continue to be required, and mobilisation is entirely non-recurrent. All figures refer to an equivalent delivery period. These are not actual programme costs or a scale-up forecast. <span class="pa-source">Source: Pathway Analytics illustration of the example in the text.</span></figcaption>
+<figcaption><span class="pa-fig-num">Figure 5.</span> Hypothetical worked example, £ thousands. Assumes expenditure reflects economic resource costs, staff resources are correctly valued and continue to be required, and mobilisation is entirely non-recurrent. All figures refer to an equivalent delivery period. These are not actual programme costs or a scale-up forecast. <span class="pa-source">Source: Pathway Analytics illustration of the example in the text.</span></figcaption>
 </figure>
 
 An intervention can be cost-effective without being affordable within a particular budget. An efficiency may release clinical capacity without producing a cash saving. These distinctions matter when deciding whether an innovation can be adopted at scale.
@@ -375,7 +347,7 @@ Artificial intelligence can help with data extraction, classification, quality c
 <p class="pa-figure-title pa-serif">The dashboard is only the visible part</p>
 <img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig5-dashboard.svg" alt="The dashboard is only the visible part. Above the surface: decision support and dashboards, with reports, visualisations and interactive scenarios. Underneath, the analytical infrastructure: economic and evaluation methods (resource use, costs, additionality and value for money) and clinical and pathway logic (patient journeys, activity and service definitions), side by side; data integration, validation and governance (linkage, consistent definitions, quality assurance and secure access); and the underlying data sources (patient activity, workforce, finance and outcomes). AI can assist across these layers: extraction, classification, quality checks and analysis.">
 <img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig5-dashboard-mobile.svg" alt="The dashboard is only the visible part. Above the surface: decision support and dashboards, with reports, visualisations and interactive scenarios. Underneath, the analytical infrastructure: economic and evaluation methods (resource use, costs, additionality and value for money) and clinical and pathway logic (patient journeys, activity and service definitions), side by side; data integration, validation and governance (linkage, consistent definitions, quality assurance and secure access); and the underlying data sources (patient activity, workforce, finance and outcomes). AI can assist across these layers: extraction, classification, quality checks and analysis.">
-<figcaption><span class="pa-fig-num">Figure 5.</span> The visible dashboard and the analytical infrastructure beneath it. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+<figcaption><span class="pa-fig-num">Figure 6.</span> The visible dashboard and the analytical infrastructure beneath it. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
 </figure>
 
 Digital solutions work best when developed alongside the clinical, economic and evaluation frameworks they support, so that learning and analysis become a routine part of delivery and investment governance.
