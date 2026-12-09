@@ -10,7 +10,7 @@ date: 2026-12-09
 
 **Why we need to rethink how healthcare innovation is commissioned**
 
-*Bella Grant, Pathway Analytics | December 2026 | 21-minute read*
+*Bella Grant, Pathway Analytics | December 2026 | 19-minute read*
 
 ## Summary
 
@@ -20,7 +20,7 @@ The foundations for answering these questions are laid long before an evaluation
 
 Investment appraisal, procurement, clinical service design, information management and evaluation are often handled by different teams. Each may do its work well, yet the pieces do not necessarily fit together.
 
-When evidence is left until the end, patients and funders both pay. A service that works for patients cannot show it, so it struggles to secure recurrent funding. A service that does not work runs on at the funder's expense. Either way, progress stalls, because policy does not change without evidence of success. Building health economics and evaluation measures into the design of a pilot, however light touch, is what produces that evidence.
+Without reliable evidence, promising services may struggle to secure recurrent funding, while less effective approaches may continue to consume resources. Building proportionate health economics and evaluation requirements into the design of an innovation gives funders a stronger basis for deciding what to sustain, adapt or discontinue.
 
 This paper proposes a more integrated approach to healthcare investment, bringing together strategic appraisal, patient pathways, health economics, procurement, evidence generation and digital infrastructure. It sets out an investment-to-impact framework, three decision gates and practical ways to build evidence requirements into funding agreements.
 
@@ -387,7 +387,7 @@ In international healthcare programmes, financing mechanisms, institutional resp
 ### Five practical changes funders can make now
 
 1. **Introduce proportionate investment due diligence.** Test need, alternatives, delivery capability, economics, evidence feasibility and the route to financing before making substantial commitments. Where important questions remain, fund further design work first.
-2. **Build evidence requirements into funding agreements.** Agree the questions, the information needed, who is responsible and the resources required. Light-touch requirements agreed at the start are worth more than a thorough evaluation commissioned at the end.
+2. **Build evidence requirements into funding agreements.** Agree the questions, the information needed, who is responsible and the resources required. Even relatively modest evidence requirements, agreed before implementation, can substantially improve the quality and usefulness of a subsequent evaluation.
 3. **Plan evaluation alongside implementation.** Involve clinical, economic, evaluation and information specialists early enough to shape the intervention, baseline and comparators.
 4. **Fund learning as well as delivery.** Review, adapt and analyse throughout implementation, while there is still time to influence the investment.
 5. **Involve prospective long-term funders early.** Establish what evidence, resources and arrangements they would need to adopt the innovation into routine care.
@@ -400,7 +400,7 @@ Much of our work at Pathway Analytics has involved bringing together people who 
 
 There is a similar opportunity in how healthcare innovation is funded. Connecting these disciplines from the outset improves both the investments funders make and their ability to learn from them.
 
-Funders should keep investing in promising ideas, including those whose benefits have yet to be shown. They should also be ready to adapt those ideas as understanding develops, support their wider adoption where it is justified and redirect resources where other approaches offer better value. Without evidence, patients lose services that work, funders keep paying for services that do not, and policy stands still.
+Funders should keep investing in promising ideas, including those whose benefits have yet to be shown. They should also be ready to adapt those ideas as understanding develops, support their wider adoption where it is justified and redirect resources where other approaches offer better value.
 
 An evaluation should be judged by the decisions it makes possible.
 
