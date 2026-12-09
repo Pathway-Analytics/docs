@@ -15,6 +15,7 @@ window.PA_SEARCH_PATHS = [
   "/healthcare-economics-toolkit/using-the-toolkit",
   "/healthcare-economics-toolkit/value",
   "/insights/",
+  "/insights/evaluation-starts-before-investment",
   "/insights/what-is-health-economics-for",
   "/platform-activity/",
   "/sexual-health-tariff/",
