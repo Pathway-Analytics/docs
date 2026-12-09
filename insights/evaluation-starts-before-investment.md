@@ -31,6 +31,13 @@ This paper looks at how those relationships could be better reflected in healthc
 
 The aim is better healthcare investment decisions, and better evidence on which to base them.
 
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">Fragmented and integrated investment design</p>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig1-design.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig1-design-mobile.svg" alt="Fragmented and integrated investment design. Fragmented: appraisal, procurement, service delivery and evaluation decided separately, one after another. Integrated: clinical pathways, funding mechanisms and information requirements designed together before award, then implementation and learning, evaluation, and evidence-informed commissioning decisions to continue, adapt, scale or withdraw.">
+<figcaption><span class="pa-fig-num">Figure 1.</span> Connecting the decisions that determine what we can learn. Concept only. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
+
 ## The gap between ambition and evidence
 
 Consider an investment intended to improve healthcare access for an underserved population. The funding agreement might specify the number of people to be contacted, appointments to be delivered or referrals to be generated. These are useful measures of activity, but they say little about whether the investment has achieved its wider purpose: whether it reached people who would otherwise have gone without care, whether patients received the treatment they needed, whether it addressed the original inequality or simply created another route into an existing service, and what it cost the wider healthcare system.
@@ -57,20 +64,13 @@ There is an opportunity to connect these disciplines much earlier, while the inv
 
 Healthcare investment is best seen as a continuous process, from the identification of patient need to the decision about whether an intervention should become part of routine care.
 
-The framework in Figure 1 brings together seven stages of work and three investment decisions. It is a proposed approach to governing healthcare innovation, not a prescriptive methodology for every investment.
+The framework in Figure 2 brings together seven stages of work and three investment decisions. It is a proposed approach to governing healthcare innovation, not a prescriptive methodology for every investment.
 
 <figure class="pa-figure">
 <p class="pa-figure-title pa-serif">From investment to impact</p>
-<ol class="pa-steps">
-<li><p class="pa-step-title">Define</p><p class="pa-step-text">Understand patient need, inequalities and the underlying system problem. Output: an agreed problem statement.</p></li>
-<li><p class="pa-step-title">Appraise</p><p class="pa-step-text">Map existing pathways, assess alternatives and examine the investment case. Output: an initial investment case.</p></li>
-<li><p class="pa-step-title">Design</p><p class="pa-step-text">Develop the intervention, implementation model and evaluation together. Output: an intervention design and evaluation framework.</p><p class="pa-step-text"><strong>Gate 1: before award</strong></p></li>
-<li><p class="pa-step-title">Embed</p><p class="pa-step-text">Agree evidence requirements, datasets, resource reporting and governance. Output: operational and evidence readiness.</p><p class="pa-step-text"><strong>Gate 2: before launch</strong></p></li>
-<li><p class="pa-step-title">Learn and adapt</p><p class="pa-step-text">Review delivery, quality, costs and emerging findings with partners. Output: documented learning and adaptations.</p></li>
-<li><p class="pa-step-title">Evaluate</p><p class="pa-step-text">Assess outcomes, additionality, equity and value for money. Output: independent evaluation findings.</p><p class="pa-step-text"><strong>Gate 3: before scale</strong></p></li>
-<li><p class="pa-step-title">Decide</p><p class="pa-step-text">Assess affordability, sustainability and the case for further investment. Output: a decision to continue, adapt, scale or withdraw.</p></li>
-</ol>
-<figcaption><span class="pa-fig-num">Figure 1.</span> A proposed investment-to-impact lifecycle. The stages are iterative. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig2-investment-to-impact.svg" alt="From investment to impact: seven stages and three decision gates. 1 Define: an agreed problem statement. 2 Appraise: an initial investment case. 3 Design: an intervention design and evaluation framework. Gate 1, before award. 4 Embed: operational and evidence readiness. Gate 2, before launch. 5 Learn and adapt: documented learning and adaptations. 6 Evaluate: independent evaluation findings. Gate 3, before scale. 7 Decide: a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig2-investment-to-impact-mobile.svg" alt="From investment to impact: seven stages and three decision gates. 1 Define: an agreed problem statement. 2 Appraise: an initial investment case. 3 Design: an intervention design and evaluation framework. Gate 1, before award. 4 Embed: operational and evidence readiness. Gate 2, before launch. 5 Learn and adapt: documented learning and adaptations. 6 Evaluate: independent evaluation findings. Gate 3, before scale. 7 Decide: a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout.">
+<figcaption><span class="pa-fig-num">Figure 2.</span> A proposed investment-to-impact lifecycle. The stages are iterative. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
 </figure>
 
 The seven stages describe the work involved. The three decision gates give funders a point at which to review that work before making further commitments.
@@ -149,9 +149,12 @@ Moving care from one setting to another is more complicated than moving a volume
 
 A simple pathway-based evidence model helps identify the information needed to assess an intervention.
 
-| Reach | Engage | Link | Treat | Outcome |
-|---|---|---|---|---|
-| Unique people and priority populations | Assessment and eligibility | Referral and attendance | Treatment initiation and continuity | Health, access and equity |
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">Understanding the whole patient pathway</p>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig3-patient-pathway.svg" alt="The whole patient pathway in five stages: reach, unique people and priority populations; engage, assessment and eligibility; link, referral and attendance; treat, treatment initiation and continuity; outcome, health, access and equity. Beneath it runs the counterfactual, what would have happened without the intervention. The difference can arise at any stage. People may enter, leave or re-enter at any stage.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig3-patient-pathway-mobile.svg" alt="The whole patient pathway in five stages: reach, unique people and priority populations; engage, assessment and eligibility; link, referral and attendance; treat, treatment initiation and continuity; outcome, health, access and equity. Beneath it runs the counterfactual, what would have happened without the intervention. The difference can arise at any stage. People may enter, leave or re-enter at any stage.">
+<figcaption><span class="pa-fig-num">Figure 3.</span> The investment question: what has changed along the pathway, compared with what would otherwise have happened? Additionality can arise at any stage, not only at the outcome. Conceptual pathway: people may enter, leave or re-enter at different stages. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
 
 Take a hypothetical outreach programme reporting 1,000 contacts, 200 referrals and 100 treatment starts. Before drawing conclusions, we need to know whether the contacts are distinct individuals, whether the treatment starts relate to the people referred, and over what period the activity took place.
 
@@ -271,6 +274,13 @@ Different decisions need different economic measures.
 
 Consider a hypothetical pilot with £100,000 of grant expenditure and a further £30,000 of staff time funded elsewhere. If those resources are correctly valued and additional to the grant expenditure, the full economic cost cannot be read from the grant accounts. If £20,000 of the expenditure was one-off mobilisation, the recurrent resource requirement is different again.
 
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">What does the innovation actually cost?</p>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig4-cost.svg" alt="What does the innovation actually cost? A hypothetical worked example in thousands of pounds. Grant expenditure, the amount spent from the grant: 100, of which 80 routine expenditure and 20 one-off mobilisation. Illustrative economic cost, all resources used: 130, adding 30 of staff resources funded elsewhere. Recurrent resource requirement, excluding one-off mobilisation: 110, made up of 80 routine expenditure and 30 staff resources funded elsewhere.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig4-cost-mobile.svg" alt="What does the innovation actually cost? A hypothetical worked example in thousands of pounds. Grant expenditure, the amount spent from the grant: 100, of which 80 routine expenditure and 20 one-off mobilisation. Illustrative economic cost, all resources used: 130, adding 30 of staff resources funded elsewhere. Recurrent resource requirement, excluding one-off mobilisation: 110, made up of 80 routine expenditure and 30 staff resources funded elsewhere.">
+<figcaption><span class="pa-fig-num">Figure 4.</span> Hypothetical worked example, £ thousands. Assumes expenditure reflects economic resource costs, staff resources are correctly valued and continue to be required, and mobilisation is entirely non-recurrent. All figures refer to an equivalent delivery period. These are not actual programme costs or a scale-up forecast. <span class="pa-source">Source: Pathway Analytics illustration of the example in the text.</span></figcaption>
+</figure>
+
 An intervention can be cost-effective without being affordable within a particular budget. An efficiency may release clinical capacity without producing a cash saving. These distinctions matter when deciding whether an innovation can be adopted at scale.
 
 ### Preparing for sustainable delivery
@@ -384,6 +394,13 @@ That has practical advantages. Teams can review emerging findings throughout imp
 The dashboard is only the visible part of such a system. Most of its value lies underneath, in data definitions, linkage, validation, economic methods, reproducible calculations and documented assumptions.
 
 Artificial intelligence can support parts of this work, including data extraction, classification, quality checks and the analysis of large volumes of information. It can reduce the time spent preparing information and increase the time available to understand it. It also has limits. AI cannot recover an outcome that was never recorded, reliably reconstruct a missing baseline or turn an unsuitable comparator into evidence of causal impact.
+
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">The dashboard is only the visible part</p>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/esbi-fig5-dashboard.svg" alt="The dashboard is only the visible part. Above the surface: decision support and dashboards, with reports, visualisations and interactive scenarios. Underneath, the analytical infrastructure: economic and evaluation methods (resource use, costs, additionality and value for money) and clinical and pathway logic (patient journeys, activity and service definitions), side by side; data integration, validation and governance (linkage, consistent definitions, quality assurance and secure access); and the underlying data sources (patient activity, workforce, finance and outcomes). AI can assist across these layers: extraction, classification, quality checks and analysis.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/esbi-fig5-dashboard-mobile.svg" alt="The dashboard is only the visible part. Above the surface: decision support and dashboards, with reports, visualisations and interactive scenarios. Underneath, the analytical infrastructure: economic and evaluation methods (resource use, costs, additionality and value for money) and clinical and pathway logic (patient journeys, activity and service definitions), side by side; data integration, validation and governance (linkage, consistent definitions, quality assurance and secure access); and the underlying data sources (patient activity, workforce, finance and outcomes). AI can assist across these layers: extraction, classification, quality checks and analysis.">
+<figcaption><span class="pa-fig-num">Figure 5.</span> AI can assist across the analytical layers, but reliable decision support depends on the underlying evidence and methodology. AI cannot manufacture missing evidence or compensate for an unsuitable evaluation design. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
 
 Digital solutions work best when they are developed alongside the clinical, economic and evaluation frameworks they support. Learning and analysis can then become a routine part of healthcare delivery and investment governance.
 

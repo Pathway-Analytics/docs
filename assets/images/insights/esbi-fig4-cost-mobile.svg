@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" width="360" height="400" role="img" aria-label="What does the innovation actually cost? A hypothetical worked example in thousands of pounds. Grant expenditure, the amount spent from the grant: 100, of which 80 routine expenditure and 20 one-off mobilisation. Illustrative economic cost, all resources used: 130, adding 30 of staff resources funded elsewhere. Recurrent resource requirement, excluding one-off mobilisation: 110, made up of 80 routine expenditure and 30 staff resources funded elsewhere." font-family="Arial, Helvetica, sans-serif">
+<title>What does the innovation actually cost? A hypothetical worked example in thousands of pounds. Grant expenditure, the amount spent from the grant: 100, of which 80 routine expenditure and 20 one-off mobilisation. Illustrative economic cost, all resources used: 130, adding 30 of staff resources funded elsewhere. Recurrent resource requirement, excluding one-off mobilisation: 110, made up of 80 routine expenditure and 30 staff resources funded elsewhere.</title>
+<rect width="360" height="400" fill="#ffffff"/>
+<text x="6" y="20" font-size="14" font-weight="bold" fill="#14335a">Grant expenditure</text>
+<text x="6" y="38" font-size="13" fill="#5f6b7a">Spent from the grant</text>
+<rect x="10" y="48" width="168" height="28" fill="#14335a"/>
+<text x="94" y="67" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">£80k</text>
+<rect x="178" y="48" width="42" height="28" fill="#f4f6f8"/>
+<rect x="178.75" y="48.75" width="40.5" height="26.5" fill="none" stroke="#5f6b7a" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="199" y="67" font-size="13" text-anchor="middle" font-weight="bold" fill="#14335a">£20k</text>
+<text x="226" y="67" font-size="14" font-weight="bold" fill="#14335a">£100k</text>
+<text x="6" y="110" font-size="14" font-weight="bold" fill="#14335a">Illustrative economic cost</text>
+<text x="6" y="128" font-size="13" fill="#5f6b7a">All resources used</text>
+<rect x="10" y="138" width="168" height="28" fill="#14335a"/>
+<text x="94" y="157" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">£80k</text>
+<rect x="178" y="138" width="42" height="28" fill="#f4f6f8"/>
+<rect x="178.75" y="138.75" width="40.5" height="26.5" fill="none" stroke="#5f6b7a" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="199" y="157" font-size="13" text-anchor="middle" font-weight="bold" fill="#14335a">£20k</text>
+<rect x="220" y="138" width="63" height="28" fill="#3f6b6e"/>
+<text x="251.5" y="157" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">£30k</text>
+<text x="289" y="157" font-size="14" font-weight="bold" fill="#14335a">£130k</text>
+<text x="6" y="200" font-size="14" font-weight="bold" fill="#14335a">Recurrent resource requirement</text>
+<text x="6" y="218" font-size="13" fill="#5f6b7a">Excluding one-off mobilisation</text>
+<rect x="10" y="228" width="168" height="28" fill="#14335a"/>
+<text x="94" y="247" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">£80k</text>
+<rect x="178" y="228" width="63" height="28" fill="#3f6b6e"/>
+<text x="209.5" y="247" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">£30k</text>
+<text x="247" y="247" font-size="14" font-weight="bold" fill="#14335a">£110k</text>
+<line x1="10" y1="274" x2="304" y2="274" stroke="#5f6b7a" stroke-width="1"/>
+<line x1="10" y1="274" x2="10" y2="278" stroke="#5f6b7a" stroke-width="1"/>
+<text x="10" y="294" font-size="13" text-anchor="middle" fill="#5f6b7a">0</text>
+<line x1="52" y1="274" x2="52" y2="278" stroke="#5f6b7a" stroke-width="1"/>
+<text x="52" y="294" font-size="13" text-anchor="middle" fill="#5f6b7a">20</text>
+<line x1="94" y1="274" x2="94" y2="278" stroke="#5f6b7a" stroke-width="1"/>
+<text x="94" y="294" font-size="13" text-anchor="middle" fill="#5f6b7a">40</text>
+<line x1="136" y1="274" x2="136" y2="278" stroke="#5f6b7a" stroke-width="1"/>
+<text x="136" y="294" font-size="13" text-anchor="middle" fill="#5f6b7a">60</text>
+<line x1="178" y1="274" x2="178" y2="278" stroke="#5f6b7a" stroke-width="1"/>
+<text x="178" y="294" font-size="13" text-anchor="middle" fill="#5f6b7a">80</text>
+<line x1="220" y1="274" x2="220" y2="278" stroke="#5f6b7a" stroke-width="1"/>
+<text x="220" y="294" font-size="13" text-anchor="middle" fill="#5f6b7a">100</text>
+<line x1="262" y1="274" x2="262" y2="278" stroke="#5f6b7a" stroke-width="1"/>
+<text x="262" y="294" font-size="13" text-anchor="middle" fill="#5f6b7a">120</text>
+<line x1="304" y1="274" x2="304" y2="278" stroke="#5f6b7a" stroke-width="1"/>
+<text x="304" y="294" font-size="13" text-anchor="middle" fill="#5f6b7a">140</text>
+<text x="304" y="314" font-size="13" text-anchor="end" fill="#5f6b7a">£ thousands</text>
+<rect x="6" y="329" width="16" height="12" fill="#14335a"/>
+<text x="30" y="340" font-size="13" fill="#14335a">Routine expenditure</text>
+<rect x="6" y="351" width="16" height="12" fill="#f4f6f8"/>
+<rect x="6.75" y="351.75" width="14.5" height="10.5" fill="none" stroke="#5f6b7a" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="30" y="362" font-size="13" fill="#14335a">Mobilisation (one-off)</text>
+<rect x="6" y="373" width="16" height="12" fill="#3f6b6e"/>
+<text x="30" y="384" font-size="13" fill="#14335a">Staff resources funded elsewhere</text>
+</svg>

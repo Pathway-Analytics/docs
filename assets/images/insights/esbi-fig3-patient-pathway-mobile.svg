@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 446" width="360" height="446" role="img" aria-label="The whole patient pathway in five stages: reach, unique people and priority populations; engage, assessment and eligibility; link, referral and attendance; treat, treatment initiation and continuity; outcome, health, access and equity. Beneath it runs the counterfactual, what would have happened without the intervention. The difference can arise at any stage. People may enter, leave or re-enter at any stage." font-family="Arial, Helvetica, sans-serif">
+<title>The whole patient pathway in five stages: reach, unique people and priority populations; engage, assessment and eligibility; link, referral and attendance; treat, treatment initiation and continuity; outcome, health, access and equity. Beneath it runs the counterfactual, what would have happened without the intervention. The difference can arise at any stage. People may enter, leave or re-enter at any stage.</title>
+<rect width="360" height="446" fill="#ffffff"/>
+<line x1="28" y1="18" x2="28" y2="288" stroke="#14335a" stroke-width="1.75"/>
+<path d="M24.5 286.8 L28 294 L31.5 286.8" fill="none" stroke="#14335a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="10" y1="18" x2="10" y2="290" stroke="#5f6b7a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="14" y1="18" x2="23" y2="18" stroke="#14335a" stroke-width="1.25"/>
+<circle cx="10" cy="18" r="3.5" fill="#5f6b7a"/>
+<circle cx="28" cy="18" r="4.5" fill="#14335a"/>
+<line x1="14" y1="80" x2="23" y2="80" stroke="#14335a" stroke-width="1.25"/>
+<circle cx="10" cy="80" r="3.5" fill="#5f6b7a"/>
+<circle cx="28" cy="80" r="4.5" fill="#14335a"/>
+<line x1="14" y1="142" x2="23" y2="142" stroke="#14335a" stroke-width="1.25"/>
+<circle cx="10" cy="142" r="3.5" fill="#5f6b7a"/>
+<circle cx="28" cy="142" r="4.5" fill="#14335a"/>
+<line x1="14" y1="204" x2="23" y2="204" stroke="#14335a" stroke-width="1.25"/>
+<circle cx="10" cy="204" r="3.5" fill="#5f6b7a"/>
+<circle cx="28" cy="204" r="4.5" fill="#14335a"/>
+<line x1="14" y1="266" x2="23" y2="266" stroke="#14335a" stroke-width="1.25"/>
+<circle cx="10" cy="266" r="3.5" fill="#5f6b7a"/>
+<circle cx="28" cy="266" r="4.5" fill="#14335a"/>
+<text x="46" y="23" font-size="15" font-weight="bold" fill="#14335a">Reach</text>
+<text x="46" y="42" font-size="13" fill="#5f6b7a">Unique people and priority populations</text>
+<line x1="34" y1="58" x2="58" y2="58" stroke="#518386" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M54.4 59.7 L58 58 L54.4 56.3" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37.6 56.3 L34 58 L37.6 59.7" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="85" font-size="15" font-weight="bold" fill="#14335a">Engage</text>
+<text x="46" y="104" font-size="13" fill="#5f6b7a">Assessment and eligibility</text>
+<line x1="34" y1="120" x2="58" y2="120" stroke="#518386" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M54.4 121.7 L58 120 L54.4 118.3" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37.6 118.3 L34 120 L37.6 121.7" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="147" font-size="15" font-weight="bold" fill="#14335a">Link</text>
+<text x="46" y="166" font-size="13" fill="#5f6b7a">Referral and attendance</text>
+<line x1="34" y1="182" x2="58" y2="182" stroke="#518386" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M54.4 183.7 L58 182 L54.4 180.3" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37.6 180.3 L34 182 L37.6 183.7" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="209" font-size="15" font-weight="bold" fill="#14335a">Treat</text>
+<text x="46" y="228" font-size="13" fill="#5f6b7a">Treatment initiation and continuity</text>
+<line x1="34" y1="244" x2="58" y2="244" stroke="#518386" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M54.4 245.7 L58 244 L54.4 242.3" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37.6 242.3 L34 244 L37.6 245.7" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="271" font-size="15" font-weight="bold" fill="#14335a">Outcome</text>
+<text x="46" y="290" font-size="13" fill="#5f6b7a">Health, access and equity</text>
+<line x1="6" y1="308" x2="354" y2="308" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="16" y1="322" x2="34" y2="322" stroke="#14335a" stroke-width="1.25"/>
+<text x="46" y="328" font-size="13" fill="#14335a">Additionality: the difference can</text>
+<text x="46" y="345" font-size="13" fill="#14335a">arise at any stage</text>
+<line x1="14" y1="368" x2="32" y2="368" stroke="#5f6b7a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="46" y="372" font-size="13" fill="#5f6b7a">Counterfactual: what would have</text>
+<text x="46" y="389" font-size="13" fill="#5f6b7a">happened without the intervention</text>
+<line x1="14" y1="412" x2="32" y2="412" stroke="#518386" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M28.4 413.7 L32 412 L28.4 410.3" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.6 410.3 L14 412 L17.6 413.7" fill="none" stroke="#518386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="416" font-size="13" fill="#5f6b7a">People may enter, leave or</text>
+<text x="46" y="433" font-size="13" fill="#5f6b7a">re-enter at any stage</text>
+</svg>

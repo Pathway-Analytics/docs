@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 510" width="360" height="510" role="img" aria-label="The dashboard is only the visible part. Above the surface: decision support and dashboards, with reports, visualisations and interactive scenarios. Underneath, the analytical infrastructure: economic and evaluation methods (resource use, costs, additionality and value for money) and clinical and pathway logic (patient journeys, activity and service definitions), side by side; data integration, validation and governance (linkage, consistent definitions, quality assurance and secure access); and the underlying data sources (patient activity, workforce, finance and outcomes). AI can assist across these layers: extraction, classification, quality checks and analysis." font-family="Arial, Helvetica, sans-serif">
+<title>The dashboard is only the visible part. Above the surface: decision support and dashboards, with reports, visualisations and interactive scenarios. Underneath, the analytical infrastructure: economic and evaluation methods (resource use, costs, additionality and value for money) and clinical and pathway logic (patient journeys, activity and service definitions), side by side; data integration, validation and governance (linkage, consistent definitions, quality assurance and secure access); and the underlying data sources (patient activity, workforce, finance and outcomes). AI can assist across these layers: extraction, classification, quality checks and analysis.</title>
+<rect width="360" height="510" fill="#ffffff"/>
+<text x="6" y="22" font-size="15" font-weight="bold" fill="#14335a">Decision support and dashboards</text>
+<text x="6" y="42" font-size="13" fill="#5f6b7a">Reports, visualisations and interactive</text>
+<text x="6" y="59" font-size="13" fill="#5f6b7a">scenarios</text>
+<text x="354" y="72" font-size="13" text-anchor="end" fill="#5f6b7a">Visible</text>
+<line x1="6" y1="80" x2="354" y2="80" stroke="#14335a" stroke-width="2.5"/>
+<text x="354" y="98" font-size="13" text-anchor="end" fill="#5f6b7a">Underneath</text>
+<line x1="20" y1="104" x2="200" y2="104" stroke="#518386" stroke-width="2"/>
+<text x="20" y="122" font-size="14" font-weight="bold" fill="#14335a">Economic and evaluation methods</text>
+<text x="20" y="141" font-size="13" fill="#5f6b7a">Resource use, costs, additionality and</text>
+<text x="20" y="158" font-size="13" fill="#5f6b7a">value for money</text>
+<line x1="20" y1="183" x2="200" y2="183" stroke="#518386" stroke-width="2"/>
+<text x="20" y="201" font-size="14" font-weight="bold" fill="#14335a">Clinical and pathway logic</text>
+<text x="20" y="220" font-size="13" fill="#5f6b7a">Patient journeys, activity and service</text>
+<text x="20" y="237" font-size="13" fill="#5f6b7a">definitions</text>
+<text x="20" y="280" font-size="14" font-weight="bold" fill="#14335a">Data integration, validation and</text>
+<text x="20" y="298" font-size="14" font-weight="bold" fill="#14335a">governance</text>
+<text x="20" y="317" font-size="13" fill="#5f6b7a">Linkage, consistent definitions, quality</text>
+<text x="20" y="334" font-size="13" fill="#5f6b7a">assurance and secure access</text>
+<text x="20" y="377" font-size="14" font-weight="bold" fill="#14335a">Underlying data sources</text>
+<text x="20" y="396" font-size="13" fill="#5f6b7a">Patient activity, workforce, finance and</text>
+<text x="20" y="413" font-size="13" fill="#5f6b7a">outcomes</text>
+<path d="M10 108 L6 108 L6 426 L10 426" fill="none" stroke="#518386" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="6" y1="442" x2="354" y2="442" stroke="#e3e6ea" stroke-width="1"/>
+<path d="M6 456 L22 456" fill="none" stroke="#518386" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="460" font-size="14" font-weight="bold" fill="#14335a">AI can assist across these layers</text>
+<text x="30" y="479" font-size="13" fill="#5f6b7a">Extraction, classification, quality checks</text>
+<text x="30" y="496" font-size="13" fill="#5f6b7a">and analysis</text>
+</svg>
