@@ -2,7 +2,7 @@
 
 Five conceptual figures, drawn from the author's brief and the article text:
   1. Fragmented and integrated investment design
-  2. From investment to impact: seven stages and three decision gates
+  2. From investment to impact: seven stages and three decision points
   3. The whole patient pathway and the counterfactual
   4. What the innovation actually costs: a hypothetical worked example
   5. The dashboard is only the visible part
@@ -101,10 +101,10 @@ def design():
 
 
 # ============================================================ 2. lifecycle
-F2_TITLE = ('From investment to impact: seven stages and three decision gates. 1 Define: an agreed problem statement. '
-            '2 Appraise: an initial investment case. 3 Design: an intervention design and evaluation framework. Gate 1, '
-            'before award. 4 Embed: operational and evidence readiness. Gate 2, before launch. 5 Learn and adapt: '
-            'documented learning and adaptations. 6 Evaluate: independent evaluation findings. Gate 3, before scale. '
+F2_TITLE = ('From investment to impact: seven stages and three decision points. 1 Define: an agreed problem statement. '
+            '2 Appraise: an initial investment case. 3 Design: an intervention design and evaluation framework. Decision '
+            'point before award. 4 Embed: operational and evidence readiness. Decision point before launch. 5 Learn and adapt: '
+            'documented learning and adaptations. 6 Evaluate: independent evaluation findings. Decision point before scale. '
             '7 Decide: a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. '
             'Patient involvement, partnership working, economic analysis, independent challenge and digital '
             'infrastructure run throughout.')
@@ -137,8 +137,7 @@ def lifecycle():
     d = []
     for i, (gname, when) in GATES.items():
         gx = gate_x[i]
-        d += [T(gx, 24, gname, 13, GOLD_T, 'middle', 'bold'), T(gx, 40, when, 12, GOLD_T, 'middle'),
-              L(gx, 48, gx, BOTTOM, GOLD, 1.75)]
+        d += [T(gx, 36, when, 13, GOLD_T, 'middle', 'bold'), L(gx, 48, gx, BOTTOM, GOLD, 1.75)]
     d += [L(12, Y, 702, Y, TEAL, 1.75), arrow(708, Y, 0, TEAL)]
     for i, (x, (names, out)) in enumerate(zip(xs, STAGES)):
         d += [dot(x + 4.5, Y, TEAL, 4.5), T(x, NAME, str(i + 1), 13, TEAL_D, weight='bold')]
@@ -164,7 +163,7 @@ def lifecycle():
         y += 52
         if i in GATES:
             gname, when = GATES[i]
-            m += [L(6, y, 330, y, GOLD, 1.75), T(TX, y + 20, f'{gname}: {when.lower()}', 13, GOLD_T, weight='bold')]
+            m += [L(6, y, 330, y, GOLD, 1.75), T(TX, y + 20, when, 13, GOLD_T, weight='bold')]
             y += 36
     end = y - 6
     m = [L(X, stage_y[0], X, end, TEAL, 1.75), arrow(X, end + 6, 90, TEAL)] + [dot(X, cy, TEAL, 5) for cy in dots] + m
@@ -181,17 +180,17 @@ def lifecycle():
     return desk, svg(360, y + 14, F2_TITLE, m)
 
 
-# ============================================================ 3. decision gates
-F_GATES_TITLE = ('The three decision gates. Gate 1, before award: is the proposed investment justified, and what do we '
-                 'expect to learn from it? It draws on need and strategic fit, the intervention and its theory of change, '
-                 'delivery capability, economics and investment risk, evidence readiness, and adoption and financing; the '
-                 'funder can award funding, commission further design and feasibility work, revise the proposal or decide '
-                 'not to proceed. Gate 2, before launch: are the arrangements in place to deliver the intervention and '
-                 'generate the evidence required? It draws on agreed pathways and responsibilities, data access and tested '
+# ============================================================ 3. decision points
+F_GATES_TITLE = ('The three decision points. Before award: is the proposed investment justified, and what do we '
+                 'expect to learn from it? The decision draws on need and strategic fit, the intervention and its theory of '
+                 'change, delivery capability, economics and investment risk, evidence readiness, and adoption and financing; '
+                 'the funder can award funding, commission further design and feasibility work, revise the proposal or decide '
+                 'not to proceed. Before launch: are the arrangements in place to deliver the intervention and generate the '
+                 'evidence required? The decision draws on agreed pathways and responsibilities, data access and tested '
                  'extracts, baseline and comparator arrangements, resource-use and financial reporting, and evaluation '
                  'responsibilities and independence safeguards; the parties can proceed, close material gaps before launch, '
-                 'or reconsider what can reasonably be achieved. Gate 3, before scale: do the findings and the financing case '
-                 'justify further investment? It draws on outcomes and reach, additionality where feasible, comparative '
+                 'or reconsider what can reasonably be achieved. Before scale: do the findings and the financing case justify '
+                 'further investment? The decision draws on outcomes and reach, additionality where feasible, comparative '
                  'economic findings, recurrent resources and budget impact, implementation learning and the position of '
                  'prospective commissioners; the options are to scale, adapt and retest, continue at the existing level or '
                  'withdraw.')
@@ -206,13 +205,13 @@ PHONE_D = [[['Award funding'], ['Commission further design and feasibility work'
 
 def gates():
     QX, EX, DX = 124, 306, 548
-    d = [T(QX, 20, 'The question', 12, MUTED, weight='bold'), T(EX, 20, 'The decision draws on', 12, MUTED, weight='bold'),
+    d = [T(20, 20, 'Decision point', 12, MUTED, weight='bold'), T(QX, 20, 'The question', 12, MUTED, weight='bold'), T(EX, 20, 'The decision draws on', 12, MUTED, weight='bold'),
          T(DX, 20, 'Possible decisions', 12, GOLD_T, weight='bold'), L(12, 32, 708, 32, NAVY, 1.25)]
     y = 32
     for i in range(3):
         top = y
         name, when = GATE_NAMES[i]
-        d += [T(20, top + 24, name, 15, GOLD_T, weight='bold'), T(20, top + 42, when, 13, NAVY)]
+        d += lines_at(20, top + 24, when.split(' ', 1), 15, GOLD_T, 18, weight='bold')
         d += lines_at(QX, top + 24, GATE_Q[i], 13, NAVY, 17)
         h = [42, 24 + 17 * (len(GATE_Q[i]) - 1)]
         yy = top + 24
@@ -228,14 +227,14 @@ def gates():
             yy += 15 * len(item) + 5
         h.append(yy - top - 20)
         y = top + max(h) + 18
-        d.append(L(12, top + 12, 12, y - 12, GOLD, 2))   # the gate, as in Figure 2
+        d.append(L(12, top + 12, 12, y - 12, GOLD, 2))   # the decision point, as in Figure 2
         d.append(L(12, y, 708, y, LINE if i < 2 else NAVY, 1.25 if i == 2 else 1))
     desk = svg(720, y + 6, F_GATES_TITLE, d)
 
     m, y = [], 4
     for i in range(3):
         name, when = GATE_NAMES[i]
-        m += [L(6, y + 6, 6, y + 26, GOLD, 2), T(16, y + 20, f'{name}: {when.lower()}', 16, GOLD_T, weight='bold')]
+        m += [L(6, y + 6, 6, y + 26, GOLD, 2), T(16, y + 20, when, 16, GOLD_T, weight='bold')]
         y += 44
         m += lines_at(6, y, PHONE_Q[i], 14, NAVY, 19)
         y += 19 * len(PHONE_Q[i]) + 10

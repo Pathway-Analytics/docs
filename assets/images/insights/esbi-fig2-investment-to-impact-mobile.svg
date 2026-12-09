@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 680" width="360" height="680" role="img" aria-label="From investment to impact: seven stages and three decision gates. 1 Define: an agreed problem statement. 2 Appraise: an initial investment case. 3 Design: an intervention design and evaluation framework. Gate 1, before award. 4 Embed: operational and evidence readiness. Gate 2, before launch. 5 Learn and adapt: documented learning and adaptations. 6 Evaluate: independent evaluation findings. Gate 3, before scale. 7 Decide: a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout." font-family="Arial, Helvetica, sans-serif">
-<title>From investment to impact: seven stages and three decision gates. 1 Define: an agreed problem statement. 2 Appraise: an initial investment case. 3 Design: an intervention design and evaluation framework. Gate 1, before award. 4 Embed: operational and evidence readiness. Gate 2, before launch. 5 Learn and adapt: documented learning and adaptations. 6 Evaluate: independent evaluation findings. Gate 3, before scale. 7 Decide: a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 680" width="360" height="680" role="img" aria-label="From investment to impact: seven stages and three decision points. 1 Define: an agreed problem statement. 2 Appraise: an initial investment case. 3 Design: an intervention design and evaluation framework. Decision point before award. 4 Embed: operational and evidence readiness. Decision point before launch. 5 Learn and adapt: documented learning and adaptations. 6 Evaluate: independent evaluation findings. Decision point before scale. 7 Decide: a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout." font-family="Arial, Helvetica, sans-serif">
+<title>From investment to impact: seven stages and three decision points. 1 Define: an agreed problem statement. 2 Appraise: an initial investment case. 3 Design: an intervention design and evaluation framework. Decision point before award. 4 Embed: operational and evidence readiness. Decision point before launch. 5 Learn and adapt: documented learning and adaptations. 6 Evaluate: independent evaluation findings. Decision point before scale. 7 Decide: a decision to continue, adapt, scale or withdraw. Learning may lead back to earlier stages. Patient involvement, partnership working, economic analysis, independent challenge and digital infrastructure run throughout.</title>
 <rect width="360" height="680" fill="#ffffff"/>
 <line x1="18" y1="19" x2="18" y2="474" stroke="#518386" stroke-width="1.75"/>
 <path d="M14.5 472.8 L18 480 L21.5 472.8" fill="none" stroke="#518386" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
@@ -20,12 +20,12 @@
 <text x="54" y="128" font-size="15" font-weight="bold" fill="#14335a">Design</text>
 <text x="38" y="148" font-size="13" fill="#14335a">Intervention design and evaluation framework</text>
 <line x1="6" y1="164" x2="330" y2="164" stroke="#c9a24a" stroke-width="1.75"/>
-<text x="38" y="184" font-size="13" font-weight="bold" fill="#7a5c1a">Gate 1: before award</text>
+<text x="38" y="184" font-size="13" font-weight="bold" fill="#7a5c1a">Before award</text>
 <text x="38" y="216" font-size="15" font-weight="bold" fill="#3f6b6e">4</text>
 <text x="54" y="216" font-size="15" font-weight="bold" fill="#14335a">Embed</text>
 <text x="38" y="236" font-size="13" fill="#14335a">Operational and evidence readiness</text>
 <line x1="6" y1="252" x2="330" y2="252" stroke="#c9a24a" stroke-width="1.75"/>
-<text x="38" y="272" font-size="13" font-weight="bold" fill="#7a5c1a">Gate 2: before launch</text>
+<text x="38" y="272" font-size="13" font-weight="bold" fill="#7a5c1a">Before launch</text>
 <text x="38" y="304" font-size="15" font-weight="bold" fill="#3f6b6e">5</text>
 <text x="54" y="304" font-size="15" font-weight="bold" fill="#14335a">Learn and adapt</text>
 <text x="38" y="324" font-size="13" fill="#14335a">Documented learning and adaptations</text>
@@ -33,7 +33,7 @@
 <text x="54" y="356" font-size="15" font-weight="bold" fill="#14335a">Evaluate</text>
 <text x="38" y="376" font-size="13" fill="#14335a">Independent evaluation findings</text>
 <line x1="6" y1="392" x2="330" y2="392" stroke="#c9a24a" stroke-width="1.75"/>
-<text x="38" y="412" font-size="13" font-weight="bold" fill="#7a5c1a">Gate 3: before scale</text>
+<text x="38" y="412" font-size="13" font-weight="bold" fill="#7a5c1a">Before scale</text>
 <text x="38" y="444" font-size="15" font-weight="bold" fill="#3f6b6e">7</text>
 <text x="54" y="444" font-size="15" font-weight="bold" fill="#14335a">Decide</text>
 <text x="38" y="464" font-size="13" fill="#14335a">Continue, adapt, scale or withdraw</text>
