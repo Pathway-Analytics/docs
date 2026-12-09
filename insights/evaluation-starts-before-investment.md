@@ -21,13 +21,13 @@ date: 2026-12-09
 
 ## Summary
 
-Funders want to know whether healthcare innovation works. Too often they decide how to find out after the money has been awarded. Evaluation is treated as an afterthought, brought in once the important decisions have been made. By then there is no baseline, no comparator and no data on what the service really cost.
+Funders want to know whether healthcare innovation works. Too often they decide how to find out after the money has been awarded. Evaluation is treated as an afterthought, brought in once the important decisions have been made. By then it is often too late to establish a baseline, agree a comparator or capture what the service really cost.
 
-Services that work then struggle to secure recurrent funding because they cannot demonstrate their benefits, while less effective services continue unchallenged. Without credible evidence, successful innovation seldom translates into wider policy or practice.
+Services that work then struggle to secure recurrent funding because they cannot demonstrate their benefits, while less effective services can continue unchallenged. Without credible evidence, successful innovation seldom translates into wider policy or practice.
 
 Evaluation has to be designed into a pilot from the outset. That starts with the existing patient pathway: how care is delivered now, and whether the pilot will add to it, adjust it or replace part of it. Only then is it clear what to measure, against what, and at what cost. This paper argues that evaluation therefore starts before investment, alongside appraisal, service design and funding, not after them. It sets out an investment-to-impact framework with three decision points, proportionate due diligence before award, and practical ways to write evidence requirements into funding agreements.
 
-Building evaluation into a pilot from the start saves money. It can be light touch for a small exploratory grant and more thorough for a larger investment intended to scale. Leaving it until later is a false economy. Reconstructing baselines, outcome measures and datasets after the event is slow and costly, and rarely produces evidence anyone can rely on.
+Building evaluation into a pilot from the start can save considerable time and money. It can be light touch for a small exploratory grant and more thorough for a larger investment intended to scale. Leaving it until later is a false economy. Reconstructing baselines, outcome measures and datasets after the event is slow and costly, and often leaves the most important questions unanswered.
 
 ## The gap between ambition and evidence
 
