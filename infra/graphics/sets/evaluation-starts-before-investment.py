@@ -329,25 +329,26 @@ F5_TITLE = ('The dashboard is only the visible part. Above the surface: decision
 
 
 def dashboard():
-    d = [T(12, 24, 'Decision support and dashboards', 14, NAVY, weight='bold'),
-         T(12, 43, 'Reports, visualisations and interactive scenarios', 12, MUTED),
-         T(508, 52, 'Visible', 12, MUTED, 'end'),
-         L(12, 60, 508, 60, NAVY, 2.5),
-         T(508, 76, 'Underneath', 12, MUTED, 'end'),
-         T(12, 92, 'Analytical infrastructure', 12, MUTED, weight='bold'),
-         L(12, 104, 250, 104, TEAL, 2), L(276, 104, 508, 104, TEAL, 2), L(263, 112, 263, 160, LINE, 1),
-         T(12, 124, 'Economic and evaluation methods', 13, NAVY, weight='bold'),
-         T(276, 124, 'Clinical and pathway logic', 13, NAVY, weight='bold')]
-    d += lines_at(12, 142, ['Resource use, costs, additionality', 'and value for money'], 12, MUTED, 15)
-    d += lines_at(276, 142, ['Patient journeys, activity and', 'service definitions'], 12, MUTED, 15)
-    d += [L(12, 176, 508, 176), T(12, 196, 'Data integration, validation and governance', 13, NAVY, weight='bold'),
-          T(12, 214, 'Linkage, consistent definitions, quality assurance and secure access', 12, MUTED),
-          L(12, 230, 508, 230), T(12, 250, 'Underlying data sources', 13, NAVY, weight='bold'),
-          T(12, 268, 'Patient activity, workforce, finance and outcomes', 12, MUTED)]
-    d.append(P('M532 104 L540 104 L540 272 L532 272', TEAL, 1.5, '4 4'))
-    d += lines_at(554, 124, ['AI can assist across', 'these layers'], 13, NAVY, 16, weight='bold')
-    d += lines_at(554, 162, ['Extraction, classification,', 'quality checks and analysis'], 12, MUTED, 15)
-    desk = svg(720, 284, F5_TITLE, d)
+    # desktop: text one size up from the v1.2 floor so it stays readable in print
+    d = [T(12, 26, 'Decision support and dashboards', 15, NAVY, weight='bold'),
+         T(12, 47, 'Reports, visualisations and interactive scenarios', 13, MUTED),
+         T(508, 58, 'Visible', 13, MUTED, 'end'),
+         L(12, 66, 508, 66, NAVY, 2.5),
+         T(508, 84, 'Underneath', 13, MUTED, 'end'),
+         T(12, 100, 'Analytical infrastructure', 13, MUTED, weight='bold'),
+         L(12, 114, 250, 114, TEAL, 2), L(276, 114, 508, 114, TEAL, 2), L(263, 122, 263, 178, LINE, 1),
+         T(12, 136, 'Economic and evaluation methods', 14, NAVY, weight='bold'),
+         T(276, 136, 'Clinical and pathway logic', 14, NAVY, weight='bold')]
+    d += lines_at(12, 156, ['Resource use, costs, additionality', 'and value for money'], 13, MUTED, 17)
+    d += lines_at(276, 156, ['Patient journeys, activity and', 'service definitions'], 13, MUTED, 17)
+    d += [L(12, 196, 508, 196), T(12, 218, 'Data integration, validation and governance', 14, NAVY, weight='bold'),
+          T(12, 238, 'Linkage, consistent definitions, quality assurance and secure access', 13, MUTED),
+          L(12, 256, 508, 256), T(12, 278, 'Underlying data sources', 14, NAVY, weight='bold'),
+          T(12, 298, 'Patient activity, workforce, finance and outcomes', 13, MUTED)]
+    d.append(P('M526 114 L534 114 L534 302 L526 302', TEAL, 1.5, '4 4'))
+    d += lines_at(548, 136, ['AI can assist across', 'these layers'], 14, NAVY, 18, weight='bold')
+    d += lines_at(548, 178, ['Extraction, classification,', 'quality checks and', 'analysis'], 13, MUTED, 17)
+    desk = svg(720, 314, F5_TITLE, d)
 
     m = [T(6, 22, 'Decision support and dashboards', 15, NAVY, weight='bold'),
          T(6, 42, 'Reports, visualisations and interactive', 13, MUTED), T(6, 59, 'scenarios', 13, MUTED),
