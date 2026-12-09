@@ -181,6 +181,83 @@ def lifecycle():
     return desk, svg(360, y + 14, F2_TITLE, m)
 
 
+# ============================================================ 3. decision gates
+F_GATES_TITLE = ('The three decision gates. Gate 1, before award: is the proposed investment justified, and what do we '
+                 'expect to learn from it? It draws on need and strategic fit, the intervention and its theory of change, '
+                 'delivery capability, economics and investment risk, evidence readiness, and adoption and financing; the '
+                 'funder can award funding, commission further design and feasibility work, revise the proposal or decide '
+                 'not to proceed. Gate 2, before launch: are the arrangements in place to deliver the intervention and '
+                 'generate the evidence required? It draws on agreed pathways and responsibilities, data access and tested '
+                 'extracts, baseline and comparator arrangements, resource-use and financial reporting, and evaluation '
+                 'responsibilities and independence safeguards; the parties can proceed, close material gaps before launch, '
+                 'or reconsider what can reasonably be achieved. Gate 3, before scale: do the findings and the financing case '
+                 'justify further investment? It draws on outcomes and reach, additionality where feasible, comparative '
+                 'economic findings, recurrent resources and budget impact, implementation learning and the position of '
+                 'prospective commissioners; the options are to scale, adapt and retest, continue at the existing level or '
+                 'withdraw.')
+GATE_NAMES = [('Gate 1', 'Before award'), ('Gate 2', 'Before launch'), ('Gate 3', 'Before scale')]
+GATE_Q = [['Is the proposed investment', 'justified, and what do we', 'expect to learn from it?'], ['Are the arrangements in', 'place to deliver the', 'intervention and generate', 'the evidence required?'], ['Do the findings and the', 'financing case justify further', 'investment?']]
+GATE_E = [[['Need and strategic fit'], ['Intervention and theory of change'], ['Delivery capability'], ['Economics and investment risk'], ['Evidence readiness'], ['Adoption and financing']], [['Agreed patient pathways and', 'organisational responsibilities'], ['Data access, information governance', 'and tested data extracts'], ['Baseline evidence and comparator', 'arrangements'], ['Resource-use and financial reporting', 'requirements'], ['Evaluation responsibilities and', 'independence safeguards']], [['Patient outcomes and reach among', 'priority populations'], ['Evidence of additionality, where', 'feasible'], ['Comparative economic findings'], ['Recurrent resource requirements and', 'budget impact'], ['Implementation learning and delivery', 'dependencies'], ['The position of prospective', 'commissioners and financing partners']]]
+GATE_D = [[['Award funding'], ['Commission further design', 'and feasibility work'], ['Revise the proposal'], ['Decide not to proceed']], [['Proceed to launch'], ['Close material gaps before', 'launch'], ['Reconsider what the', 'intervention and evaluation', 'can reasonably be', 'expected to achieve']], [['Scale the intervention'], ['Adapt and retest it'], ['Continue at its existing level'], ['Withdraw investment']]]
+PHONE_Q = [['Is the proposed investment justified, and what do we', 'expect to learn from it?'], ['Are the arrangements in place to deliver the', 'intervention and generate the evidence required?'], ['Do the findings and the financing case justify further', 'investment?']]
+PHONE_E = [[['Need and strategic fit'], ['Intervention and theory of change'], ['Delivery capability'], ['Economics and investment risk'], ['Evidence readiness'], ['Adoption and financing']], [['Agreed patient pathways and organisational', 'responsibilities'], ['Data access, information governance and tested data', 'extracts'], ['Baseline evidence and comparator arrangements'], ['Resource-use and financial reporting requirements'], ['Evaluation responsibilities and independence', 'safeguards']], [['Patient outcomes and reach among priority populations'], ['Evidence of additionality, where feasible'], ['Comparative economic findings'], ['Recurrent resource requirements and budget impact'], ['Implementation learning and delivery dependencies'], ['The position of prospective commissioners and', 'financing partners']]]
+PHONE_D = [[['Award funding'], ['Commission further design and feasibility work'], ['Revise the proposal'], ['Decide not to proceed']], [['Proceed to launch'], ['Close material gaps before launch'], ['Reconsider what the intervention and evaluation can', 'reasonably be expected to achieve']], [['Scale the intervention'], ['Adapt and retest it'], ['Continue at its existing level'], ['Withdraw investment']]]
+
+
+def gates():
+    QX, EX, DX = 124, 306, 548
+    d = [T(QX, 20, 'The question', 12, MUTED, weight='bold'), T(EX, 20, 'The decision draws on', 12, MUTED, weight='bold'),
+         T(DX, 20, 'Possible decisions', 12, GOLD_T, weight='bold'), L(12, 32, 708, 32, NAVY, 1.25)]
+    y = 32
+    for i in range(3):
+        top = y
+        name, when = GATE_NAMES[i]
+        d += [T(20, top + 24, name, 15, GOLD_T, weight='bold'), T(20, top + 42, when, 13, NAVY)]
+        d += lines_at(QX, top + 24, GATE_Q[i], 13, NAVY, 17)
+        h = [42, 24 + 17 * (len(GATE_Q[i]) - 1)]
+        yy = top + 24
+        for item in GATE_E[i]:
+            d.append(dot(EX + 3, yy - 4, MUTED, 2))
+            d += lines_at(EX + 12, yy, item, 12, MUTED, 15)
+            yy += 15 * len(item) + 5
+        h.append(yy - top - 20)
+        yy = top + 24
+        for item in GATE_D[i]:
+            d.append(dot(DX + 3, yy - 4, GOLD, 2.5))
+            d += lines_at(DX + 12, yy, item, 12, NAVY, 15)
+            yy += 15 * len(item) + 5
+        h.append(yy - top - 20)
+        y = top + max(h) + 18
+        d.append(L(12, top + 12, 12, y - 12, GOLD, 2))   # the gate, as in Figure 2
+        d.append(L(12, y, 708, y, LINE if i < 2 else NAVY, 1.25 if i == 2 else 1))
+    desk = svg(720, y + 6, F_GATES_TITLE, d)
+
+    m, y = [], 4
+    for i in range(3):
+        name, when = GATE_NAMES[i]
+        m += [L(6, y + 6, 6, y + 26, GOLD, 2), T(16, y + 20, f'{name}: {when.lower()}', 16, GOLD_T, weight='bold')]
+        y += 44
+        m += lines_at(6, y, PHONE_Q[i], 14, NAVY, 19)
+        y += 19 * len(PHONE_Q[i]) + 10
+        m.append(T(6, y, 'The decision draws on', 13, MUTED, weight='bold'))
+        y += 21
+        for item in PHONE_E[i]:
+            m.append(dot(9, y - 4.5, MUTED, 2.25))
+            m += lines_at(20, y, item, 13, MUTED, 17)
+            y += 17 * len(item) + 4
+        y += 10
+        m.append(T(6, y, 'Possible decisions', 13, GOLD_T, weight='bold'))
+        y += 21
+        for item in PHONE_D[i]:
+            m.append(dot(9, y - 4.5, GOLD, 2.75))
+            m += lines_at(20, y, item, 13, NAVY, 17)
+            y += 17 * len(item) + 4
+        y += 12
+        m.append(L(6, y, 354, y, LINE if i < 2 else NAVY, 1.25 if i == 2 else 1))
+        y += 8
+    return desk, svg(360, y + 2, F_GATES_TITLE, m)
+
+
 # ============================================================ 3. patient pathway
 F3_TITLE = ('The whole patient pathway in five stages: reach, unique people and priority populations; engage, assessment '
             'and eligibility; link, referral and attendance; treat, treatment initiation and continuity; outcome, '
@@ -380,6 +457,7 @@ def dashboard():
 GRAPHICS = [
     (INSIGHTS, 'esbi-fig1-design', design),
     (INSIGHTS, 'esbi-fig2-investment-to-impact', lifecycle),
+    (INSIGHTS, 'esbi-gates', gates),
     (INSIGHTS, 'esbi-fig3-patient-pathway', pathway),
     (INSIGHTS, 'esbi-fig4-cost', cost),
     (INSIGHTS, 'esbi-fig5-dashboard', dashboard),

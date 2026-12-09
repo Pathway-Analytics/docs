@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 1171" width="360" height="1171" role="img" aria-label="The three decision gates. Gate 1, before award: is the proposed investment justified, and what do we expect to learn from it? It draws on need and strategic fit, the intervention and its theory of change, delivery capability, economics and investment risk, evidence readiness, and adoption and financing; the funder can award funding, commission further design and feasibility work, revise the proposal or decide not to proceed. Gate 2, before launch: are the arrangements in place to deliver the intervention and generate the evidence required? It draws on agreed pathways and responsibilities, data access and tested extracts, baseline and comparator arrangements, resource-use and financial reporting, and evaluation responsibilities and independence safeguards; the parties can proceed, close material gaps before launch, or reconsider what can reasonably be achieved. Gate 3, before scale: do the findings and the financing case justify further investment? It draws on outcomes and reach, additionality where feasible, comparative economic findings, recurrent resources and budget impact, implementation learning and the position of prospective commissioners; the options are to scale, adapt and retest, continue at the existing level or withdraw." font-family="Arial, Helvetica, sans-serif">
+<title>The three decision gates. Gate 1, before award: is the proposed investment justified, and what do we expect to learn from it? It draws on need and strategic fit, the intervention and its theory of change, delivery capability, economics and investment risk, evidence readiness, and adoption and financing; the funder can award funding, commission further design and feasibility work, revise the proposal or decide not to proceed. Gate 2, before launch: are the arrangements in place to deliver the intervention and generate the evidence required? It draws on agreed pathways and responsibilities, data access and tested extracts, baseline and comparator arrangements, resource-use and financial reporting, and evaluation responsibilities and independence safeguards; the parties can proceed, close material gaps before launch, or reconsider what can reasonably be achieved. Gate 3, before scale: do the findings and the financing case justify further investment? It draws on outcomes and reach, additionality where feasible, comparative economic findings, recurrent resources and budget impact, implementation learning and the position of prospective commissioners; the options are to scale, adapt and retest, continue at the existing level or withdraw.</title>
+<rect width="360" height="1171" fill="#ffffff"/>
+<line x1="6" y1="10" x2="6" y2="30" stroke="#c9a24a" stroke-width="2"/>
+<text x="16" y="24" font-size="16" font-weight="bold" fill="#7a5c1a">Gate 1: before award</text>
+<text x="6" y="48" font-size="14" fill="#14335a">Is the proposed investment justified, and what do we</text>
+<text x="6" y="67" font-size="14" fill="#14335a">expect to learn from it?</text>
+<text x="6" y="96" font-size="13" font-weight="bold" fill="#5f6b7a">The decision draws on</text>
+<circle cx="9" cy="112.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="117" font-size="13" fill="#5f6b7a">Need and strategic fit</text>
+<circle cx="9" cy="133.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="138" font-size="13" fill="#5f6b7a">Intervention and theory of change</text>
+<circle cx="9" cy="154.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="159" font-size="13" fill="#5f6b7a">Delivery capability</text>
+<circle cx="9" cy="175.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="180" font-size="13" fill="#5f6b7a">Economics and investment risk</text>
+<circle cx="9" cy="196.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="201" font-size="13" fill="#5f6b7a">Evidence readiness</text>
+<circle cx="9" cy="217.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="222" font-size="13" fill="#5f6b7a">Adoption and financing</text>
+<text x="6" y="253" font-size="13" font-weight="bold" fill="#7a5c1a">Possible decisions</text>
+<circle cx="9" cy="269.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="274" font-size="13" fill="#14335a">Award funding</text>
+<circle cx="9" cy="290.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="295" font-size="13" fill="#14335a">Commission further design and feasibility work</text>
+<circle cx="9" cy="311.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="316" font-size="13" fill="#14335a">Revise the proposal</text>
+<circle cx="9" cy="332.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="337" font-size="13" fill="#14335a">Decide not to proceed</text>
+<line x1="6" y1="370" x2="354" y2="370" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="6" y1="384" x2="6" y2="404" stroke="#c9a24a" stroke-width="2"/>
+<text x="16" y="398" font-size="16" font-weight="bold" fill="#7a5c1a">Gate 2: before launch</text>
+<text x="6" y="422" font-size="14" fill="#14335a">Are the arrangements in place to deliver the</text>
+<text x="6" y="441" font-size="14" fill="#14335a">intervention and generate the evidence required?</text>
+<text x="6" y="470" font-size="13" font-weight="bold" fill="#5f6b7a">The decision draws on</text>
+<circle cx="9" cy="486.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="491" font-size="13" fill="#5f6b7a">Agreed patient pathways and organisational</text>
+<text x="20" y="508" font-size="13" fill="#5f6b7a">responsibilities</text>
+<circle cx="9" cy="524.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="529" font-size="13" fill="#5f6b7a">Data access, information governance and tested data</text>
+<text x="20" y="546" font-size="13" fill="#5f6b7a">extracts</text>
+<circle cx="9" cy="562.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="567" font-size="13" fill="#5f6b7a">Baseline evidence and comparator arrangements</text>
+<circle cx="9" cy="583.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="588" font-size="13" fill="#5f6b7a">Resource-use and financial reporting requirements</text>
+<circle cx="9" cy="604.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="609" font-size="13" fill="#5f6b7a">Evaluation responsibilities and independence</text>
+<text x="20" y="626" font-size="13" fill="#5f6b7a">safeguards</text>
+<text x="6" y="657" font-size="13" font-weight="bold" fill="#7a5c1a">Possible decisions</text>
+<circle cx="9" cy="673.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="678" font-size="13" fill="#14335a">Proceed to launch</text>
+<circle cx="9" cy="694.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="699" font-size="13" fill="#14335a">Close material gaps before launch</text>
+<circle cx="9" cy="715.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="720" font-size="13" fill="#14335a">Reconsider what the intervention and evaluation can</text>
+<text x="20" y="737" font-size="13" fill="#14335a">reasonably be expected to achieve</text>
+<line x1="6" y1="770" x2="354" y2="770" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="6" y1="784" x2="6" y2="804" stroke="#c9a24a" stroke-width="2"/>
+<text x="16" y="798" font-size="16" font-weight="bold" fill="#7a5c1a">Gate 3: before scale</text>
+<text x="6" y="822" font-size="14" fill="#14335a">Do the findings and the financing case justify further</text>
+<text x="6" y="841" font-size="14" fill="#14335a">investment?</text>
+<text x="6" y="870" font-size="13" font-weight="bold" fill="#5f6b7a">The decision draws on</text>
+<circle cx="9" cy="886.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="891" font-size="13" fill="#5f6b7a">Patient outcomes and reach among priority populations</text>
+<circle cx="9" cy="907.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="912" font-size="13" fill="#5f6b7a">Evidence of additionality, where feasible</text>
+<circle cx="9" cy="928.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="933" font-size="13" fill="#5f6b7a">Comparative economic findings</text>
+<circle cx="9" cy="949.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="954" font-size="13" fill="#5f6b7a">Recurrent resource requirements and budget impact</text>
+<circle cx="9" cy="970.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="975" font-size="13" fill="#5f6b7a">Implementation learning and delivery dependencies</text>
+<circle cx="9" cy="991.5" r="2.25" fill="#5f6b7a"/>
+<text x="20" y="996" font-size="13" fill="#5f6b7a">The position of prospective commissioners and</text>
+<text x="20" y="1013" font-size="13" fill="#5f6b7a">financing partners</text>
+<text x="6" y="1044" font-size="13" font-weight="bold" fill="#7a5c1a">Possible decisions</text>
+<circle cx="9" cy="1060.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="1065" font-size="13" fill="#14335a">Scale the intervention</text>
+<circle cx="9" cy="1081.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="1086" font-size="13" fill="#14335a">Adapt and retest it</text>
+<circle cx="9" cy="1102.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="1107" font-size="13" fill="#14335a">Continue at its existing level</text>
+<circle cx="9" cy="1123.5" r="2.75" fill="#c9a24a"/>
+<text x="20" y="1128" font-size="13" fill="#14335a">Withdraw investment</text>
+<line x1="6" y1="1161" x2="354" y2="1161" stroke="#14335a" stroke-width="1.25"/>
+</svg>
