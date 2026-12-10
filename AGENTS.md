@@ -69,11 +69,11 @@ Each case study is its own branch and pull request, independent of the others.
 3. Draw its graphics in `infra/graphics/sets/<slug>.py` with `DESIGN_SYSTEM = '1.2'`. Run `python3 infra/graphics/pwa_graphics.py <slug>`.
 4. Add a 1200 × 627 PNG sharing image to `assets/images/og/`.
 5. Add the case study to the index in `case-studies/README.md`: an entry in `ol.pa-index.cs-index` with a thumbnail, a label, its title, one sentence that does not repeat the title, and "Read case study", as in the existing entries. Draw the thumbnail with `infra/graphics/make_thumbs.py` from one of the case study's own figures, paste the SVG inline (not as `<img>`), and add it to the vector gallery. Order the index by importance, not date. No dates, disciplines or headline numbers on the index: they belong on the case study page. The thumbnails and labels are part of the design system (v1.3.1): do not turn the index back into a text-only list.
+6. Regenerate pages and search, check desktop and phone in light and dark, then open the pull request.
 
 ## Publishing an Insights article
 
 Follow the note at the foot of `insights/README.md`. The Insights index uses the same entry form as the case study index, plus a byline and the month and year directly under the title ("Bella Grant · December 2026"); newest first. Case study entries have no byline or date.
-6. Regenerate pages and search, check desktop and phone in light and dark, then open the pull request.
 
 ## Writing
 
