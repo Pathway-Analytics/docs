@@ -87,7 +87,7 @@ image: /assets/images/og/default.png
 <section class="resources" id="insights-tools">
   <h2 class="section-title">Insights, tools and resources</h2>
   <div class="resource-grid">
-    <a class="resource-card" href="/insights/what-is-health-economics-for"><span class="rc-type">Insight</span><span class="rc-title">What is health economics for?</span><span class="rc-text">Health, fairness and the value of public resources</span><span class="rc-cta">Read the article</span></a>
+    <a class="resource-card" href="/insights/evaluation-starts-before-investment"><span class="rc-type">Insight</span><span class="rc-title">Evaluation starts before investment</span><span class="rc-text">Why we need to rethink how healthcare innovation is commissioned</span><span class="rc-cta">Read the article</span></a>
     <a class="resource-card" href="/healthcare-economics-toolkit/"><span class="rc-type">Tool</span><span class="rc-title">Health Economics Toolkit</span><span class="rc-text">Costing and value for money in sexual health and HIV prevention</span><span class="rc-cta">Open the toolkit</span></a>
     <a class="resource-card" href="/sexual-health-tariff/"><span class="rc-type">Digital solution</span><span class="rc-title">Tariff Grouper</span><span class="rc-text">Guidance for commissioners and providers using the Grouper</span><span class="rc-cta">Read the guidance</span></a>
   </div>
