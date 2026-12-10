@@ -17,7 +17,7 @@ The rules are in [README.md](README.md). This file covers where they live, how t
 | Graphics | `infra/graphics/`: `pwa_graphics.py` draws them, `pwa_style.py` holds the shared rules, `sets/` has one file per case study | No |
 | Instructions for people and AI assistants working on the site | `AGENTS.md` (and `CLAUDE.md`, which points to it) at the repository root | No: excluded from pages and search |
 | Case study figures | `assets/images/case-studies/` | Shown on case study pages |
-| Case study index thumbnails (v1.3.1) | `infra/graphics/make_thumbs.py` draws them; the SVGs are pasted inline in `case-studies/README.md` | Shown on the case study index |
+| Index thumbnails (v1.3.1, Insights v1.3.2) | `infra/graphics/make_thumbs.py` draws them; the SVGs are pasted inline in `case-studies/README.md` and `insights/README.md` | Shown on the case study and Insights indexes |
 | Reusable graphics that are not case study figures | `assets/images/dictionary/` | No |
 | Logo | `assets/images/brand/` | Used across the site |
 
@@ -44,12 +44,12 @@ The v1.2 styles are in `assets/css/custom.css`, section 17. Nothing in v1.0 was 
 
 | Class | What it is |
 | --- | --- |
-| `body.page-editorial` | Added by the article layout plugin in `index.html` to every `/case-studies/` page, including the index. Sets 17px prose, the 68-character measure and the 800px column |
+| `body.page-editorial` | Added by the article layout plugin in `index.html` to every `/case-studies/` page, including the index, to Insights articles and (from v1.3.2) to the Insights index, `/insights/` only. Sets 17px prose, the 68-character measure and the 800px column |
 | `figure.pa-figure` | A figure: fine rules above and below, heading, drawing, caption |
 | `.pa-figure-title` | The figure heading, Inter 600. Add `pa-serif` for the understated serif title of an editorial sequence |
 | `figcaption`, `.pa-fig-num`, `.pa-source` | The caption, its "Figure n." and the source note, all inside `figcaption` (a `figcaption` must be the first or last child of its figure) |
 | `ol.pa-steps` | The editorial sequence: counter numerals in the margin. `pa-dated` with `.pa-step-date` puts a date there instead |
-| `ol.pa-index` | The index list (v1.2.1): `h2.pa-index-title`, whose link covers the whole entry, and `.pa-index-text`, one sentence. No dates, disciplines or findings. The Insights index uses it as it is; the case study index adds `cs-index` (v1.3.1, below) |
+| `ol.pa-index` | The index list (v1.2.1): `h2.pa-index-title`, whose link covers the whole entry, and `.pa-index-text`, one sentence. No dates, disciplines or findings. Both indexes add `cs-index` (case studies v1.3.1, Insights v1.3.2, below) |
 | `.home-latest` | A dated case study lead under the home page product buttons |
 
 Existing styles changed in v1.2:
@@ -66,7 +66,9 @@ To bring a case study up to v1.2:
 3. Add `DESIGN_SYSTEM = '1.2'` to the page's graphics set, redraw it, and run the label check: no label clipped or overlapping, none below the floors.
 4. Check the page at 1280px and 390px, light and dark, and at 200% zoom.
 
-## Version 1.3.1: the case study index
+## Version 1.3.1: the case study index (and 1.3.2: the Insights index)
+
+The Insights index uses the same classes; the `cs-` prefix covers both indexes. Version 1.3.2 also adds `.cs-thumb .th-dot.s` (a stroke in the secondary text colour) and makes the Insights index an editorial page in `index.html`.
 
 The styles are in `assets/css/custom.css`, section 17, after `ol.pa-index`.
 
@@ -75,9 +77,10 @@ The styles are in `assets/css/custom.css`, section 17, after `ol.pa-index`.
 | `ol.pa-index.cs-index` | The case study index: two columns above 700px, one at 700px and below. Fine rules between rows run the full width |
 | `svg.cs-thumb` | An entry's thumbnail, inline SVG, 360 x 200 viewBox. Its shapes take `th-*` classes (`th-panel`, `th-navy`, `th-teal`, `th-gold`, `th-rule`, `th-dot`, `th-band-1` to `th-band-3`) with `f` for a fill or `s` for a stroke; the stylesheet maps them to the tokens in light and dark mode |
 | `.cs-index-label` | The label: 14px Inter in the muted teal text colour |
-| `.cs-index-more` | "Read case study", styled as a link. The title's link already covers the entry, so it carries `aria-hidden="true"` and is not a second link |
+| `.cs-index-meta` | Insights only (v1.3.2): the byline and month and year, directly under the title, 14px in the secondary text colour |
+| `.cs-index-more` | "Read case study" or "Read article", styled as a link. The title's link already covers the entry, so it carries `aria-hidden="true"` and is not a second link |
 
-To add a thumbnail: add a drawing function to `infra/graphics/make_thumbs.py` and an entry in its `FILES` list, run `python3 infra/graphics/make_thumbs.py --out /tmp/cs-thumbs` outside the repository (it needs Python 3 and rsvg-convert), check the light and dark PNGs it writes there, then paste the SVG inline in `case-studies/README.md` and in the gallery. Never commit the PNGs. The script's colour table repeats the token values only to draw those PNGs; keep it in step with the tokens.
+To add a thumbnail: add a drawing function to `infra/graphics/make_thumbs.py` and an entry in its `FILES` list, run `python3 infra/graphics/make_thumbs.py --out /tmp/cs-thumbs` outside the repository (it needs Python 3 and rsvg-convert), check the light and dark PNGs it writes there, then paste the SVG inline in `case-studies/README.md` or `insights/README.md` and in the gallery. Never commit the PNGs. The script's colour table repeats the token values only to draw those PNGs; keep it in step with the tokens.
 
 ## Graphics
 

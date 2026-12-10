@@ -8,9 +8,9 @@ Instructions for anyone changing this website: people, Claude, Gemini, Copilot a
 - **The `main` branch is the live website.** Anything merged into `main` goes live. Work on a branch and open a pull request. Only merge when the site owner has approved it.
 - After changing pages, run `node infra/gen-pages.mjs` (needs `marked@18`) and `./infra/gen-search-paths.sh`. The "Generate pages" workflow also runs them on `main`.
 
-## Design system: v1.3.1
+## Design system: v1.3.2
 
-All styling follows the **Website Design System v1.3.1** (v1.2 with a new serif, home page and case study index, December 2026): [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.1.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.1.pdf). New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.3.1.
+All styling follows the **Website Design System v1.3.2** (v1.2 with a new serif, home page, case study index and Insights index, December 2026): [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.1.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.1.pdf). New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.3.2.
 
 - This is a refinement, not a rebrand. Keep the logo, the brand colours, Source Serif 4 and Inter, the navigation, the site structure and approved content. The PDF illustrates v1.2.1 in Playfair Display; the site's serif is Source Serif 4, regular weight.
 - Colours, fonts, spacing and widths come from the design tokens in `assets/css/custom.css`, section 1. Use the `--pa-*` variables. Do not write new colour values into rules, add near-duplicate colours, or add another stylesheet.
@@ -19,7 +19,7 @@ All styling follows the **Website Design System v1.3.1** (v1.2 with a new serif,
 
 ### Editorial pages and functional tools
 
-- **Editorial pages** (case studies, the case study index and Insights articles) use the editorial layout: 17px prose, about 68 characters a line, figures to 800px. `index.html` adds `body.page-editorial` on `/case-studies/` pages and on Insights articles.
+- **Editorial pages** (case studies, the case study index, the Insights index and Insights articles) use the editorial layout: 17px prose, about 68 characters a line, figures to 800px. `index.html` adds `body.page-editorial` on `/case-studies/` pages, on the Insights index (`/insights/` only) and on Insights articles.
 - **Functional pages** (Tariff Grouper guidance, Health Economics Toolkit, calculators) keep their interface styles. Panels, inputs, controls and product buttons are allowed there.
 - **Home page:** six sections (hero, signature graphic, clients and reach, selected case studies, insights and tools, work with us). The Tariff Grouper and Health Economics Toolkit stay the primary actions in the hero. Keep the full client list.
 
@@ -42,7 +42,7 @@ Gradients, shadows, pill badges, icons in circles, filled numeral squares, alter
 - Text is Arial and colours come from the house palette only. Keep text inside a graphic to labels; titles, explanations and sources go in the page. Steps are solid dots; one gold dot marks the highlight. No rings, glows or gradients, and timelines are straight.
 - Labels: at least 12 units in a desktop drawing and 13 in a phone drawing (13px on screen). The v1.2 sets enforce this; check for clipped or overlapping labels after drawing.
 - Put each graphic in a `pa-figure` as a pair of images with class `cs-fig cs-fig-wide` and `cs-fig cs-fig-narrow`, and add it to `style-guide/vector-gallery.html` under its family.
-- Exception: the case study index thumbnails. They are drawn by `infra/graphics/make_thumbs.py`, have no text and no phone version, and are pasted inline in `case-studies/README.md` so they follow dark mode through the `cs-thumb` classes. Rules: `style-guide/README.md`, "Case study index".
+- Exception: the index thumbnails for case studies and Insights. They are drawn by `infra/graphics/make_thumbs.py`, have no text and no phone version, and are pasted inline in `case-studies/README.md` and `insights/README.md` so they follow dark mode through the `cs-thumb` classes. Rules: `style-guide/README.md`, "Case study index" and "Insights index".
 
 ## Before any visual change goes live
 
@@ -69,6 +69,10 @@ Each case study is its own branch and pull request, independent of the others.
 3. Draw its graphics in `infra/graphics/sets/<slug>.py` with `DESIGN_SYSTEM = '1.2'`. Run `python3 infra/graphics/pwa_graphics.py <slug>`.
 4. Add a 1200 × 627 PNG sharing image to `assets/images/og/`.
 5. Add the case study to the index in `case-studies/README.md`: an entry in `ol.pa-index.cs-index` with a thumbnail, a label, its title, one sentence that does not repeat the title, and "Read case study", as in the existing entries. Draw the thumbnail with `infra/graphics/make_thumbs.py` from one of the case study's own figures, paste the SVG inline (not as `<img>`), and add it to the vector gallery. Order the index by importance, not date. No dates, disciplines or headline numbers on the index: they belong on the case study page. The thumbnails and labels are part of the design system (v1.3.1): do not turn the index back into a text-only list.
+
+## Publishing an Insights article
+
+Follow the note at the foot of `insights/README.md`. The Insights index uses the same entry form as the case study index, plus a byline and the month and year directly under the title ("Bella Grant · December 2026"); newest first. Case study entries have no byline or date.
 6. Regenerate pages and search, check desktop and phone in light and dark, then open the pull request.
 
 ## Writing

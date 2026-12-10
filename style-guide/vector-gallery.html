@@ -81,7 +81,7 @@ html[data-theme="dark"] { --th-panel: #172033; --th-navy: #9db8dd; --th-rule: #4
 .cs-thumb .th-teal.f { fill: var(--th-teal); } .cs-thumb .th-teal.s { stroke: var(--th-teal); }
 .cs-thumb .th-gold.f { fill: var(--th-gold); } .cs-thumb .th-gold.s { stroke: var(--th-gold); }
 .cs-thumb .th-rule.s { stroke: var(--th-rule); }
-.cs-thumb .th-dot.f { fill: var(--th-dot); }
+.cs-thumb .th-dot.f { fill: var(--th-dot); } .cs-thumb .th-dot.s { stroke: var(--th-dot); }
 .cs-thumb .th-band-1.f { fill: var(--th-band-1); } .cs-thumb .th-band-2.f { fill: var(--th-band-2); } .cs-thumb .th-band-3.f { fill: var(--th-band-3); }
 @media (max-width: 700px) { .thumbs { grid-template-columns: 1fr; } }
 footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px; font-size: 0.9rem; color: var(--muted); }
@@ -121,7 +121,7 @@ footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px;
   <a href="#cost">Cost and funding</a>
   <a href="#matrices">Matrices</a>
   <a href="#timelines">Timelines</a>
-  <a href="#thumbnails">Case study thumbnails</a>
+  <a href="#thumbnails">Index thumbnails</a>
 </nav>
 
 <section class="family" id="sequences">
@@ -438,8 +438,8 @@ footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px;
 </section>
 
 <section class="family" id="thumbnails">
-  <h2>Case study thumbnails</h2>
-  <p>One per entry on the case study index (v1.3.1). Each is drawn from one of that case study's own figures with all text removed, by <code>infra/graphics/make_thumbs.py</code>. Unlike the graphics above, a thumbnail is pasted inline in the page, has no phone version and no white panel, and follows dark mode. It carries <code>aria-hidden="true"</code>: the title next to it carries the meaning. Rules: <a href="/style-guide/#case-study-index">design system guide, case study index</a>.</p>
+  <h2>Index thumbnails</h2>
+  <p>One per entry on the case study index (v1.3.1) and the Insights index (v1.3.2). Each is drawn from one of that case study's or article's own figures with all text removed, by <code>infra/graphics/make_thumbs.py</code>. Unlike the graphics above, a thumbnail is pasted inline in the page, has no phone version and no white panel, and follows dark mode. It carries <code>aria-hidden="true"</code>: the title next to it carries the meaning. Rules: design system guide, <a href="/style-guide/#case-study-index">case study index</a> and <a href="/style-guide/#insights-index">Insights index</a>.</p>
 
   <article id="thumb-sexual-health-tariff">
     <h3>Sexual health tariff</h3>
@@ -486,6 +486,29 @@ footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px;
     </dl>
     <div class="thumbs">
       <figure><svg class="cs-thumb" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect class="th-panel f" width="360" height="200"/><path class="th-navy s" d="M90 82 Q180 36 270 82" stroke-width="2" stroke-linecap="round"/><rect class="th-band-1 f" x="40" y="92" width="88" height="16"/><rect class="th-band-2 f" x="136" y="92" width="88" height="16"/><rect class="th-band-3 f" x="232" y="92" width="88" height="16"/><line class="th-navy s" x1="132" y1="84" x2="132" y2="116" stroke-width="1.2"/><line class="th-navy s" x1="228" y1="84" x2="228" y2="116" stroke-width="1.2"/><path class="th-navy s" d="M270 118 Q180 164 90 118" stroke-width="2" stroke-linecap="round"/></svg><figcaption>Inline SVG, 360 x 200, follows the mode switch above</figcaption></figure>
+    </div>
+  </article>
+  <article id="thumb-evaluation-starts-before-investment">
+    <h3>Insights: Evaluation starts before investment</h3>
+    <dl class="meta">
+      <dt>Shows</dt><dd>Decisions made separately (four disconnected segments) against integrated investment design: three strands drawn together before award, leading to an evidence-informed decision (gold).</dd>
+      <dt>Drawn from</dt><dd>"Fragmented and integrated investment design" (<code>esbi-fig1-design</code>)</dd>
+      <dt>Used on</dt><dd><a href="/insights/">Insights index</a>, entry for <a href="/insights/evaluation-starts-before-investment">Evaluation starts before investment</a></dd>
+    </dl>
+    <div class="thumbs">
+      <figure><svg class="cs-thumb" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect class="th-panel f" width="360" height="200"/><circle class="th-dot f" cx="40" cy="58" r="4"/><line class="th-dot s" x1="40" y1="58" x2="98" y2="58" stroke-width="1.5"/><line class="th-dot s" x1="98" y1="52" x2="98" y2="64" stroke-width="1.5"/><circle class="th-dot f" cx="113" cy="58" r="4"/><line class="th-dot s" x1="113" y1="58" x2="171" y2="58" stroke-width="1.5"/><line class="th-dot s" x1="171" y1="52" x2="171" y2="64" stroke-width="1.5"/><circle class="th-dot f" cx="186" cy="58" r="4"/><line class="th-dot s" x1="186" y1="58" x2="244" y2="58" stroke-width="1.5"/><line class="th-dot s" x1="244" y1="52" x2="244" y2="64" stroke-width="1.5"/><circle class="th-dot f" cx="259" cy="58" r="4"/><line class="th-dot s" x1="259" y1="58" x2="317" y2="58" stroke-width="1.5"/><line class="th-dot s" x1="317" y1="52" x2="317" y2="64" stroke-width="1.5"/><line class="th-rule s" x1="40" y1="88" x2="320" y2="88" stroke-width="0.8"/><path class="th-teal s" d="M40 112 H96 C122 112 124 136 150 136" stroke-width="2.2" stroke-linecap="round"/><path class="th-teal s" d="M40 136 H96 C122 136 124 136 150 136" stroke-width="2.2" stroke-linecap="round"/><path class="th-teal s" d="M40 160 H96 C122 160 124 136 150 136" stroke-width="2.2" stroke-linecap="round"/><line class="th-navy s" x1="150" y1="136" x2="306" y2="136" stroke-width="2.5"/><circle class="th-navy f" cx="150" cy="136" r="5"/><circle class="th-navy f" cx="212" cy="136" r="5"/><circle class="th-navy f" cx="262" cy="136" r="5"/><circle class="th-gold f" cx="314" cy="136" r="6.5"/></svg><figcaption>Inline SVG, 360 x 200, follows the mode switch above</figcaption></figure>
+    </div>
+  </article>
+
+  <article id="thumb-what-is-health-economics-for">
+    <h3>Insights: What is health economics for?</h3>
+    <dl class="meta">
+      <dt>Shows</dt><dd>Treating at the centre (navy), preventing around it (teal), changing structures furthest out (gold). The rings are evenly spaced on purpose: no implied sizes.</dd>
+      <dt>Drawn from</dt><dd>The three levels figure (<code>three-levels-rings</code>)</dd>
+      <dt>Used on</dt><dd><a href="/insights/">Insights index</a>, entry for <a href="/insights/what-is-health-economics-for">What is health economics for?</a></dd>
+    </dl>
+    <div class="thumbs">
+      <figure><svg class="cs-thumb" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect class="th-panel f" width="360" height="200"/><line class="th-rule s" x1="40" y1="172" x2="320" y2="172" stroke-width="1"/><path class="th-gold s" d="M54 172 A126 126 0 0 1 306 172" stroke-width="2.5"/><path class="th-teal s" d="M96 172 A84 84 0 0 1 264 172" stroke-width="2.2"/><path class="th-navy f" d="M138 172 A42 42 0 0 1 222 172 Z"/></svg><figcaption>Inline SVG, 360 x 200, follows the mode switch above</figcaption></figure>
     </div>
   </article>
 </section>
