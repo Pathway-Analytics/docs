@@ -6,9 +6,9 @@ description: The Pathway Analytics website design system: colours, type, editori
 
 Version 1.3, December 2026. Version 1.3 replaces Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
 
-Version 1.2 refines version 1.0. It is not a rebrand: the logo, colours, typefaces, navigation, site structure and approved case study content are unchanged. It adds editorial rules for case studies and their figures: reading size and line length, figure type, journal-style captions and source notes, one numbering treatment, and a list of what to avoid. The illustrated reference is the [Website Design Guide v1.2](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/PWA_Website_Design_Guide_v1.2.pdf) (PDF). Version 1.0 is kept for the record in [`style-guide/_v1.0.md`](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/_v1.0.md).
+Version 1.2 refines version 1.0. It is not a rebrand: the logo, colours, typefaces, navigation, site structure and approved case study content are unchanged. It adds editorial rules for case studies and their figures: reading size and line length, figure type, journal-style captions and source notes, one numbering treatment, and a list of what to avoid. The illustrated reference is the [Website Design Guide v1.2.1](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/PWA_Website_Design_Guide_v1.2.1.pdf) (PDF, 9 December 2026). Version 1.0 is kept for the record in [`style-guide/_v1.0.md`](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/_v1.0.md).
 
-The PDF illustrates version 1.2 and was made with a substitute serif. Since version 1.3 the website serif is Source Serif 4. Where the PDF and this page differ, this page applies.
+The PDF illustrates version 1.2.1 and is set in Playfair Display. Since version 1.3 the website serif is Source Serif 4, and the home page and signature graphic have changed. Where the PDF and this page differ, this page applies.
 
 Version 1.2 is the default for every new page and case study. A change to the design system itself is made in its own pull request, updating the tokens, this guide and the gallery together.
 
@@ -255,6 +255,22 @@ These are editorial rules. Functional panels, inputs, controls and the primary p
 3. Get approval on the previews. Then change the shared tokens and the reusable figure code, never a one-off style.
 4. A design change does not change approved copy, data, links, attribution or method.
 5. Before merging, check hierarchy, contrast, zoom, wrapping, captions, links, source clearance and that no private material or metadata is included.
+
+## Websites and Word reports
+
+Pathway Analytics has two complementary house styles that share one corporate identity: this guide for the website and other digital pages, and the report house style (version 2.1) for Word reports and working notes. The report house style and its Word template are kept centrally, not in this repository.
+
+What the two share:
+
+- The master logo and its rules.
+- The brand colours and their text-safe versions: navy `#14335A`, teal `#518386` (text `#3F6B6E`), gold `#C9A24A` (text `#7A5C1A`), body text `#1F2933`, secondary text `#5F6B7A`, pale panel `#F4F6F8`.
+- The default chart palette: the six categorical colours and the sequential ramp in [Charts](#charts), used where a project has no approved palette of its own.
+- Graphics: Arial labels on a white canvas, so one SVG file works on the website and in Word and PowerPoint.
+
+Where they differ, on purpose:
+
+- Type: the website uses Source Serif 4 and Inter; Word reports use Calibri.
+- Rules: the website divider is `#E3E6EA`; Word tables use a darker `#D3D3D3` rule so that they print clearly. `#E3E6EA` remains the chart gridline in both.
 
 ## What belongs in this repository
 
