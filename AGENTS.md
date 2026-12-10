@@ -8,11 +8,11 @@ Instructions for anyone changing this website: people, Claude, Gemini, Copilot a
 - **The `main` branch is the live website.** Anything merged into `main` goes live. Work on a branch and open a pull request. Only merge when the site owner has approved it.
 - After changing pages, run `node infra/gen-pages.mjs` (needs `marked@18`) and `./infra/gen-search-paths.sh`. The "Generate pages" workflow also runs them on `main`.
 
-## Design system: v1.2, frozen
+## Design system: v1.3
 
-All styling follows the **Website Design System v1.2**: [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.pdf). It is frozen. New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.2.
+All styling follows the **Website Design System v1.3** (v1.2 with a new serif and home page, December 2026): [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.pdf). It is frozen. New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.2.
 
-- This is a refinement, not a rebrand. Keep the logo, the brand colours, Playfair Display and Inter, the navigation, the site structure and approved content. The PDF uses a substitute serif for production reasons only; the site's serif is Playfair Display.
+- This is a refinement, not a rebrand. Keep the logo, the brand colours, Source Serif 4 and Inter, the navigation, the site structure and approved content. The PDF uses a substitute serif for production reasons only; the site's serif is Playfair Display.
 - Colours, fonts, spacing and widths come from the design tokens in `assets/css/custom.css`, section 1. Use the `--pa-*` variables. Do not write new colour values into rules, add near-duplicate colours, or add another stylesheet.
 - A change to the design system itself goes in its own pull request, never inside a content change. Change the tokens, the guide and the gallery together.
 - Technical notes: [`style-guide/_implementation.md`](style-guide/_implementation.md).
@@ -21,13 +21,13 @@ All styling follows the **Website Design System v1.2**: [`style-guide/README.md`
 
 - **Editorial pages** (case studies, the case study index and Insights articles) use the editorial layout: 17px prose, about 68 characters a line, figures to 800px. `index.html` adds `body.page-editorial` on `/case-studies/` pages and on Insights articles.
 - **Functional pages** (Tariff Grouper guidance, Health Economics Toolkit, calculators) keep their interface styles. Panels, inputs, controls and product buttons are allowed there.
-- **Home page:** keep its architecture. The Tariff Grouper and Health Economics Toolkit stay the primary actions in the hero.
+- **Home page:** six sections (hero, signature graphic, clients and reach, selected case studies, insights and tools, work with us). The Tariff Grouper and Health Economics Toolkit stay the primary actions in the hero. Keep the full client list.
 
 ### Figures
 
 - Every figure is a `<figure class="pa-figure">`: a short heading (`pa-figure-title`), the drawing or HTML, then `<figcaption>` with `<span class="pa-fig-num">Figure n.</span>`, the caption, and `<span class="pa-source">Source: ...</span>`. Number figures in page order. No blank lines inside the block.
 - Sizes as shown on screen: figure heading 15px, caption 14px, source note 13px (never below 12px), labels inside graphics 13px minimum. Figure text is smaller than the prose.
-- The preferred reference for processes, methods and chronologies is the editorial sequence, `ol.pa-steps` (dated: `pa-dated`): Playfair numerals in dark gold, semibold step titles, regular text, fine rules, no box. For a chain of statements, one plain `<p>` per step. It is shown in the guide and the gallery.
+- The preferred reference for processes, methods and chronologies is the editorial sequence, `ol.pa-steps` (dated: `pa-dated`): Source Serif 4 numerals in dark gold, semibold step titles, regular text, fine rules, no box. For a chain of statements, one plain `<p>` per step. It is shown in the guide and the gallery.
 - State units, period, denominator, comparator and source where they apply, and whether figures are illustrative, modelled or observed. Every source must be published or cleared; "Pathway Analytics schematic" for a diagram of a method.
 
 ### What to avoid on editorial pages and in figures

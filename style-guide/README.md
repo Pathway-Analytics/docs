@@ -4,11 +4,11 @@ description: The Pathway Analytics website design system: colours, type, editori
 
 # Website design system
 
-Version 1.2, November 2026, frozen, with one amendment in December 2026 (1.2.1, the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
+Version 1.3, December 2026. Version 1.3 replaces Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
 
 Version 1.2 refines version 1.0. It is not a rebrand: the logo, colours, typefaces, navigation, site structure and approved case study content are unchanged. It adds editorial rules for case studies and their figures: reading size and line length, figure type, journal-style captions and source notes, one numbering treatment, and a list of what to avoid. The illustrated reference is the [Website Design Guide v1.2](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/PWA_Website_Design_Guide_v1.2.pdf) (PDF). Version 1.0 is kept for the record in [`style-guide/_v1.0.md`](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/_v1.0.md).
 
-The PDF was made with a substitute serif because Playfair Display was not available to the tool that produced it. The website typeface is Playfair Display.
+The PDF illustrates version 1.2 and was made with a substitute serif. Since version 1.3 the website serif is Source Serif 4. Where the PDF and this page differ, this page applies.
 
 Version 1.2 is the default for every new page and case study. A change to the design system itself is made in its own pull request, updating the tokens, this guide and the gallery together.
 
@@ -28,6 +28,12 @@ The master logo is the two-colour Pathway Analytics logo: "Pathway" in navy over
 - Keep using the PNG files until a faithful vector version exists; that will replace `wordmark-on-light.svg`.
 - Do not redraw, retype, recolour or stretch the logo, or swap in the single-colour wordmark. Keep its clear space and proportions.
 - The spaced capitals belong to the logo only.
+
+### Browser icons
+
+White "PWA" on teal `#3F6B6E` (`--pa-teal-text`), drawn from one master by `infra/icons/make_icons.py` into `assets/icons/`. The 16px icon is drawn pixel by pixel so it stays sharp in a browser tab. The same icon is the mark in the menu bar on phones.
+
+- Link the ICO and PNG files only. Do not link `favicon.svg`: browsers would prefer it and scale it down, losing the sharp 16px version. It is the master file.
 
 ## Colours
 
@@ -50,7 +56,7 @@ Navy and teal come from the logo; gold is the accent. Each brand colour stands f
 - Brand colours identify disciplines when they are used to mean a discipline. Analytical colours carry data: see [Charts](#charts).
 - Use colour sparingly. Never alternate colours for variety: a change of colour implies a difference in meaning.
 - Dark gold is the one colour for editorial numbering and dates. Used that way it identifies no discipline.
-- Patient advocacy has no colour of its own: it is shown by the patient at the centre of the signature graphic.
+- Patient advocacy has no colour of its own: it is shown by the patient's pathway in the signature graphic.
 
 ## Dark mode
 
@@ -82,13 +88,13 @@ Typography sets the hierarchy. A figure supports the argument, so its text is sm
 | --- | --- | --- |
 | Running text, case studies | 17px, line height 1.6 | Inter 400 |
 | Running text, other pages | 16px, line height 1.7 | Inter 400 |
-| Page titles and editorial headlines | Existing title sizes | Playfair Display 400, used selectively |
+| Page titles and editorial headlines | Existing title sizes | Source Serif 4 400, used selectively |
 | Section headings | Existing sizes | Inter 600 to 700 |
 | Figure heading | 15px | Inter 600 |
 | Figure caption and explanation | 14px | Inter 400 |
 | Labels inside graphics | 13px minimum, as rendered | Arial, Helvetica, sans-serif |
 | Source and provenance notes | 13px (never below 12px) | Inter 400 |
-| Step numerals, dates and headline figures | Set by context | Playfair Display 400; old-style figures for numerals and dates |
+| Step numerals, dates and headline figures | Set by context | Source Serif 4 400; old-style figures for numerals and dates |
 
 - On case study pages, running text is about 68 characters a line (578px). Figures may run wider, to 800px.
 - Inter in HTML and in graphics drawn in the page. Arial, Helvetica, sans-serif in SVG files, so they render the same in browsers and Office.
@@ -113,7 +119,7 @@ The site has one visual identity and two treatments.
 
 **Functional pages** are the Tariff Grouper guidance, the Health Economics Toolkit and any calculator. They keep their interface styles. Purposeful panels, inputs, controls, tables and primary product actions are allowed: the editorial exclusions below are not a ban on usable software. In a calculator, keep inputs and results clearly separate and label illustrative figures as illustrative.
 
-**The home page** keeps its architecture. The Tariff Grouper and the Health Economics Toolkit stay as the primary actions in the hero. A dated, cleared case study lead may sit beside them, never in place of them.
+**The home page** has six sections, in this order: the hero, with the Tariff Grouper and the Health Economics Toolkit as its primary actions; the signature graphic; clients and reach, on the one shaded panel, with every client group listed; selected case studies; insights, tools and resources; and the work with us panel. Do not add sections or shorten the client list without approval.
 
 ## Figures
 
@@ -150,7 +156,7 @@ This is the preferred model for processes, methods and chronologies, and the vis
 </figure>
 
 - An understated serif title, not a promotional headline.
-- Margin numerals in Playfair Display, dark gold, one treatment for every step. No filled squares, badges or arrows, and no alternating colours.
+- Margin numerals in Source Serif 4, dark gold, one treatment for every step. No filled squares, badges or arrows, and no alternating colours.
 - Semibold step titles, regular explanatory text, fine rules that start at the text column, modest white space. No enclosing card.
 - For a chronology, put the date in the margin instead of the number (`<ol class="pa-steps pa-dated">` with `<span class="pa-step-date">`).
 - For a chain of statements, such as an argument in an article, give each step one plain sentence (`<li><p>...</p></li>`): regular weight, no title.
@@ -179,7 +185,7 @@ This is the preferred model for processes, methods and chronologies, and the vis
 | Matrices | Options or components against criteria | Explicit headings and labels; no invented scores or rankings |
 | Timelines | Events in order | Mark schematic spacing as schematic, or use proportional intervals when timing matters |
 
-The signature graphic, three disciplines converging on the patient, is for the home page and sharing images. Do not repeat it elsewhere on the site.
+The signature graphic, three strands (strategy, health economics and digital solutions) woven into the patient's pathway, is for the home page and sharing images. It is drawn in the page, so it follows dark mode; on phones the disciplines become text above a shorter woven line, never a shrunken copy. Continuous lines in navy, teal and gold only: no icons, arrows or boxes. Do not repeat it elsewhere on the site.
 
 ### Evidence conventions
 
@@ -262,7 +268,8 @@ Everything in this repository can be read by anyone on GitHub, including files k
 
 | Version | Date | What changed | Status |
 | --- | --- | --- | --- |
+| 1.3 | December 2026 | Source Serif 4 (regular) replaces Playfair Display as the website serif; woven signature graphic; six-section home page; PWA browser icons | Current |
 | 1.2.1 | December 2026 | The case study index: title and one sentence per entry, ordered by importance; no dates, disciplines or findings. Supersedes the index concept in the v1.2 PDF | Current |
-| 1.2 | November 2026 | Editorial pages, figure type, captions and sources, the editorial sequence, exclusions, the editorial and functional distinction | Current, frozen |
+| 1.2 | November 2026 | Editorial pages, figure type, captions and sources, the editorial sequence, exclusions, the editorial and functional distinction | Current, except the serif (see 1.3) |
 | 1.1 | November 2026 | A boxed visual treatment, proposed and not merged | Superseded |
 | 1.0 | November 2026 | Tokens, colours, dark mode, graphics rules, chart colours, vector gallery | Kept in `_v1.0.md` |
