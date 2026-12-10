@@ -1,5 +1,4 @@
 - [Pathway Analytics](/)
-- [Our Expertise](/?id=our-expertise)
 - [Case Studies](/case-studies/)
 - [Digital Solutions](/sexual-health-tariff/)
 - [Tools & Resources](/healthcare-economics-toolkit/)
