@@ -17,6 +17,7 @@ The rules are in [README.md](README.md). This file covers where they live, how t
 | Graphics | `infra/graphics/`: `pwa_graphics.py` draws them, `pwa_style.py` holds the shared rules, `sets/` has one file per case study | No |
 | Instructions for people and AI assistants working on the site | `AGENTS.md` (and `CLAUDE.md`, which points to it) at the repository root | No: excluded from pages and search |
 | Case study figures | `assets/images/case-studies/` | Shown on case study pages |
+| Case study index thumbnails (v1.3.1) | `infra/graphics/make_thumbs.py` draws them; the SVGs are pasted inline in `case-studies/README.md` | Shown on the case study index |
 | Reusable graphics that are not case study figures | `assets/images/dictionary/` | No |
 | Logo | `assets/images/brand/` | Used across the site |
 
@@ -48,7 +49,7 @@ The v1.2 styles are in `assets/css/custom.css`, section 17. Nothing in v1.0 was 
 | `.pa-figure-title` | The figure heading, Inter 600. Add `pa-serif` for the understated serif title of an editorial sequence |
 | `figcaption`, `.pa-fig-num`, `.pa-source` | The caption, its "Figure n." and the source note, all inside `figcaption` (a `figcaption` must be the first or last child of its figure) |
 | `ol.pa-steps` | The editorial sequence: counter numerals in the margin. `pa-dated` with `.pa-step-date` puts a date there instead |
-| `ol.pa-index` | The case study index (v1.2.1): `h2.pa-index-title`, whose link covers the whole entry, and `.pa-index-text`, one sentence. No dates, disciplines or findings |
+| `ol.pa-index` | The index list (v1.2.1): `h2.pa-index-title`, whose link covers the whole entry, and `.pa-index-text`, one sentence. No dates, disciplines or findings. The Insights index uses it as it is; the case study index adds `cs-index` (v1.3.1, below) |
 | `.home-latest` | A dated case study lead under the home page product buttons |
 
 Existing styles changed in v1.2:
@@ -64,6 +65,19 @@ To bring a case study up to v1.2:
 2. Replace a process or chronology drawn as text in an SVG with an `ol.pa-steps` sequence, keeping the same wording.
 3. Add `DESIGN_SYSTEM = '1.2'` to the page's graphics set, redraw it, and run the label check: no label clipped or overlapping, none below the floors.
 4. Check the page at 1280px and 390px, light and dark, and at 200% zoom.
+
+## Version 1.3.1: the case study index
+
+The styles are in `assets/css/custom.css`, section 17, after `ol.pa-index`.
+
+| Class | What it is |
+| --- | --- |
+| `ol.pa-index.cs-index` | The case study index: two columns above 700px, one at 700px and below. Fine rules between rows run the full width |
+| `svg.cs-thumb` | An entry's thumbnail, inline SVG, 360 x 200 viewBox. Its shapes take `th-*` classes (`th-panel`, `th-navy`, `th-teal`, `th-gold`, `th-rule`, `th-dot`, `th-band-1` to `th-band-3`) with `f` for a fill or `s` for a stroke; the stylesheet maps them to the tokens in light and dark mode |
+| `.cs-index-label` | The label: 14px Inter in the muted teal text colour |
+| `.cs-index-more` | "Read case study", styled as a link. The title's link already covers the entry, so it carries `aria-hidden="true"` and is not a second link |
+
+To add a thumbnail: add a drawing function to `infra/graphics/make_thumbs.py` and an entry in its `FILES` list, run `python3 infra/graphics/make_thumbs.py --out /tmp/cs-thumbs` outside the repository (it needs Python 3 and rsvg-convert), check the light and dark PNGs it writes there, then paste the SVG inline in `case-studies/README.md` and in the gallery. Never commit the PNGs. The script's colour table repeats the token values only to draw those PNGs; keep it in step with the tokens.
 
 ## Graphics
 

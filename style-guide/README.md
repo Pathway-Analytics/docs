@@ -4,7 +4,7 @@ description: The Pathway Analytics website design system: colours, type, editori
 
 # Website design system
 
-Version 1.3, December 2026. Version 1.3 replaces Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
+Version 1.3.1, December 2026. Version 1.3.1 gives each entry in the case study index a thumbnail and a label, in two columns (see [Case study index](#case-study-index)). Version 1.3 replaced Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
 
 Version 1.2 refines version 1.0. It is not a rebrand: the logo, colours, typefaces, navigation, site structure and approved case study content are unchanged. It adds editorial rules for case studies and their figures: reading size and line length, figure type, journal-style captions and source notes, one numbering treatment, and a list of what to avoid. The illustrated reference is the [Website Design Guide v1.2.1](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/PWA_Website_Design_Guide_v1.2.1.pdf) (PDF, 9 December 2026). Version 1.0 is kept for the record in [`style-guide/_v1.0.md`](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/_v1.0.md).
 
@@ -75,6 +75,7 @@ Dark mode is a dark interface around light figures.
 | Focus ring | `#8CC2C4` |
 
 - HTML editorial figures, such as numbered sequences and the case study index, sit on the page background in both modes, in the dark mode text colours.
+- Case study index thumbnails are drawn in the page, so they follow dark mode: their pale panel becomes the dark panel and navy becomes the dark mode navy text colour.
 - Analytical graphics (SVG files) keep their white canvas, with 16px padding, so one file works on the page, in dark mode and in Word and PowerPoint. The canvas grows outwards by its padding, so the drawing and its labels keep their size.
 - Text inside the canvas stays dark. Never set light text on the light canvas.
 - Headings, captions and source notes sit outside the canvas, in the dark mode text colours.
@@ -115,11 +116,35 @@ Typography sets the hierarchy. A figure supports the argument, so its text is sm
 
 The site has one visual identity and two treatments.
 
-**Editorial pages** are the case studies, the case study index and Insights articles. They use the editorial layout (`page-editorial`): 17px prose at about 68 characters a line, figures to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. The index is a plain list: each entry is the title and one sentence, and the whole entry is the link. Order it by importance, not date. Dates, disciplines and headline numbers belong on each case study page, not the index.
+**Editorial pages** are the case studies, the case study index and Insights articles. They use the editorial layout (`page-editorial`): 17px prose at about 68 characters a line, figures to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. The case study index gives each entry a thumbnail and a label (see [Case study index](#case-study-index)); the Insights index is a plain list of titles and one sentence each. In both, the whole entry is the link. Order the case study index by importance, not date. Dates, disciplines and headline numbers belong on each case study page, not the index.
 
 **Functional pages** are the Tariff Grouper guidance, the Health Economics Toolkit and any calculator. They keep their interface styles. Purposeful panels, inputs, controls, tables and primary product actions are allowed: the editorial exclusions below are not a ban on usable software. In a calculator, keep inputs and results clearly separate and label illustrative figures as illustrative.
 
 **The home page** has six sections, in this order: the hero, with the Tariff Grouper and the Health Economics Toolkit as its primary actions; the signature graphic; clients and reach, on the one shaded panel, with every client group listed; selected case studies; insights, tools and resources; and the work with us panel. Do not add sections or shorten the client list without approval.
+
+### Case study index
+
+Version 1.3.1. The index (`ol.pa-index.cs-index` in `case-studies/README.md`) runs in two columns on desktop and one column at 700px and below. Fine rules run between rows. No cards, boxes, rounded corners or shadows, and no full-width featured entry.
+
+Each entry, in this order:
+
+- a thumbnail (below)
+- a label in the muted teal text colour: what kind of work it was, not the discipline or method
+- the title, in the site serif; its link covers the whole entry
+- one sentence that does not repeat the title
+- "Read case study"
+
+Order the entries by importance, not date. No dates, headline numbers, discipline tags, badges or filters: they belong on the case study page.
+
+Thumbnails:
+
+- Each thumbnail preferably derives from one of that case study's existing figures, with all text removed. Where no figure works, it may instead show the underlying analysis, in the same visual language.
+- A 360 x 200 viewBox, pasted inline in the page (not as `<img>`), using the `cs-thumb` classes and existing colour tokens only, so it follows light and dark mode. Unlike the analytical graphics, a thumbnail has no white canvas and no phone version: it scales with its column.
+- `aria-hidden="true"`: the title next to it carries the meaning.
+- No text, and no proportions or patterns that imply data the case study does not show.
+- Gold marks one feature only: a single stage or point, or one kind of mark, such as the funding gaps.
+- No icons, gradients, shadows or rounded corners.
+- Drawn by `infra/graphics/make_thumbs.py` and shown in the [vector gallery](/style-guide/vector-gallery.html#thumbnails ':ignore').
 
 ## Figures
 
@@ -284,8 +309,9 @@ Everything in this repository can be read by anyone on GitHub, including files k
 
 | Version | Date | What changed | Status |
 | --- | --- | --- | --- |
+| 1.3.1 | December 2026 | The case study index: two columns, and a thumbnail and a label for each entry; thumbnails drawn by `infra/graphics/make_thumbs.py` | Current |
 | 1.3 | December 2026 | Source Serif 4 (regular) replaces Playfair Display as the website serif; woven signature graphic; six-section home page; PWA browser icons | Current |
-| 1.2.1 | December 2026 | The case study index: title and one sentence per entry, ordered by importance; no dates, disciplines or findings. Supersedes the index concept in the v1.2 PDF | Current |
+| 1.2.1 | December 2026 | The case study index: title and one sentence per entry, ordered by importance; no dates, disciplines or findings. Supersedes the index concept in the v1.2 PDF | Superseded by 1.3.1 for the case study index; still the form of the Insights index |
 | 1.2 | November 2026 | Editorial pages, figure type, captions and sources, the editorial sequence, exclusions, the editorial and functional distinction | Current, except the serif (see 1.3) |
 | 1.1 | November 2026 | A boxed visual treatment, proposed and not merged | Superseded |
 | 1.0 | November 2026 | Tokens, colours, dark mode, graphics rules, chart colours, vector gallery | Kept in `_v1.0.md` |
