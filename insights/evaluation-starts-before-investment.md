@@ -158,7 +158,7 @@ Equity needs to be considered from the outset too. A modest improvement across t
 
 ## Healthcare investment due diligence
 
-Before founding Pathway Analytics, I worked in corporate finance and strategy consulting. Much of that work involved examining investment propositions, challenging assumptions and assessing the financial and operational implications of strategic change.
+Before founding Pathway Analytics, I worked in finance and strategy consulting. Much of that work involved examining investment propositions, challenging assumptions and assessing the financial and operational implications of strategic change.
 
 One of the most important lessons was the value of challenging the original question. A detailed financial model is of limited use if the assumptions behind the investment are wrong. There is considerable scope to apply this discipline more systematically to healthcare innovation.
 
@@ -416,7 +416,7 @@ An evaluation should be judged by the decisions it makes possible.
 
 <div class="pa-about">
 <p class="pa-label">About the author</p>
-<p>Bella Grant is the founder and Director of Pathway Analytics, which she set up in 2009. Her background spans corporate finance, strategy consulting, health economics and healthcare system redesign. She has worked with NHS organisations, government departments, commissioners, international funding organisations and industry partners to evaluate and reshape healthcare services, improve value for money and support implementation. <a href="/?id=contact">Get in touch</a>.</p>
+<p>Bella Grant is the founder and Director of Pathway Analytics, which she set up in 2009. Her background spans finance, strategy consulting, health economics and healthcare system redesign. She has worked with NHS organisations, government departments, commissioners, international funding organisations and industry partners to evaluate and reshape healthcare services, improve value for money and support implementation. <a href="/?id=contact">Get in touch</a>.</p>
 </div>
 
 *Sources checked December 2026.*
