@@ -10,9 +10,9 @@ Instructions for anyone changing this website: people, Claude, Gemini, Copilot a
 
 ## Design system: v1.3
 
-All styling follows the **Website Design System v1.3** (v1.2 with a new serif and home page, December 2026): [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.pdf). New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.3.
+All styling follows the **Website Design System v1.3** (v1.2 with a new serif and home page, December 2026): [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.1.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.1.pdf). New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.3.
 
-- This is a refinement, not a rebrand. Keep the logo, the brand colours, Source Serif 4 and Inter, the navigation, the site structure and approved content. The PDF illustrates v1.2 with a substitute serif; the site's serif is Source Serif 4, regular weight.
+- This is a refinement, not a rebrand. Keep the logo, the brand colours, Source Serif 4 and Inter, the navigation, the site structure and approved content. The PDF illustrates v1.2.1 in Playfair Display; the site's serif is Source Serif 4, regular weight.
 - Colours, fonts, spacing and widths come from the design tokens in `assets/css/custom.css`, section 1. Use the `--pa-*` variables. Do not write new colour values into rules, add near-duplicate colours, or add another stylesheet.
 - A change to the design system itself goes in its own pull request, never inside a content change. Change the tokens, the guide and the gallery together.
 - Technical notes: [`style-guide/_implementation.md`](style-guide/_implementation.md).

@@ -9,7 +9,7 @@ The rules are in [README.md](README.md). This file covers where they live, how t
 | What | Where | Public web page? |
 | --- | --- | --- |
 | Design system guide | `style-guide/README.md` | Yes, `/style-guide/`, in the sitemap and search, not in the menu |
-| Illustrated reference (v1.2) | `style-guide/PWA_Website_Design_Guide_v1.2.pdf` | No: a file on GitHub, linked from the guide |
+| Illustrated reference (v1.2.1) | `style-guide/PWA_Website_Design_Guide_v1.2.1.pdf` | No: a file on GitHub, linked from the guide |
 | Version 1.0 guide, kept for the record | `style-guide/_v1.0.md` | No |
 | Design tokens | `assets/css/custom.css`, section 1: the `:root` block and the `html[data-theme="dark"]` block | No: the stylesheet |
 | Vector gallery | `style-guide/vector-gallery.html` | Reachable at `/style-guide/vector-gallery.html`; not in the menu, search or sitemap; `noindex` |
@@ -112,7 +112,7 @@ On the pale panel `#F4F6F8`, ochre falls to 2.97:1, so charts sit on white. In s
 
 ## Status: v1.2
 
-Version 1.2 is the frozen standard. The illustrated reference is `PWA_Website_Design_Guide_v1.2.pdf` in this folder.
+Version 1.2 is the frozen standard. The illustrated reference is `PWA_Website_Design_Guide_v1.2.1.pdf` in this folder (9 December 2026; set in Playfair Display, before the v1.3 serif change).
 
 Applied: the tokens, editorial layout and figure styles; the sexual health tariff case study (figures numbered with captions and sources, the timeline as a dated sequence, graphics redrawn with the label floors); the case study index; the home page refinements; the sexual assault services case study (figures numbered with captions and sources, its set drawn to v1.2, two phone graphics relaid so 13px labels fit, two desktop graphics given more room); the Fast-Track Cities London case study's figure blocks and the cascade graphic's label floor; the Insights article, now an editorial page, with its boxed chain rebuilt as an editorial sequence of statements.
 
