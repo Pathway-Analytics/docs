@@ -1610,58 +1610,6 @@ html[data-theme="dark"] .venn .venn-centre { fill: #111827; stroke: rgba(232, 23
 html[data-theme="dark"] .venn .venn-logo-light { display: none; }
 html[data-theme="dark"] .venn .venn-logo-dark { display: inline; }
 
-/* Reach: a full-width tinted band listing who Pathway Analytics works with,
-   by type. Verified figures and logos can be added here later. */
-.markdown-section .reach {
-  margin: 0 0 56px;
-  padding: 36px 40px 40px;
-  background: var(--pa-surface-sunken);
-  border-radius: var(--pa-radius-card);   /* v1.2: near-square, was 12px */
-}
-html[data-theme="dark"] .markdown-section .reach { background: var(--pa-surface-raised); }
-.markdown-section h2.reach-title {
-  margin: 0 0 24px;
-  padding: 0;
-  border: 0;
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 400;
-  color: var(--pa-text);
-}
-.markdown-section .reach-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px 32px;
-}
-.markdown-section .reach-grid .reach-wide { grid-column: 1 / -1; }
-.markdown-section .reach-wide .reach-names { max-width: 900px; }
-.markdown-section .reach-note {
-  margin: 28px 0 0;
-  padding-top: 20px;
-  border-top: 1px solid rgba(20, 51, 90, 0.15);
-  font-size: 0.95rem;
-  color: var(--pa-text-muted);
-}
-.markdown-section .reach-type {
-  display: block;
-  margin-bottom: 4px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--pa-teal-text);
-}
-.markdown-section .reach-names {
-  display: block;
-  font-size: 0.98rem;
-  line-height: 1.5;
-  color: var(--pa-text);
-}
-@media (max-width: 900px) {
-  .markdown-section .reach { padding: 28px 24px 30px; }
-  .markdown-section .reach-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 600px) {
-  .markdown-section .reach-grid { grid-template-columns: 1fr; gap: 16px; }
-}
 
 /* Five questions: numbered columns divided by fine rules, no boxes. */
 .markdown-section .five-questions {
@@ -1754,7 +1702,7 @@ html[data-theme="dark"] .markdown-section .reach { background: var(--pa-surface-
 html[data-theme="dark"] .app-nav a[href="/?id=work-with-us"] { border-color: #e8eef8; color: #e8eef8; }
 @media (max-width: 1100px) { .app-nav a { padding: 8px 10px; } }
 @media (max-width: 900px) {
-  .app-nav li:nth-child(n+2):nth-child(-n+6) { display: none; }
+  .app-nav li:nth-child(n+2):nth-child(-n+5) { display: none; }
 }
 
 /* ==========================================================================
@@ -1771,22 +1719,6 @@ html[data-theme="dark"] .app-nav a[href="/?id=work-with-us"] { border-color: #e8
   color: var(--pa-text);
 }
 
-/* Our expertise: three columns that continue the graphic's strands */
-.markdown-section .expertise { margin: 0 0 64px; }
-.markdown-section .expertise-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-.markdown-section .expertise-col { padding-top: 18px; border-top: 4px solid; border-radius: 0; }
-.markdown-section .ex-navy { border-top-color: var(--pa-navy); }
-.markdown-section .ex-teal { border-top-color: var(--pa-teal); }
-.markdown-section .ex-gold { border-top-color: var(--pa-gold); }
-.markdown-section h3.ex-name { margin: 0 0 4px; padding: 0; font-family: var(--font-display); font-size: 1.6rem; font-weight: 400; color: var(--pa-navy-text); }
-html[data-theme="dark"] .markdown-section h3.ex-name { color: #e8eef8; }
-.markdown-section .ex-tag { margin: 0 0 16px; font-family: var(--font-display); font-style: italic; font-size: 1.05rem; color: var(--pa-teal-text); }
-.markdown-section ul.ex-list { list-style: none; margin: 0 0 18px; padding: 0; }
-.markdown-section ul.ex-list li { margin: 0; padding: 7px 0; border-bottom: 1px solid var(--pa-border); color: var(--pa-text); }
-.markdown-section ul.ex-list li::before { content: none; }
-.markdown-section a.ex-link { font-weight: 500; color: var(--pa-navy-text); text-decoration: none; }
-.markdown-section a.ex-link::after { content: ' \2192'; }
-html[data-theme="dark"] .markdown-section a.ex-link { color: var(--pa-navy-text); }
 
 /* Insights, tools and resources: three columns under a fine rule.
    v1.2: no card enclosure or rounded corners (was a bordered 10px card). */
@@ -1802,6 +1734,161 @@ html[data-theme="dark"] .markdown-section a.ex-link { color: var(--pa-navy-text)
 .markdown-section .rc-cta::after { content: ' \2192'; }
 html[data-theme="dark"] .markdown-section .rc-cta { color: var(--pa-navy-text); }
 
+/* Home page layout (v1.3). Six sections: hero, woven pathway graphic,
+   clients and reach (the one shaded panel), selected case studies,
+   insights and tools, work with us. Serif: the site's display face. */
+.markdown-section:has(> .home-hero) {
+  --pa-home-serif: var(--font-display);
+  --pa-home-serif-weight: 400;
+  --pa-home-gap: 72px;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Hero: same content, trial serif, no italics */
+.markdown-section:has(> .home-hero) .home-hero { margin-bottom: var(--space-xl); }
+.markdown-section:has(> .home-hero) h1.home-headline { font-family: var(--pa-home-serif); font-weight: var(--pa-home-serif-weight); letter-spacing: -0.015em; }
+.markdown-section:has(> .home-hero) .home-subhead { font-family: var(--pa-home-serif); font-style: normal; font-weight: 400; }
+
+/* Woven pathway graphic. Desktop: one drawing with its labels. Phone: the
+   three disciplines as text, a shorter woven line, then the outcome. */
+.markdown-section .pathway-woven { margin: 0 0 var(--pa-home-gap); }
+.markdown-section .pathway-woven svg { width: 100%; height: auto; display: block; overflow: visible; }
+.markdown-section .pathway-woven .pw-mobile,
+.markdown-section .pathway-woven .pw-legend,
+.markdown-section .pathway-woven .pw-outcome { display: none; }
+.pw-strand { fill: none; stroke-width: 3.5; stroke-linecap: round; }
+.pw-strand-sm { stroke-width: 3; }
+.pw-name { font-family: var(--pa-home-serif, Georgia, serif); font-weight: var(--pa-home-serif-weight, 400); font-size: 25px; fill: var(--pa-navy-text); }
+.pw-sub { font-family: Inter, Arial, sans-serif; font-size: 15px; fill: var(--pa-text-muted); }
+.pw-label { font-family: var(--pa-home-serif, Georgia, serif); font-style: italic; font-size: 22px; fill: var(--pa-teal-text); }
+.pw-label-sm { font-family: var(--pa-home-serif, Georgia, serif); font-style: italic; font-size: 16px; fill: var(--pa-teal-text); }
+.pw-end { font-family: var(--pa-home-serif, Georgia, serif); font-weight: var(--pa-home-serif-weight, 400); font-size: 24px; fill: var(--pa-navy-text); }
+.pw-values { font-family: Inter, Arial, sans-serif; font-size: 15px; font-weight: 500; fill: var(--pa-teal-text); }
+html[data-theme="dark"] :is(.pw-name, .pw-end) { fill: var(--pa-text); }
+.markdown-section .pw-legend { list-style: none; margin: 0 0 var(--space-sm); padding: 0; }
+.markdown-section .pw-legend li { display: grid; grid-template-columns: 22px 1fr; column-gap: 10px; margin: 0 0 10px; padding: 0; }
+.markdown-section .pw-legend li::before { content: none; }
+.markdown-section .pw-key { grid-row: 1 / span 2; width: 22px; height: 3px; margin-top: 12px; border-radius: 2px; }
+.markdown-section .pw-legend-name { font-family: var(--pa-home-serif); font-weight: var(--pa-home-serif-weight); font-size: 1.3rem; line-height: 1.3; color: var(--pa-navy-text); }
+.markdown-section .pw-legend-sub { grid-column: 2; font-size: 0.95rem; line-height: 1.45; color: var(--pa-text-muted); }
+html[data-theme="dark"] .markdown-section .pw-legend-name { color: var(--pa-text); }
+.markdown-section .pw-outcome { margin: var(--space-xs) 0 0; text-align: right; }
+.markdown-section .pw-outcome-title { display: block; font-family: var(--pa-home-serif); font-weight: var(--pa-home-serif-weight); font-size: 1.3rem; line-height: 1.3; color: var(--pa-navy-text); }
+html[data-theme="dark"] .markdown-section .pw-outcome-title { color: var(--pa-text); }
+.markdown-section .pw-outcome-values { display: block; margin-top: 4px; font-size: 0.95rem; font-weight: 500; color: var(--pa-teal-text); }
+/* The navy strand and key follow the navy line in dark mode */
+html[data-theme="dark"] .pg-navy-bg { background: var(--pa-navy-text); }
+
+/* Section rhythm and headings */
+.markdown-section:has(> .home-hero) :is(.home-cases, .resources) {
+  margin: 0 0 var(--pa-home-gap);
+  padding-top: 0;
+  border-top: 0;
+}
+.markdown-section:has(> .home-hero) h2.section-title {
+  margin: 0 0 var(--space-lg);
+  font-family: var(--pa-home-serif);
+  font-size: 2.4rem;
+  font-weight: var(--pa-home-serif-weight);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--pa-navy-text);
+}
+html[data-theme="dark"] .markdown-section:has(> .home-hero) h2.section-title { color: var(--pa-text); }
+.markdown-section:has(> .home-hero) .work-with-us h2.section-title { color: #ffffff; font-size: 2rem; }
+.markdown-section .section-more { margin: var(--space-md) 0 0; font-weight: 500; }
+.markdown-section p.section-more a { color: var(--pa-navy-text); text-decoration: none; }
+.markdown-section p.section-more a::after { content: ' \2192'; }
+.markdown-section p.section-more a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Clients and reach: the shaded panel. Headline figures, then every client
+   group, in three columns on wide screens. Space, not rules, separates groups. */
+.markdown-section .reach {
+  margin: 0 0 var(--pa-home-gap);
+  padding: var(--space-xl) var(--space-xl) var(--space-lg);
+  background: var(--pa-surface-sunken);
+  border-radius: var(--pa-radius-card);
+}
+html[data-theme="dark"] .markdown-section .reach { background: var(--pa-surface-raised); }
+.markdown-section .reach-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--space-xl);
+  margin: 0 0 var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--pa-border-strong);
+}
+html[data-theme="dark"] .markdown-section .reach-stats { border-bottom-color: var(--pa-border); }
+.markdown-section .reach-stat { display: flex; flex-direction: column; }
+.markdown-section .rs-num {
+  font-family: var(--pa-home-serif, var(--font-display));
+  font-size: 3.4rem;
+  font-weight: var(--pa-home-serif-weight, 400);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: lining-nums;
+  color: var(--pa-navy-text);
+}
+html[data-theme="dark"] .markdown-section .rs-num { color: var(--pa-text); }
+.markdown-section .rs-label { margin-top: 10px; font-size: 1rem; line-height: 1.5; color: var(--pa-text-muted); }
+.markdown-section .reach-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md) var(--space-xl); }
+.markdown-section .reach-cols-3 .reach-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.markdown-section .reach-item { padding: 0; border: 0; }
+.markdown-section .reach-cols-3 .reach-wide { grid-column: span 2; }
+.markdown-section .reach-type { display: block; margin-bottom: 4px; font-size: 1rem; font-weight: 500; color: var(--pa-teal-text); }
+.markdown-section .reach-names { display: block; font-size: 1rem; line-height: 1.55; color: var(--pa-text); }
+
+/* Selected case studies: label, full title, one sentence; the entry is the link */
+.markdown-section .case-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.markdown-section a.case-item {
+  display: flex; flex-direction: column; gap: 8px;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--pa-border-strong);
+  text-decoration: none; color: inherit;
+}
+html[data-theme="dark"] .markdown-section a.case-item { border-top-color: var(--pa-border); }
+.markdown-section .case-label { font-size: 0.9rem; font-weight: 500; color: var(--pa-teal-text); }
+.markdown-section .case-title { font-family: var(--pa-home-serif); font-weight: var(--pa-home-serif-weight); font-size: 1.35rem; line-height: 1.3; color: var(--pa-navy-text); }
+html[data-theme="dark"] .markdown-section .case-title { color: var(--pa-text); }
+.markdown-section .case-text { font-size: 1rem; line-height: 1.55; color: var(--pa-text-muted); }
+.markdown-section a.case-item:hover .case-title,
+.markdown-section a.case-item:focus-visible .case-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+/* Insights, tools and resources: compact; titles match the case studies */
+.markdown-section:has(> .home-hero) .resource-grid { gap: var(--space-lg); }
+.markdown-section:has(> .home-hero) a.resource-card { gap: 6px; }
+.markdown-section:has(> .home-hero) .rc-type { font-size: 0.9rem; font-weight: 500; }
+.markdown-section:has(> .home-hero) .rc-title { font-family: var(--pa-home-serif); font-weight: var(--pa-home-serif-weight); font-size: 1.35rem; line-height: 1.3; color: var(--pa-navy-text); }
+html[data-theme="dark"] .markdown-section:has(> .home-hero) .rc-title { color: var(--pa-text); }
+.markdown-section:has(> .home-hero) .rc-text { font-size: 1rem; }
+
+@media (max-width: 1000px) {
+  .markdown-section .reach-cols-3 .reach-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .markdown-section .reach-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .markdown-section .reach-cols-3 .reach-wide { grid-column: auto; }
+}
+@media (max-width: 700px) {
+  .markdown-section:has(> .home-hero) { --pa-home-gap: 48px; }
+  .markdown-section .pathway-woven .pw-desktop { display: none; }
+  .markdown-section .pathway-woven :is(.pw-mobile, .pw-legend, .pw-outcome) { display: block; }
+  .markdown-section:has(> .home-hero) h2.section-title { font-size: 1.85rem; margin-bottom: var(--space-md); }
+  .markdown-section .reach { padding: var(--space-lg) 20px var(--space-md); margin-left: -4px; margin-right: -4px; }
+  .markdown-section .reach-stats { column-gap: var(--space-md); margin-bottom: var(--space-md); padding-bottom: var(--space-md); }
+  .markdown-section .rs-num { font-size: 1.9rem; }
+  .markdown-section .rs-label { margin-top: 6px; font-size: 0.9rem; }
+  .markdown-section :is(.reach-cols-2, .reach-cols-3) .reach-grid { grid-template-columns: 1fr; row-gap: 14px; }
+  .markdown-section .reach-type { margin-bottom: 2px; }
+  .markdown-section .reach-names { font-size: 0.98rem; line-height: 1.5; }
+  .markdown-section .case-grid { grid-template-columns: 1fr; gap: var(--space-md); }
+  .markdown-section .case-title { font-size: 1.2rem; }
+  .markdown-section .case-text { font-size: 0.95rem; }
+  .markdown-section:has(> .home-hero) .resource-grid { grid-template-columns: 1fr; gap: var(--space-md); }
+  .markdown-section:has(> .home-hero) .rc-title { font-size: 1.2rem; }
+}
+
 /* Work with us: closing band */
 .markdown-section .work-with-us { margin: 0 0 32px; padding: 44px 40px; background: var(--pa-navy); border-radius: var(--pa-radius-card); color: #e8eef8; }
 .markdown-section .work-with-us h2.section-title { color: #ffffff; margin-bottom: 10px; }
@@ -1811,7 +1898,7 @@ html[data-theme="dark"] .markdown-section .rc-cta { color: var(--pa-navy-text); 
 .markdown-section .home-footer { text-align: center; padding: 16px 0; font-size: 0.85em; }
 
 @media (max-width: 900px) {
-  .markdown-section .expertise-grid, .markdown-section .resource-grid { grid-template-columns: 1fr; gap: 28px; }
+  .markdown-section .resource-grid { grid-template-columns: 1fr; gap: 28px; }
   .markdown-section .work-with-us { padding: 32px 24px; }
 }
 /* The bar now has few items on phones, so the brand mark always shows */
@@ -1833,12 +1920,6 @@ body.no-sidebar .markdown-section { max-width: 1240px; }
   .app-nav li:first-child a { width: 150px; height: 52px; }
 }
 
-/* Headline figures above the client categories */
-.markdown-section .reach-stats { display: flex; flex-wrap: wrap; gap: 48px; margin: 0 0 32px; padding-bottom: 28px; border-bottom: 1px solid rgba(20, 51, 90, 0.15); }
-.markdown-section .reach-stat { display: flex; flex-direction: column; max-width: 320px; }
-.markdown-section .rs-num { font-family: var(--font-display); font-size: 2.6rem; line-height: 1.1; color: var(--pa-navy-text); font-variant-numeric: lining-nums; }
-html[data-theme="dark"] .markdown-section .rs-num { color: #e8eef8; }
-.markdown-section .rs-label { margin-top: 6px; font-size: 0.95rem; color: var(--pa-text-muted); }
 
 /* ==========================================================================
    CASE STUDY PAGES (flagship template)
