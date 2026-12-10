@@ -1,5 +1,5 @@
 <!-- meta
-description: How Pathway Analytics redesigned the funding of sexual health services, from clinical pathways and financial impact modelling to a tariff and digital service still in use across England.
+description: How Pathway Analytics turned clinical pathways and financial impact modelling into a sexual health tariff and digital service still in use across England.
 image: /assets/images/og/sexual-health-tariff.png
 image_alt: Case study: Redesigning the funding of sexual health services in England, with a timeline from design in 2009 to use in 2025/26.
 -->

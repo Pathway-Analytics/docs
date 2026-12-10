@@ -1,5 +1,5 @@
 <!-- meta
-description: How Pathway Analytics found the diabetes population across hospital records, mapped care with clinicians at two teaching hospitals and modelled what moving routine care into the community would mean.
+description: How Pathway Analytics found the diabetes population in hospital activity data and modelled what moving routine care into the community would mean.
 image: /assets/images/og/diabetes-care-out-of-hospital.png
 image_alt: Case study: What would it take to move diabetes care out of hospital?
 -->

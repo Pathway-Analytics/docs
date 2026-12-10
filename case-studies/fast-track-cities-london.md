@@ -1,5 +1,5 @@
 <!-- meta
-description: Pathway Analytics led the London-wide Asset and Gap Analysis, bringing together evidence from clinicians, commissioners, community organisations and people living with HIV to inform the city's strategic direction.
+description: Pathway Analytics led London's Asset and Gap Analysis, drawing on clinicians, commissioners, community organisations and people living with HIV.
 -->
 
 <div class="cs-rule"><span class="cs-navy"></span></div>

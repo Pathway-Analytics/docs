@@ -1,6 +1,6 @@
 # Case studies
 
-<p class="cs-standfirst">Pathway Analytics brings strategy, health economics and digital tools to how health and care services are organised and paid for. The case studies below range from national funding reform to a city-wide HIV strategy.</p>
+<p class="cs-standfirst">Pathway Analytics brings strategy, health economics and digital tools to how health and care services are organised and paid for. Each case study sets out the problem, what Pathway Analytics did and what came of it.</p>
 
 <ol class="pa-index cs-index">
 <li>
