@@ -9,7 +9,7 @@ image: /assets/images/og/default.png
     <div class="home-brand">
       <p class="home-strapline">Strategy | Health Economics | Digital Solutions</p>
     </div>
-    <h1 class="home-headline">Funding, pathways and evidence for health services</h1>
+    <h1 class="home-headline">Funding, pathways and&nbsp;evidence for&nbsp;health&nbsp;services</h1>
     <p class="home-subhead">Improving how healthcare is funded, organised and delivered</p>
     <p class="home-lead">Pathway Analytics builds the case for change and then delivers it: designing funding systems, redesigning care pathways, evaluating what works and building the digital platforms that keep new arrangements running.</p>
     <p class="home-actions"><a class="btn-primary" href="/sexual-health-tariff/">Tariff Grouper</a><a class="btn-primary" href="/healthcare-economics-toolkit/">Health Economics Toolkit</a></p>
