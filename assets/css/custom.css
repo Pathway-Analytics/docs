@@ -1610,58 +1610,6 @@ html[data-theme="dark"] .venn .venn-centre { fill: #111827; stroke: rgba(232, 23
 html[data-theme="dark"] .venn .venn-logo-light { display: none; }
 html[data-theme="dark"] .venn .venn-logo-dark { display: inline; }
 
-/* Reach: a full-width tinted band listing who Pathway Analytics works with,
-   by type. Verified figures and logos can be added here later. */
-.markdown-section .reach {
-  margin: 0 0 56px;
-  padding: 36px 40px 40px;
-  background: var(--pa-surface-sunken);
-  border-radius: var(--pa-radius-card);   /* v1.2: near-square, was 12px */
-}
-html[data-theme="dark"] .markdown-section .reach { background: var(--pa-surface-raised); }
-.markdown-section h2.reach-title {
-  margin: 0 0 24px;
-  padding: 0;
-  border: 0;
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.75rem;
-  font-weight: 400;
-  color: var(--pa-text);
-}
-.markdown-section .reach-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px 32px;
-}
-.markdown-section .reach-grid .reach-wide { grid-column: 1 / -1; }
-.markdown-section .reach-wide .reach-names { max-width: 900px; }
-.markdown-section .reach-note {
-  margin: 28px 0 0;
-  padding-top: 20px;
-  border-top: 1px solid rgba(20, 51, 90, 0.15);
-  font-size: 0.95rem;
-  color: var(--pa-text-muted);
-}
-.markdown-section .reach-type {
-  display: block;
-  margin-bottom: 4px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--pa-teal-text);
-}
-.markdown-section .reach-names {
-  display: block;
-  font-size: 0.98rem;
-  line-height: 1.5;
-  color: var(--pa-text);
-}
-@media (max-width: 900px) {
-  .markdown-section .reach { padding: 28px 24px 30px; }
-  .markdown-section .reach-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 600px) {
-  .markdown-section .reach-grid { grid-template-columns: 1fr; gap: 16px; }
-}
 
 /* Five questions: numbered columns divided by fine rules, no boxes. */
 .markdown-section .five-questions {
@@ -1771,22 +1719,6 @@ html[data-theme="dark"] .app-nav a[href="/?id=work-with-us"] { border-color: #e8
   color: var(--pa-text);
 }
 
-/* Our expertise: three columns that continue the graphic's strands */
-.markdown-section .expertise { margin: 0 0 64px; }
-.markdown-section .expertise-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-.markdown-section .expertise-col { padding-top: 18px; border-top: 4px solid; border-radius: 0; }
-.markdown-section .ex-navy { border-top-color: var(--pa-navy); }
-.markdown-section .ex-teal { border-top-color: var(--pa-teal); }
-.markdown-section .ex-gold { border-top-color: var(--pa-gold); }
-.markdown-section h3.ex-name { margin: 0 0 4px; padding: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.6rem; font-weight: 400; color: var(--pa-navy-text); }
-html[data-theme="dark"] .markdown-section h3.ex-name { color: #e8eef8; }
-.markdown-section .ex-tag { margin: 0 0 16px; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 1.05rem; color: var(--pa-teal-text); }
-.markdown-section ul.ex-list { list-style: none; margin: 0 0 18px; padding: 0; }
-.markdown-section ul.ex-list li { margin: 0; padding: 7px 0; border-bottom: 1px solid var(--pa-border); color: var(--pa-text); }
-.markdown-section ul.ex-list li::before { content: none; }
-.markdown-section a.ex-link { font-weight: 500; color: var(--pa-navy-text); text-decoration: none; }
-.markdown-section a.ex-link::after { content: ' \2192'; }
-html[data-theme="dark"] .markdown-section a.ex-link { color: var(--pa-navy-text); }
 
 /* Insights, tools and resources: three columns under a fine rule.
    v1.2: no card enclosure or rounded corners (was a bordered 10px card). */
@@ -1802,6 +1734,135 @@ html[data-theme="dark"] .markdown-section a.ex-link { color: var(--pa-navy-text)
 .markdown-section .rc-cta::after { content: ' \2192'; }
 html[data-theme="dark"] .markdown-section .rc-cta { color: var(--pa-navy-text); }
 
+/* Home page layout (2026 revision): one section rhythm, ruled not boxed.
+   Every section opens with a fine rule and one heading treatment; spacing
+   comes from the 8px scale. No panels, cards or tinted bands. */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.markdown-section .pathway-graphic { margin: var(--space-md) 0 var(--space-2xl); }
+.markdown-section :is(.reach, .home-cases, .five-questions, .resources, .expertise) {
+  margin: 0 0 var(--space-2xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--pa-border);
+}
+.markdown-section .section-more { margin: var(--space-md) 0 0; font-weight: 500; }
+.markdown-section p.section-more a { color: var(--pa-navy-text); text-decoration: none; }
+.markdown-section .section-more a::after { content: ' \2192'; }
+.markdown-section p.section-more a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Clients and reach: the two headline figures in a quiet band, then every
+   client group under its own rule. Two columns (reach-cols-2, current) or
+   three (reach-cols-3, trialled). */
+.markdown-section .reach-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 360px));
+  gap: var(--space-xl);
+  margin: 0 0 var(--space-xl);
+}
+.markdown-section .reach-stat { display: flex; flex-direction: column; }
+.markdown-section .rs-num {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  line-height: 1.1;
+  font-variant-numeric: lining-nums;
+  color: var(--pa-navy-text);
+}
+html[data-theme="dark"] .markdown-section .rs-num { color: var(--pa-text); }
+.markdown-section .rs-label { margin-top: var(--space-xs); font-size: 0.95rem; line-height: 1.5; color: var(--pa-text-muted); }
+.markdown-section .reach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--space-xl);
+}
+.markdown-section .reach-cols-2 .reach-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.markdown-section .reach-item { padding: 20px 0 22px; border-top: 1px solid var(--pa-border); }
+.markdown-section .reach-cols-3 .reach-wide { grid-column: 1 / -1; }
+.markdown-section .reach-cols-3 .reach-wide .reach-names { max-width: 760px; }
+.markdown-section .reach-type {
+  display: block;
+  margin-bottom: var(--space-xs);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--pa-navy-text);
+}
+.markdown-section .reach-names {
+  display: block;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: var(--pa-text);
+}
+
+/* Selected case studies: the case study index entry, at home-page scale */
+.markdown-section .home-cases ol.pa-index { margin: 0; }
+.markdown-section h3.pa-index-title {
+  margin: 0 0 var(--space-xs);
+  padding: 0;
+  border: 0;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--pa-navy-text);
+}
+.markdown-section h3.pa-index-title a { text-decoration: none; }
+.markdown-section h3.pa-index-title a::after { content: ''; position: absolute; inset: 0; }
+.markdown-section ol.pa-index > li:hover h3.pa-index-title a,
+.markdown-section h3.pa-index-title a:focus-visible {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.markdown-section .home-cases .pa-index-text { color: var(--pa-text-muted); }
+
+/* Five questions: the questions alone, under their numerals */
+.markdown-section .five-questions .hww-q { margin: 0; font-size: 1.08rem; }
+
+/* Our expertise: a compact table, one row per discipline */
+.markdown-section dl.ex-table { margin: 0; }
+.markdown-section .ex-row {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  column-gap: var(--space-lg);
+  align-items: baseline;
+  padding: 18px 0;
+  border-top: 1px solid var(--pa-border);
+}
+.markdown-section .ex-row:last-child { border-bottom: 1px solid var(--pa-border); }
+.markdown-section .ex-row dt {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--pa-navy-text);
+}
+html[data-theme="dark"] .markdown-section .ex-row dt { color: var(--pa-text); }
+/* The navy dot follows the navy strand in dark mode (also the phone legend) */
+html[data-theme="dark"] .pg-navy-bg { background: var(--pa-navy-text); }
+.markdown-section .ex-row dt .pg-dot-html { flex: none; margin: 0; transform: translateY(-2px); }
+.markdown-section .ex-row dd { margin: 0; font-size: 1rem; line-height: 1.6; color: var(--pa-text); }
+
+@media (max-width: 1000px) {
+  .markdown-section .reach-cols-3 .reach-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .markdown-section .reach-cols-3 .reach-wide { grid-column: auto; }
+}
+@media (max-width: 700px) {
+  .markdown-section :is(.reach, .home-cases, .five-questions, .resources, .expertise) { margin-bottom: var(--space-xl); padding-top: var(--space-md); }
+  .markdown-section .pathway-graphic { margin-bottom: var(--space-xl); }
+  .markdown-section .reach-stats { grid-template-columns: 1fr; gap: var(--space-md); }
+  .markdown-section .rs-num { font-size: 2.2rem; }
+  .markdown-section :is(.reach-cols-2, .reach-cols-3) .reach-grid { grid-template-columns: 1fr; }
+  .markdown-section .reach-item { padding: 16px 0 18px; }
+  .markdown-section h3.pa-index-title { font-size: 1.35rem; }
+  .markdown-section .ex-row { grid-template-columns: 1fr; row-gap: 6px; }
+  .markdown-section .five-questions ol.how-we-work li { display: grid; grid-template-columns: 44px 1fr; align-items: baseline; }
+  .markdown-section .five-questions ol.how-we-work li::before { margin: 0; }
+}
+
 /* Work with us: closing band */
 .markdown-section .work-with-us { margin: 0 0 32px; padding: 44px 40px; background: var(--pa-navy); border-radius: var(--pa-radius-card); color: #e8eef8; }
 .markdown-section .work-with-us h2.section-title { color: #ffffff; margin-bottom: 10px; }
@@ -1811,7 +1872,7 @@ html[data-theme="dark"] .markdown-section .rc-cta { color: var(--pa-navy-text); 
 .markdown-section .home-footer { text-align: center; padding: 16px 0; font-size: 0.85em; }
 
 @media (max-width: 900px) {
-  .markdown-section .expertise-grid, .markdown-section .resource-grid { grid-template-columns: 1fr; gap: 28px; }
+  .markdown-section .resource-grid { grid-template-columns: 1fr; gap: 28px; }
   .markdown-section .work-with-us { padding: 32px 24px; }
 }
 /* The bar now has few items on phones, so the brand mark always shows */
@@ -1833,12 +1894,6 @@ body.no-sidebar .markdown-section { max-width: 1240px; }
   .app-nav li:first-child a { width: 150px; height: 52px; }
 }
 
-/* Headline figures above the client categories */
-.markdown-section .reach-stats { display: flex; flex-wrap: wrap; gap: 48px; margin: 0 0 32px; padding-bottom: 28px; border-bottom: 1px solid rgba(20, 51, 90, 0.15); }
-.markdown-section .reach-stat { display: flex; flex-direction: column; max-width: 320px; }
-.markdown-section .rs-num { font-family: 'Playfair Display', Georgia, serif; font-size: 2.6rem; line-height: 1.1; color: var(--pa-navy-text); font-variant-numeric: lining-nums; }
-html[data-theme="dark"] .markdown-section .rs-num { color: #e8eef8; }
-.markdown-section .rs-label { margin-top: 6px; font-size: 0.95rem; color: var(--pa-text-muted); }
 
 /* ==========================================================================
    CASE STUDY PAGES (flagship template)
