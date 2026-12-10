@@ -1,8 +1,8 @@
 - **Pathway Analytics**
   - [Home](/)
   - [Case Studies](/case-studies/)
+  - [Insights](/insights/)
   - [Digital Solutions](/sexual-health-tariff/)
   - [Tools & Resources](/healthcare-economics-toolkit/)
-  - [Insights](/insights/)
   - [Platform Activity](/platform-activity/)
   - [Work with us](/?id=work-with-us)
