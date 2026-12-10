@@ -2165,11 +2165,13 @@ html[data-theme="dark"] .markdown-section figure.pa-figure img.cs-fig-narrow {
 }
 .markdown-section .pa-index-text { max-width: var(--pa-measure); margin: 0; }
 
-/* Case study index with thumbnails (v1.3.1): ol.pa-index.cs-index. Two
-   columns from 701px, one below. Each entry: thumbnail, label, title, one
-   sentence, "Read case study". Fine rules between rows run the full width;
-   no cards, corners or shadows. The title's link still covers the entry.
-   Insights keeps the plain ol.pa-index. Rules: style-guide/README.md. */
+/* Index with thumbnails: ol.pa-index.cs-index, used by the case study index
+   (v1.3.1) and the Insights index (v1.3.2). Two columns from 701px, one
+   below. Each entry: thumbnail, label, title, one sentence, "Read case
+   study". On Insights the byline and month (.cs-index-meta) sit directly
+   under the title, and the link reads "Read article". Fine rules between rows run the full width; no cards, corners
+   or shadows. The title's link still covers the entry.
+   Rules: style-guide/README.md. */
 .markdown-section ol.pa-index.cs-index {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2188,6 +2190,13 @@ html[data-theme="dark"] .markdown-section figure.pa-figure img.cs-fig-narrow {
   color: var(--pa-teal-text);
 }
 .markdown-section ol.pa-index.cs-index h2.pa-index-title { font-size: 1.3em; }
+.markdown-section .cs-index-meta {
+  max-width: none;
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--pa-text-muted);
+}
 .markdown-section .cs-index-more {
   margin: 12px 0 0;
   font-size: 15px;
@@ -2201,7 +2210,7 @@ html[data-theme="dark"] .markdown-section figure.pa-figure img.cs-fig-narrow {
   .markdown-section ol.pa-index.cs-index > li:nth-child(n) { padding-left: 0; padding-right: 0; }
 }
 
-/* Case study thumbnails (cs-thumb, v1.3.1): inline SVG drawn by
+/* Index thumbnails (cs-thumb, v1.3.1; Insights v1.3.2): inline SVG drawn by
    infra/graphics/make_thumbs.py. Colours follow the tokens, so light and
    dark mode need no separate files. No new colour values. */
 .cs-thumb { width: 100%; height: auto; display: block; }
@@ -2212,6 +2221,7 @@ html[data-theme="dark"] .markdown-section figure.pa-figure img.cs-fig-narrow {
 .cs-thumb .th-gold.f { fill: var(--pa-gold); }   .cs-thumb .th-gold.s { stroke: var(--pa-gold); }
 .cs-thumb .th-rule.s { stroke: var(--pa-border-strong); }
 .cs-thumb .th-dot.f { fill: var(--pa-text-subtle); }
+.cs-thumb .th-dot.s { stroke: var(--pa-text-subtle); }
 .cs-thumb .th-band-1.f { fill: var(--pa-seq-1); }
 .cs-thumb .th-band-2.f { fill: var(--pa-seq-3); }
 .cs-thumb .th-band-3.f { fill: var(--pa-navy); }

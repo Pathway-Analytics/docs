@@ -710,12 +710,15 @@
     // Design System v1.2: case study pages, the case study index and Insights
     // articles are editorial pages (page-editorial): prose at reading size and measure, with
     // figures allowed to run wider. See assets/css/custom.css, section 17.
+    // v1.3.2: the Insights index (/insights/ only) is an editorial page too; it
+    // does not get page-article.
     function articleLayoutPlugin(hook, vm) {
       hook.doneEach(function () {
         var path = (vm.route && vm.route.path) || '';
         var isArticle = /^\/insights\/[^/]+/.test(path) && !/\/README\.md$/.test(path);
+        var isInsightsIndex = /^\/insights\/?(README\.md)?$/.test(path);
         document.body.classList.toggle('page-article', isArticle);
-        document.body.classList.toggle('page-editorial', isArticle || /^\/case-studies\//.test(path));
+        document.body.classList.toggle('page-editorial', isArticle || isInsightsIndex || /^\/case-studies\//.test(path));
       });
     }
 

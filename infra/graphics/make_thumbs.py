@@ -117,11 +117,50 @@ def ftc_gaps():
     return HEAD + ''.join(p) + '</svg>\n'
 
 
+
+# ---- Insights index thumbnails ----------------------------------------------
+
+def insight_esbi():
+    # "Evaluation starts before investment" (esbi-fig1-design): decisions made
+    # separately (four disconnected segments) against integrated investment
+    # design (pathways, funding and information drawn together before award,
+    # leading to an evidence-informed decision, gold).
+    p = []
+    for x0 in (40, 113, 186, 259):
+        p.append(f'<circle class="th-dot f" cx="{x0}" cy="58" r="4"/>')
+        p.append(f'<line class="th-dot s" x1="{x0}" y1="58" x2="{x0 + 58}" y2="58" stroke-width="1.5"/>')
+        p.append(f'<line class="th-dot s" x1="{x0 + 58}" y1="52" x2="{x0 + 58}" y2="64" stroke-width="1.5"/>')
+    p.append('<line class="th-rule s" x1="40" y1="88" x2="320" y2="88" stroke-width="0.8"/>')
+    for y in (112, 136, 160):
+        p.append(f'<path class="th-teal s" d="M40 {y} H96 C122 {y} 124 136 150 136" stroke-width="2.2" stroke-linecap="round"/>')
+    p += ['<line class="th-navy s" x1="150" y1="136" x2="306" y2="136" stroke-width="2.5"/>',
+          '<circle class="th-navy f" cx="150" cy="136" r="5"/>',
+          '<circle class="th-navy f" cx="212" cy="136" r="5"/>',
+          '<circle class="th-navy f" cx="262" cy="136" r="5"/>',
+          '<circle class="th-gold f" cx="314" cy="136" r="6.5"/>']
+    return HEAD + ''.join(p) + '</svg>\n'
+
+
+def insight_three_levels():
+    # "What is health economics for?" (three-levels-rings): treating at the
+    # centre, preventing around it, changing structures furthest out. Most
+    # health economics works at the centre; the causes sit further out (gold).
+    # Equal ring spacing on purpose: no implied sizes.
+    return HEAD + ''.join([
+        '<line class="th-rule s" x1="40" y1="172" x2="320" y2="172" stroke-width="1"/>',
+        '<path class="th-gold s" d="M54 172 A126 126 0 0 1 306 172" stroke-width="2.5"/>',
+        '<path class="th-teal s" d="M96 172 A84 84 0 0 1 264 172" stroke-width="2.2"/>',
+        '<path class="th-navy f" d="M138 172 A42 42 0 0 1 222 172 Z"/>',
+    ]) + '</svg>\n'
+
+
 FILES = {
     'cs-thumb-sexual-health-tariff': tariff(),
     'cs-thumb-sexual-assault-services': sexual_assault(),
     'cs-thumb-diabetes-no-arrows': diabetes(False),
     'cs-thumb-fast-track-cities-gaps': ftc_gaps(),
+    'in-thumb-evaluation-starts-before-investment': insight_esbi(),
+    'in-thumb-what-is-health-economics-for': insight_three_levels(),
 }
 
 
@@ -141,6 +180,7 @@ CSS = """/* Case studies index thumbnails (cs-thumb). Colours follow the site to
 .cs-thumb .th-gold.f { fill: var(--pa-gold); }   .cs-thumb .th-gold.s { stroke: var(--pa-gold); }
 .cs-thumb .th-rule.s { stroke: var(--pa-border-strong); }
 .cs-thumb .th-dot.f { fill: var(--pa-text-subtle); }
+.cs-thumb .th-dot.s { stroke: var(--pa-text-subtle); }
 .cs-thumb .th-band-1.f { fill: var(--pa-seq-1); }
 .cs-thumb .th-band-2.f { fill: var(--pa-seq-3); }
 .cs-thumb .th-band-3.f { fill: var(--pa-navy); }
