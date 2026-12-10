@@ -8,7 +8,7 @@
 <link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">
 <!--
   The PWA vector gallery: every reusable website graphic, grouped by family.
   Not in the site menu, search or sitemap. Values match the tokens in
@@ -34,7 +34,7 @@ html[data-theme="dark"] {
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--page); color: var(--text); font: 16px/1.6 Inter, -apple-system, 'Segoe UI', Roboto, sans-serif; }
 main { max-width: 1100px; margin: 0 auto; padding: 40px 24px 64px; }
-h1, h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 400; color: var(--navy-text); line-height: 1.2; }
+h1, h2 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 400; color: var(--navy-text); line-height: 1.2; }
 h1 { font-size: 2.3rem; margin: 0 0 8px; }
 h2 { font-size: 1.7rem; margin: 0 0 4px; }
 h3 { font-size: 1.1rem; font-weight: 600; color: var(--navy-text); margin: 0 0 4px; }
@@ -59,11 +59,11 @@ figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
 .empty { background: var(--panel); padding: 16px 20px; color: var(--muted); max-width: 75ch; }
 /* v1.2 editorial sequence: mirrors ol.pa-steps in assets/css/custom.css, section 17 */
 .seq { max-width: 800px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; font-size: 17px; }
-.seq .seq-title { font-family: 'Playfair Display', Georgia, serif; font-size: 1.45em; line-height: 1.25; color: var(--text); margin: 0 0 8px; }
+.seq .seq-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.45em; line-height: 1.25; color: var(--text); margin: 0 0 8px; }
 .seq ol { --col: 4em; list-style: none; counter-reset: s; margin: 0; padding: 0; }
 .seq li { counter-increment: s; position: relative; display: grid; grid-template-columns: var(--col) minmax(0, 1fr); padding: 14px 0 15px; }
 .seq li + li::after { content: ''; position: absolute; top: 0; left: var(--col); right: 0; border-top: 1px solid var(--line); }
-.seq li::before { content: counter(s, decimal-leading-zero); grid-row: 1 / span 2; font-family: 'Playfair Display', Georgia, serif; font-size: 1.75em; line-height: 1; font-variant-numeric: oldstyle-nums; color: var(--numeral); }
+.seq li::before { content: counter(s, decimal-leading-zero); grid-row: 1 / span 2; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.75em; line-height: 1; font-variant-numeric: oldstyle-nums; color: var(--numeral); }
 .seq .t { grid-column: 2; margin: 0 0 2px; font-weight: 600; line-height: 1.4; }
 .seq .x { grid-column: 2; margin: 0; font-size: 0.94em; line-height: 1.5; color: var(--muted); }
 .seq figcaption { font-size: 14px; margin-top: 8px; }
@@ -116,7 +116,7 @@ footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px;
   <article id="approach">
     <h3>The Pathway Analytics approach</h3>
     <dl class="meta">
-      <dt>Shows</dt><dd>The five steps of the Pathway Analytics method. Margin numerals in Playfair Display, dark gold, one treatment for every step; semibold step titles; fine rules from the text column. No boxes, badges, arrows or alternating colours.</dd>
+      <dt>Shows</dt><dd>The five steps of the Pathway Analytics method. Margin numerals in Source Serif 4, dark gold, one treatment for every step; semibold step titles; fine rules from the text column. No boxes, badges, arrows or alternating colours.</dd>
       <dt>Code</dt><dd><code>&lt;ol class="pa-steps"&gt;</code> inside a <code>&lt;figure class="pa-figure"&gt;</code>; for dates, <code>pa-dated</code>. See the design system guide.</dd>
       <dt>Superseded</dt><dd>The boxed versions (filled numeral squares, alternating colours, arrows, a rounded panel), including the v1.1 redraw and <code>tariff-approach.svg</code>. Do not use them as templates.</dd>
     </dl>

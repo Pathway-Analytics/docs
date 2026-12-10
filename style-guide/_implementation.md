@@ -30,7 +30,7 @@ The tokens keep the variable names the stylesheet already used (`--pa-*`), so ex
 - Interface: `--pa-on-primary` (text on primary buttons), `--pa-focus` (focus ring), `--pa-border-control` (form field edges).
 - Figures: `--pa-figure-panel`, `--pa-figure-pad`. Images with class `cs-fig` or `pa-figure` get a white panel in dark mode.
 - Charts: `--pa-cat-1` to `--pa-cat-6`, `--pa-seq-1` to `--pa-seq-5`.
-- Type: `--font-display` (Playfair Display), `--font-graphic` (Arial).
+- Type: `--font-display` (Source Serif 4 from v1.3; was Playfair Display), `--font-graphic` (Arial).
 - v1.2 editorial layout: `--pa-prose-size` (17px), `--pa-prose-line` (1.6), `--pa-measure` (578px, about 68 characters), `--pa-editorial-width` (800px).
 - v1.2 figure type: `--pa-fig-heading` (15px), `--pa-fig-text` (14px), `--pa-source-size` (13px), `--pa-fig-label-min` (13px, for reference).
 - v1.2 numbering: `--pa-numeral`, the gold text colour, for step numerals, dates and the index years.
@@ -45,7 +45,7 @@ The v1.2 styles are in `assets/css/custom.css`, section 17. Nothing in v1.0 was 
 | --- | --- |
 | `body.page-editorial` | Added by the article layout plugin in `index.html` to every `/case-studies/` page, including the index. Sets 17px prose, the 68-character measure and the 800px column |
 | `figure.pa-figure` | A figure: fine rules above and below, heading, drawing, caption |
-| `.pa-figure-title` | The figure heading, Inter 600. Add `pa-serif` for the understated Playfair title of an editorial sequence |
+| `.pa-figure-title` | The figure heading, Inter 600. Add `pa-serif` for the understated serif title of an editorial sequence |
 | `figcaption`, `.pa-fig-num`, `.pa-source` | The caption, its "Figure n." and the source note, all inside `figcaption` (a `figcaption` must be the first or last child of its figure) |
 | `ol.pa-steps` | The editorial sequence: counter numerals in the margin. `pa-dated` with `.pa-step-date` puts a date there instead |
 | `ol.pa-index` | The case study index (v1.2.1): `h2.pa-index-title`, whose link covers the whole entry, and `.pa-index-text`, one sentence. No dates, disciplines or findings |
@@ -131,13 +131,13 @@ Implemented in November 2026 (pull request #5):
 
 - The tokens are applied across the stylesheet. Brand colours that were written out in full now use the tokens, so text follows dark mode.
 - The old blue `#1F4788`, the bright link blues and the extra golds and teals are gone from the stylesheet.
-- Spaced capitals have been removed from every label style, and page titles use Playfair Display.
+- Spaced capitals have been removed from every label style, and page titles use the display serif (Playfair Display in v1.2, Source Serif 4 from v1.3).
 - Every page checked passed WCAG AA text contrast at 1280px and 390px, in light and dark mode, with nothing scrolling sideways on a phone: the home page, the tariff case study, this guide, an insight article, the Health Economics Toolkit and the Tariff Grouper pages.
 
 Exceptions kept on purpose:
 
 - **Home page signature graphic (`.pg-*`):** drawn in the page, not as an image file, so it follows dark mode instead of sitting on a white panel. Its gold ring is switched off. The image-file version is `assets/images/dictionary/convergence.svg`.
-- **Logo files:** the square mark `pa-mark.svg` and the SVG wordmarks still use `#1F4788`. They are left alone until a faithful vector of the master logo exists.
+- **Logo files:** the SVG wordmarks still use `#1F4788`. (The old square mark `pa-mark.svg` was replaced in v1.3 by the browser icon `assets/icons/favicon.svg` in the phone menu bar.) They are left alone until a faithful vector of the master logo exists.
 - **Colours still written out in full:** for example, light text `#E8EEF8` on the navy "work with us" panel, which stays navy in both modes.
 - **The `cs-held` style:** draft-only, for marking text waiting for clearance; it never appears on a published page.
 - **The interactive calculator:** a separate prototype, not yet on the site. When it is added, its form fields use `--pa-border-control`.
