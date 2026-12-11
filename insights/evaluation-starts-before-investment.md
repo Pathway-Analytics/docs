@@ -21,13 +21,17 @@ date: 2026-12-09
 
 ## Summary
 
-Funders want to know whether healthcare innovation works. Too often they decide how to find out after the money has been awarded. Evaluation is treated as an afterthought, brought in once the important decisions have been made. By then it is often too late to establish a baseline, agree a comparator or capture what the service really cost.
+Innovation without evaluation is a gamble. If funders want to know whether an innovation works, the time to decide how they will find out is before they pay for it.
 
-Services that work then struggle to secure recurrent funding because they cannot demonstrate their benefits, while less effective services can continue unchallenged. Without credible evidence, successful innovation seldom translates into wider policy or practice.
+Yet too often evaluation is treated as an afterthought, brought in once the important investment decisions have been made. Opportunities to establish baselines are missed, comparators are not agreed and the true cost of delivering the service may never be established.
 
-Evaluation has to be designed into a pilot from the outset. That starts with the existing patient pathway: how care is delivered now, and whether the pilot will add to it, adjust it or replace part of it. Only then is it clear what to measure, against what, and at what cost. This paper argues that evaluation therefore starts before investment, alongside appraisal, service design and funding, not after them. It sets out an investment-to-impact framework with three decision points, proportionate due diligence before award, and practical ways to write evidence requirements into funding agreements.
+Good services can then struggle to secure recurrent funding because they cannot demonstrate their benefits, while less effective services continue unchallenged.
 
-Building evaluation into a pilot from the start can save considerable time and money. It can be light touch for a small exploratory grant and more thorough for a larger investment intended to scale. Leaving it until later is a false economy. Reconstructing baselines, outcome measures and datasets after the event is slow and costly, and often leaves the most important questions unanswered.
+Evaluation should be central to the design of every healthcare pilot. The starting point is the existing patient pathway: how care is delivered now, where the problems lie and whether the proposed intervention will add to, change or replace existing provision.
+
+This paper sets out how health economics and evaluation can inform investment decisions from the outset. It proposes an investment-to-impact framework with three decision points, proportionate due diligence before award, and practical ways to build evidence requirements into funding agreements.
+
+This need not be onerous. For a small exploratory grant, the approach can be relatively light touch. A major investment intended to transform healthcare delivery will require more extensive evidence. In both cases, planning evaluation early can avoid the considerable time and expense of trying to reconstruct evidence retrospectively.
 
 ## The gap between ambition and evidence
 
