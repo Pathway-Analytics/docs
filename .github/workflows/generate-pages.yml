@@ -9,6 +9,7 @@ on:
     paths:
       - '**.md'
       - 'index.html'
+      - 'assets/css/custom.css'
       - 'infra/gen-pages.mjs'
       - 'infra/gen-search-paths.sh'
   workflow_dispatch:
