@@ -8,9 +8,9 @@ Instructions for anyone changing this website: people, Claude, Gemini, Copilot a
 - **The `main` branch is the live website.** Anything merged into `main` goes live. Work on a branch and open a pull request. Only merge when the site owner has approved it.
 - After changing pages, run `node infra/gen-pages.mjs` (needs `marked@18`) and `./infra/gen-search-paths.sh`. The "Generate pages" workflow also runs them on `main`.
 
-## Design system: v1.3.2
+## Design system: v1.3.3
 
-All styling follows the **Website Design System v1.3.2** (v1.2 with a new serif, home page, case study index and Insights index, December 2026): [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.1.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.1.pdf). New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.3.2.
+All styling follows the **Website Design System v1.3.3** (v1.2 with a new serif, home page, case study and Insights indexes, and a wider text column, December 2026): [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.1.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.1.pdf). New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.3.3.
 
 - This is a refinement, not a rebrand. Keep the logo, the brand colours, Source Serif 4 and Inter, the navigation, the site structure and approved content. The PDF illustrates v1.2.1 in Playfair Display; the site's serif is Source Serif 4, regular weight.
 - Colours, fonts, spacing and widths come from the design tokens in `assets/css/custom.css`, section 1. Use the `--pa-*` variables. Do not write new colour values into rules, add near-duplicate colours, or add another stylesheet.
@@ -19,7 +19,7 @@ All styling follows the **Website Design System v1.3.2** (v1.2 with a new serif,
 
 ### Editorial pages and functional tools
 
-- **Editorial pages** (case studies, the case study index, the Insights index and Insights articles) use the editorial layout: 17px prose, about 68 characters a line, figures to 800px. `index.html` adds `body.page-editorial` on `/case-studies/` pages, on the Insights index (`/insights/` only) and on Insights articles.
+- **Editorial pages** (case studies, the case study index, the Insights index and Insights articles) use the editorial layout: 17px prose in a 672px text column (about 75 characters a line), figures up to 800px. Simple tables, worked examples, author panels and case study summary panels align with the text column; a complex table that needs the full 800px takes class `pa-wide`. `index.html` adds `body.page-editorial` on `/case-studies/` pages, on the Insights index (`/insights/` only) and on Insights articles.
 - **Functional pages** (Tariff Grouper guidance, Health Economics Toolkit, calculators) keep their interface styles. Panels, inputs, controls and product buttons are allowed there.
 - **Home page:** six sections (hero, signature graphic, clients and reach, selected case studies, insights and tools, work with us). The Tariff Grouper and Health Economics Toolkit stay the primary actions in the hero. Keep the full client list.
 
