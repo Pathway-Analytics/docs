@@ -4,7 +4,7 @@ description: The Pathway Analytics website design system: colours, type, editori
 
 # Website design system
 
-Version 1.3.2, December 2026. Version 1.3.2 gives the Insights index the same form, with a byline and the month and year for each article, and makes it an editorial page (see [Insights index](#insights-index)). Version 1.3.1 gave each entry in the case study index a thumbnail and a label, in two columns (see [Case study index](#case-study-index)). Version 1.3 replaced Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
+Version 1.3.3, December 2026. Version 1.3.3 widens the text column on editorial pages to 672px, about 75 characters a line, and aligns simple tables and text panels with it (see [Editorial pages](#editorial-pages-and-functional-tools)). Version 1.3.2 gave the Insights index the same form, with a byline and the month and year for each article, and makes it an editorial page (see [Insights index](#insights-index)). Version 1.3.1 gave each entry in the case study index a thumbnail and a label, in two columns (see [Case study index](#case-study-index)). Version 1.3 replaced Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
 
 Version 1.2 refines version 1.0. It is not a rebrand: the logo, colours, typefaces, navigation, site structure and approved case study content are unchanged. It adds editorial rules for case studies and their figures: reading size and line length, figure type, journal-style captions and source notes, one numbering treatment, and a list of what to avoid. The illustrated reference is the [Website Design Guide v1.2.1](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/PWA_Website_Design_Guide_v1.2.1.pdf) (PDF, 9 December 2026). Version 1.0 is kept for the record in [`style-guide/_v1.0.md`](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/_v1.0.md).
 
@@ -97,7 +97,7 @@ Typography sets the hierarchy. A figure supports the argument, so its text is sm
 | Source and provenance notes | 13px (never below 12px) | Inter 400 |
 | Step numerals, dates and headline figures | Set by context | Source Serif 4 400; old-style figures for numerals and dates |
 
-- On case study pages, running text is about 68 characters a line (578px). Figures may run wider, to 800px.
+- On editorial pages, running text is about 75 characters a line (672px) at 17px. Figures may run wider, up to 800px.
 - Inter in HTML and in graphics drawn in the page. Arial, Helvetica, sans-serif in SVG files, so they render the same in browsers and Office.
 - Measure type at the size it is shown. An SVG drawn 720 wide and shown 800 wide makes its 12px labels 13.3px; shown 1,200 wide it would make them 20px, larger than the prose. That is why figures have a maximum width.
 - Sentence case for headings, labels and buttons. No full stops in headings. No letter-spaced capitals, apart from the logo.
@@ -116,7 +116,14 @@ Typography sets the hierarchy. A figure supports the argument, so its text is sm
 
 The site has one visual identity and two treatments.
 
-**Editorial pages** are the case studies, the case study index, the Insights index and Insights articles. They use the editorial layout (`page-editorial`): 17px prose at about 68 characters a line, figures to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. Both indexes give each entry a thumbnail and a label (see [Case study index](#case-study-index) and [Insights index](#insights-index)), and in both the whole entry is the link. Order the case study index by importance, not date. Dates, disciplines and headline numbers belong on each case study page, not the index.
+**Editorial pages** are the case studies, the case study index, the Insights index and Insights articles. They use the editorial layout (`page-editorial`): 17px prose at about 75 characters a line (672px), figures up to 800px, numbered figures with captions and sources, and the editorial sequence for processes and chronologies. Both indexes give each entry a thumbnail and a label (see [Case study index](#case-study-index) and [Insights index](#insights-index)), and in both the whole entry is the link. Order the case study index by importance, not date. Dates, disciplines and headline numbers belong on each case study page, not the index.
+
+On editorial pages everything starts at the same left edge, and there are two widths:
+
+- **The text column, 672px** (`--pa-measure`, about 75 characters a line at 17px): running text, headings, lists and quotations; simple text tables; worked examples and the author panel; the case study summary panels (headline figures, overview, contents and related links); figure headings and captions. Table columns size to their content.
+- **Up to 800px** (`--pa-editorial-width`): figures and images, and a complex table or block that needs the room, marked `pa-wide`. The page title and the coloured rule above a case study also use the full column.
+
+Do not reduce the font size to fit a wider column.
 
 **Functional pages** are the Tariff Grouper guidance, the Health Economics Toolkit and any calculator. They keep their interface styles. Purposeful panels, inputs, controls, tables and primary product actions are allowed: the editorial exclusions below are not a ban on usable software. In a calculator, keep inputs and results clearly separate and label illustrative figures as illustrative.
 
@@ -322,6 +329,7 @@ Everything in this repository can be read by anyone on GitHub, including files k
 
 | Version | Date | What changed | Status |
 | --- | --- | --- | --- |
+| 1.3.3 | December 2026 | Editorial text column widened from 578px to 672px (about 75 characters a line, 17px unchanged); simple tables, worked examples, author panels and case study summary panels aligned with it; figures up to 800px; `pa-wide` for complex tables | Current |
 | 1.3.2 | December 2026 | The Insights index: the case study index grid and thumbnails, with a subject label, a byline and the month and year for each article; the Insights index becomes an editorial page | Current |
 | 1.3.1 | December 2026 | The case study index: two columns, and a thumbnail and a label for each entry; thumbnails drawn by `infra/graphics/make_thumbs.py` | Current |
 | 1.3 | December 2026 | Source Serif 4 (regular) replaces Playfair Display as the website serif; woven signature graphic; six-section home page; PWA browser icons | Current |

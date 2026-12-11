@@ -102,7 +102,7 @@
      figures allowed to run wider than the text */
   --pa-prose-size: 17px;          /* running text */
   --pa-prose-line: 1.6;
-  --pa-measure: calc(34 * var(--pa-prose-size)); /* 578px: about 68 characters a line */
+  --pa-measure: calc(39.5 * var(--pa-prose-size)); /* 672px: about 75 characters a line (v1.3.3; was 578px) */
   --pa-editorial-width: 800px;    /* the column figures run to: 720-wide
                                      graphics draw at 1.11x, so 12px labels
                                      render at 13px or more */
@@ -1987,6 +1987,14 @@ body.page-editorial .markdown-section {
 body.page-editorial .markdown-section > :is(p, ul, ol:not(.pa-index), blockquote, h2, h3, h4) {
   max-width: var(--pa-measure);
 }
+/* v1.3.3: text-type blocks share the text column, so text, simple tables and
+   panels have one left and one right edge. Figures and images keep their
+   maximum of 800px. A complex table or block that needs the full column takes
+   class pa-wide. Table columns size to their content. */
+body.page-editorial .markdown-section > :is(table, .pa-example, .pa-about, .pa-stats, .cs-stats, .cs-overview, .cs-contents, .cs-related) {
+  max-width: var(--pa-measure);
+}
+body.page-editorial .markdown-section > :is(table.pa-wide, .pa-wide) { max-width: none; }
 body.page-editorial .markdown-section h1 { text-wrap: balance; }
 /* An image on its own line is a figure: it runs to the figure column, not the
    text measure, so its labels keep their size (Insights articles). */

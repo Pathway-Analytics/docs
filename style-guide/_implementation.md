@@ -32,7 +32,7 @@ The tokens keep the variable names the stylesheet already used (`--pa-*`), so ex
 - Figures: `--pa-figure-panel`, `--pa-figure-pad`. Images with class `cs-fig` or `pa-figure` get a white panel in dark mode.
 - Charts: `--pa-cat-1` to `--pa-cat-6`, `--pa-seq-1` to `--pa-seq-5`.
 - Type: `--font-display` (Source Serif 4 from v1.3; was Playfair Display), `--font-graphic` (Arial).
-- v1.2 editorial layout: `--pa-prose-size` (17px), `--pa-prose-line` (1.6), `--pa-measure` (578px, about 68 characters), `--pa-editorial-width` (800px).
+- v1.2 editorial layout: `--pa-prose-size` (17px), `--pa-prose-line` (1.6), `--pa-measure` (672px from v1.3.3, about 75 characters; was 578px), `--pa-editorial-width` (800px).
 - v1.2 figure type: `--pa-fig-heading` (15px), `--pa-fig-text` (14px), `--pa-source-size` (13px), `--pa-fig-label-min` (13px, for reference).
 - v1.2 numbering: `--pa-numeral`, the gold text colour, for step numerals, dates and the index years.
 
@@ -65,6 +65,10 @@ To bring a case study up to v1.2:
 2. Replace a process or chronology drawn as text in an SVG with an `ol.pa-steps` sequence, keeping the same wording.
 3. Add `DESIGN_SYSTEM = '1.2'` to the page's graphics set, redraw it, and run the label check: no label clipped or overlapping, none below the floors.
 4. Check the page at 1280px and 390px, light and dark, and at 200% zoom.
+
+## Version 1.3.3: the text column
+
+`--pa-measure` is 672px (39.5 × the 17px prose size). In `assets/css/custom.css`, section 17, the rule after the prose rule gives the same maximum width to `table`, `.pa-example`, `.pa-about`, `.pa-stats`, `.cs-stats`, `.cs-overview`, `.cs-contents` and `.cs-related` when they sit directly in an editorial page. `table.pa-wide` or any `.pa-wide` block opts back into the full 800px. Figures, images, the page title and `.cs-rule` are unchanged. Phones are unaffected: below 700px every block already fills the column.
 
 ## Version 1.3.1: the case study index (and 1.3.2: the Insights index)
 
