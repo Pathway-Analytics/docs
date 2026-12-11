@@ -10,12 +10,12 @@
 <text x="80" y="340" font-size="24" font-weight="600" fill="#7a5c1a">120+</text>
 <circle cx="90" cy="372" r="11" fill="#fff" stroke="#518386" stroke-width="5"/>
 <text x="80" y="420" font-size="24" font-weight="600" fill="#14335a">Consulted</text>
-<text x="340" y="340" font-size="24" font-weight="600" fill="#7a5c1a">80+</text>
+<text x="340" y="340" font-size="24" font-weight="600" fill="#7a5c1a">615</text>
 <circle cx="350" cy="372" r="11" fill="#fff" stroke="#518386" stroke-width="5"/>
-<text x="340" y="420" font-size="24" font-weight="600" fill="#14335a">Interviewed</text>
-<text x="600" y="340" font-size="24" font-weight="600" fill="#7a5c1a">24</text>
+<text x="340" y="420" font-size="24" font-weight="600" fill="#14335a">Assets and gaps</text>
+<text x="600" y="340" font-size="24" font-weight="600" fill="#7a5c1a">3</text>
 <circle cx="610" cy="372" r="11" fill="#fff" stroke="#518386" stroke-width="5"/>
-<text x="600" y="420" font-size="24" font-weight="600" fill="#14335a">Lived experience</text>
+<text x="600" y="420" font-size="24" font-weight="600" fill="#14335a">International teams</text>
 <text x="880" y="340" font-size="24" font-weight="600" fill="#7a5c1a">2018</text>
 <circle cx="892" cy="372" r="13" fill="#14335a"/>
 <text x="880" y="420" font-size="24" font-weight="600" fill="#14335a">Final report</text>
