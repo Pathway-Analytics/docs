@@ -10,7 +10,7 @@ date: 2026-12-09
 
 **Why we need to rethink how healthcare innovation is commissioned**
 
-*Bella Grant, Pathway Analytics | December 2026 | 20-minute read*
+*Bella Grant, Pathway Analytics | December 2026 | 22-minute read*
 
 <figure class="pa-figure">
 <p class="pa-figure-title pa-serif">Fragmented and integrated investment design</p>
@@ -23,11 +23,11 @@ date: 2026-12-09
 
 Innovation without evaluation is a gamble. If funders want to know whether an innovation works, the time to decide how they will find out is before they pay for it. Evaluation should be central to the design of every healthcare pilot, not an afterthought.
 
-Yet too often it is brought in after the important investment decisions have been made. Opportunities to establish baselines are missed, comparators are not agreed and the true cost of delivering the service may never be established. Good services struggle to secure recurrent funding because they cannot demonstrate their benefits, while weaker ones may carry on unchallenged.
+Yet too often evaluation is treated as a commodity, procured against a fixed specification after the important investment decisions have been made. Opportunities to establish baselines are missed, comparators are not agreed and the true cost of delivering the service may never be established. Good services struggle to secure recurrent funding because they cannot demonstrate their benefits, while weaker ones may carry on unchallenged.
 
-The starting point should be the existing patient pathway: how care is delivered now, where the problems lie and whether the proposed innovation will add to, change or replace existing provision. This understanding should inform the investment case, the design of the service and how it is funded, as well as how it will be evaluated.
+The starting point should be the existing patient pathway: how care is delivered now, where the problems lie and whether the proposed innovation will add to, change or replace existing provision. Health economics and evaluation expertise should help shape the investment from here, while the main decisions are still open.
 
-This paper sets out an investment-to-impact framework with three decision points and five practical changes funders can make now. It argues for bringing health economics and evaluation into investment appraisal and procurement, with evidence requirements proportionate to the scale and purpose of the investment. For a small exploratory grant, this can be relatively light touch. Leaving evaluation until later risks spending considerably more time and money trying to reconstruct evidence that could have been collected as part of routine delivery.
+This paper sets out an investment-to-impact framework with three decision points and five practical changes funders can make now. It argues for a different approach to procurement, with evidence requirements built into funding agreements and proportionate to the scale and purpose of the investment. For a small exploratory grant, this can be relatively light touch. Leaving evaluation until later risks spending considerably more time and money trying to reconstruct evidence that could have been collected during routine delivery.
 
 ## The gap between ambition and evidence
 
@@ -47,7 +47,9 @@ Activity measures become much more useful when they sit within a defined patient
 
 The principles of good investment appraisal and evaluation are already well established. The Treasury's Magenta Book advocates planning evaluation alongside intervention development, and its May 2026 revision includes expanded guidance on value for money evaluation and Test and Learn approaches [1]. The Medical Research Council's framework for complex interventions emphasises context, programme theory, stakeholder involvement and economic considerations [2]. The Green Book sets out the principles of options appraisal and investment assessment [3].
 
-The challenge is putting these principles into practice. The disciplines involved need to connect much earlier, while the investment case, procurement specification, funding agreement and implementation plan are still being developed.
+Why, then, does this keep happening? Programme teams may have considerable clinical or public health expertise but little access to health economists when designing investments. Finance teams may concentrate on budgets and expenditure, and less on the economics of service delivery.
+
+There is also pressure to award grants and get services running, and evaluation can seem less urgent. By the time it is commissioned, some of the best opportunities to collect evidence may already have gone. The disciplines involved need to connect much earlier, while the investment case, procurement specification, funding agreement and implementation plan are still being developed.
 
 ## From investment to impact
 
@@ -215,13 +217,23 @@ Grant milestones, for example, can include evidence readiness, data quality and 
 
 Procurement specifications and grant agreements connect investment ambitions with the practical realities of delivery. They set out what is being funded, what each organisation is responsible for, how the investment will be governed and what information will be available for future decisions.
 
-Careful design makes a difference in four areas.
+Careful design makes a difference in five areas.
 
 ### Planning delivery and evaluation together
 
 Service commissioning and independent evaluation may need to be procured separately. The two should still be planned together, especially where the evaluation depends on information collected before implementation begins. Involving evaluation, economic and information specialists early helps define feasible questions, baseline requirements and comparator options, and helps delivery teams understand why particular information is needed.
 
 Outcomes are often recorded outside the organisation delivering an intervention. A community service may need hospital records, laboratory information or data from another provider to assess its contribution. These organisations need to be involved, and access and linkage assessed within the relevant information governance arrangements. A tested data extract gives useful assurance before implementation begins. Where information cannot be obtained, the parties can agree alternative methods and which questions the evaluation will be able to answer.
+
+### Procuring expertise, not just outputs
+
+Evaluation is too often procured as a commodity: a fixed-price contract against a list of questions, awarded before anyone has checked whether the evidence needed to answer them exists.
+
+A health economist or evaluator does more than produce analysis. Much of their value lies in challenging the assumptions behind an investment and helping funders establish what they need to know before committing resources.
+
+A fixed price is entirely appropriate where the work is well defined. Where the availability and quality of the evidence are still materially uncertain, evaluation can be procured in two stages. The first is a funded feasibility stage (an evaluability assessment), which the Magenta Book describes as a common interim design stage [1]. Where data exist, this stage should examine and test them, through sample extracts and checks on definitions, completeness and linkage, and not rely on what providers expect to supply. The main evaluation is then scoped and priced against what the evidence can realistically support. These two contract stages are separate from the three phases of innovation investment described below.
+
+Contracts should also place risk where it can be managed. Passing the financial risk of missing or late data to an evaluator who cannot control it does little to improve value for money. Where evaluators spend substantial time securing data instead of analysing it, the funder is paying for work that better investment and contract design could have avoided. Funders are better placed to secure cooperation from the organisations they fund, and payment milestones should follow work the evaluator can reasonably control, not approvals or data releases from third parties.
 
 ### Designing incentives around the purpose of the investment
 
@@ -231,7 +243,7 @@ If an intervention aims to reach underserved populations, it matters who is bein
 
 ### Understanding the economics
 
-A grant budget shows how much funding has been allocated. Expenditure shows how much has been spent. Neither necessarily shows what it costs to deliver a service.
+Funding, expenditure, tariffs and economic costs are different measures, yet they are often used interchangeably. A grant budget does not show what a service costs to deliver, and a tariff does not necessarily reflect the cost of providing care. Without these distinctions it is hard to judge value for money, or to establish what a commissioner would need to fund once the grant ends.
 
 Healthcare innovations often draw on resources already available elsewhere in the system: staff, premises, laboratories, digital infrastructure and administrative support. They may also incur one-off mobilisation costs that would not recur once a service is established.
 
@@ -241,7 +253,9 @@ Different decisions need different economic measures.
 |---|---|
 | Funding | How much money has been committed, by whom and for how long? |
 | Expenditure | What has actually been paid, and against which budget? |
+| Tariff or price | What is paid to the provider for delivering a defined service or activity? |
 | Economic cost | What resources have been used, valued according to their opportunity cost? |
+| Recurrent resource requirement | What resources are needed to sustain routine delivery, excluding non-recurrent mobilisation requirements? |
 | Incremental cost | How much more or less does the intervention cost than the alternative? |
 | Incremental cost-effectiveness | How do additional costs compare with additional outcomes? |
 | Budget impact | What financial consequences would adoption have for the organisations involved? |
@@ -327,17 +341,21 @@ One practical step would be to include a summary evidence schedule in healthcare
 | Independence | Evaluator access, analytical independence and reporting arrangements | Evaluation terms of reference |
 | Transition | Prospective financing partners, adoption requirements and exit arrangements | Sustainability and transition plan |
 
+Evidence requirements should be agreed as part of the grant, not requested retrospectively. The schedule shows what each delivery organisation has committed to provide and by when, and gives the funder a basis for acting when information is late or incomplete.
+
 Evidence generation is part of the work of delivering an innovation. The investment should recognise the staff time, technical infrastructure and organisational engagement it requires.
 
 ### Learning during implementation
 
 Clinicians, delivery teams, commissioners, economists, evaluators and data specialists each see a different part of the same problem.
 
-Bringing these perspectives together regularly during implementation can refine the intervention and reveal opportunities that were not apparent at the design stage. Funding agreements need enough flexibility for this. Changes to delivery should be reviewed and documented, with their rationale and their implications for the evaluation. The 2026 Magenta Book's guidance on Test and Learn is useful context [1].
+Bringing these perspectives together during implementation can refine the intervention and reveal opportunities that were not apparent at the design stage.
+
+In practice this means funders, delivery organisations and evaluators meeting regularly, so that problems such as low uptake or a data feed that has stopped are resolved together. Left to contract monitoring, they tend to surface only when a milestone is missed. Funding agreements need enough flexibility for this. Changes to delivery should be reviewed and documented, with their rationale and their implications for the evaluation. The 2026 Magenta Book's guidance on Test and Learn is useful context [1].
 
 ### Partnership and evaluation independence
 
-Collaborative working is compatible with independent evaluation. Evaluators can help design evidence requirements, advise on methods and flag emerging problems without endorsing the intervention or deciding how it should be delivered.
+Evaluation independence should not be confused with distance. Evaluators need to work closely with funders and delivery organisations to understand the intervention, resolve information gaps and agree what the evidence can support. They can help design evidence requirements, advise on methods and flag emerging problems without endorsing the intervention or deciding how it should be delivered. The process of generating evidence can be shared; the evaluator's judgement must remain independent.
 
 Where the same organisation has contributed to intervention design and is later involved in evaluation, the potential conflict needs to be recognised and managed. Transparent analytical protocols, clear governance and independent methodological review provide safeguards.
 
@@ -364,7 +382,7 @@ Digital solutions work best when developed alongside the clinical, economic and 
 
 ## From pilot to sustainable commissioning
 
-A successful pilot still needs a viable route to mainstream delivery. The body that funds an innovation may have no responsibility for financing it in the longer term, and the organisations that benefit may not be the ones expected to pay. The intervention may also create benefits in one part of the system while requiring more spending in another. These are strategic and economic questions to examine at the start of an investment.
+A successful pilot still needs a viable route to mainstream delivery. A pilot can meet all its grant objectives without establishing a case for recurrent funding, because the questions a grant funder wants answered are not necessarily those a commissioner needs to ask. The body that funds an innovation may have no responsibility for financing it in the longer term, and the organisations that benefit may not be the ones expected to pay. The intervention may also create benefits in one part of the system while requiring more spending in another. These are strategic and economic questions to examine at the start of an investment.
 
 <div class="pa-example">
 
@@ -376,7 +394,7 @@ The pathway crosses many organisational boundaries, including healthcare, polici
 
 We started by working with stakeholders to agree what good-practice care should look like from the victim's perspective. We then examined the resources needed to deliver that care and proposed a model for sharing funding responsibilities.
 
-One of the most striking findings was that advocacy and talking therapies accounted for more than 70% of the modelled cost of good-practice care. That mattered for discussions about commissioning responsibilities, given the attention traditionally paid to forensic examination and the services delivered within Sexual Assault Referral Centres.
+One of the most striking findings was that advocacy and talking therapies accounted for more than 70% of the modelled cost of good-practice care, at 2014/15 prices. That mattered for discussions about commissioning responsibilities, given the attention traditionally paid to forensic examination and the services delivered within Sexual Assault Referral Centres.
 
 Looking at the whole pathway changed the funding discussion. Instead of starting with existing organisational budgets, the work considered what services were needed, what they would cost and which organisations were responsible for meeting those needs.
 
@@ -386,18 +404,18 @@ Looking at the whole pathway changed the funding discussion. Instead of starting
 
 The same principles apply to healthcare innovations. For an intervention with potential for wider adoption, funders and prospective commissioners should explore how it fits existing pathways, who would deliver and pay for it, how costs and benefits fall across the system, what workforce and infrastructure it needs, what evidence would support adoption and how it might need to adapt in different settings.
 
-A commissioner does not have to commit to recurrent funding before the intervention has been evaluated. Early involvement helps ensure that the evaluation produces evidence relevant to the eventual decision.
+Prospective commissioners should help shape the evaluation from the outset, even before they are in a position to commit funding, so that it answers the questions they will eventually need to ask.
 
 In international healthcare programmes, financing mechanisms, institutional responsibilities and information infrastructure may differ substantially from those in the UK. Local health authorities, delivery organisations, communities and financing partners need to shape the investment and its evaluation.
 
 ### Five practical changes funders can make now
 
 <ol class="pa-steps">
-<li><p class="pa-step-title">Introduce proportionate investment due diligence</p><p class="pa-step-text">Test need, alternatives, delivery capability, economics, evidence feasibility and the route to financing before making substantial commitments. Where important questions remain, fund further design work first.</p></li>
-<li><p class="pa-step-title">Build evidence requirements into funding agreements</p><p class="pa-step-text">Agree the questions, the information needed, who is responsible and the resources required. Even relatively modest evidence requirements, agreed before implementation, can substantially improve the quality and usefulness of a subsequent evaluation.</p></li>
-<li><p class="pa-step-title">Plan evaluation alongside implementation</p><p class="pa-step-text">Involve clinical, economic, evaluation and information specialists early enough to shape the intervention, baseline and comparators.</p></li>
-<li><p class="pa-step-title">Fund learning as well as delivery</p><p class="pa-step-text">Review, adapt and analyse throughout implementation, while there is still time to influence the investment.</p></li>
-<li><p class="pa-step-title">Involve prospective long-term funders early</p><p class="pa-step-text">Establish what evidence, resources and arrangements they would need to adopt the innovation into routine care.</p></li>
+<li><p class="pa-step-title">Introduce proportionate investment due diligence</p><p class="pa-step-text">Bring health economics and evaluation expertise into investment appraisal. Test the need, the proposed intervention, delivery capability, economics and evidence feasibility before making substantial commitments.</p></li>
+<li><p class="pa-step-title">Build evidence requirements into funding agreements</p><p class="pa-step-text">Agree what information is needed, who is responsible for collecting it and how that work will be resourced. Establish data access and governance arrangements before delivery begins.</p></li>
+<li><p class="pa-step-title">Rethink how evaluation is procured</p><p class="pa-step-text">Procure expertise, not just analytical outputs. Where evidence feasibility is uncertain, fund an evaluability assessment before fixing the scope and price of the main evaluation. Allocate contractual risk according to what each party can reasonably control.</p></li>
+<li><p class="pa-step-title">Fund learning as well as delivery</p><p class="pa-step-text">Bring funders, delivery organisations and evaluators together throughout implementation. Use emerging evidence to resolve problems and adapt delivery, while protecting independent evaluation judgement.</p></li>
+<li><p class="pa-step-title">Involve prospective long-term funders early</p><p class="pa-step-text">Establish what evidence commissioners and other financing partners would need to support adoption into routine care.</p></li>
 </ol>
 
 These changes can largely be built into existing investment, procurement and programme governance arrangements, scaled to the size, complexity and purpose of the investment.
@@ -406,7 +424,7 @@ These changes can largely be built into existing investment, procurement and pro
 
 Much of our work at Pathway Analytics has involved bringing together people who started from very different views of the same healthcare problem. Clinical teams, finance directors, commissioners, information specialists and patients each understand different parts of a healthcare system. Bringing those perspectives together can change the understanding of the problem and of the solutions available.
 
-There is a similar opportunity in how healthcare innovation is funded. Connecting these disciplines from the outset improves both the investments funders make and their ability to learn from them.
+There is a similar opportunity in how healthcare innovation is funded. The contribution of health economics and evaluation should begin with the investment itself, not with an assessment of its consequences. Connecting these disciplines from the outset improves both the investments funders make and their ability to learn from them.
 
 Funders should keep investing in promising ideas, including those whose benefits have yet to be shown. They should also be ready to adapt those ideas as understanding develops, support their wider adoption where it is justified and redirect resources where other approaches offer better value.
 
