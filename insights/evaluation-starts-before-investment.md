@@ -21,17 +21,13 @@ date: 2026-12-09
 
 ## Summary
 
-Innovation without evaluation is a gamble. If funders want to know whether an innovation works, the time to decide how they will find out is before they pay for it.
+Innovation without evaluation is a gamble. If funders want to know whether an innovation works, the time to decide how they will find out is before they pay for it. Evaluation should be central to the design of every healthcare pilot, not an afterthought.
 
-Yet too often evaluation is treated as an afterthought, brought in once the important investment decisions have been made. Opportunities to establish baselines are missed, comparators are not agreed and the true cost of delivering the service may never be established.
+Yet too often it is brought in after the important investment decisions have been made. Opportunities to establish baselines are missed, comparators are not agreed and the true cost of delivering the service may never be established. Good services struggle to secure recurrent funding because they cannot demonstrate their benefits, while weaker ones may carry on unchallenged.
 
-Good services can then struggle to secure recurrent funding because they cannot demonstrate their benefits, while less effective services continue unchallenged.
+The starting point should be the existing patient pathway: how care is delivered now, where the problems lie and whether the proposed innovation will add to, change or replace existing provision. This understanding should inform the investment case, the design of the service and how it is funded, as well as how it will be evaluated.
 
-Evaluation should be central to the design of every healthcare pilot. The starting point is the existing patient pathway: how care is delivered now, where the problems lie and whether the proposed intervention will add to, change or replace existing provision.
-
-This paper sets out how health economics and evaluation can inform investment decisions from the outset. It proposes an investment-to-impact framework with three decision points, proportionate due diligence before award, and practical ways to build evidence requirements into funding agreements.
-
-This need not be onerous. For a small exploratory grant, the approach can be relatively light touch. A major investment intended to transform healthcare delivery will require more extensive evidence. In both cases, planning evaluation early can avoid the considerable time and expense of trying to reconstruct evidence retrospectively.
+This paper sets out an investment-to-impact framework with three decision points and five practical changes funders can make now. It argues for bringing health economics and evaluation into investment appraisal and procurement, with evidence requirements proportionate to the scale and purpose of the investment. For a small exploratory grant, this can be relatively light touch. Leaving evaluation until later risks spending considerably more time and money trying to reconstruct evidence that could have been collected as part of routine delivery.
 
 ## The gap between ambition and evidence
 
