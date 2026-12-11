@@ -1,7 +1,7 @@
 <!-- meta
 description: Pathway Analytics led London's Asset and Gap Analysis, drawing on clinicians, commissioners, community organisations and people living with HIV.
 image: /assets/images/og/fast-track-cities-london.png
-image_alt: Case study: Fast-Track Cities London: Shaping the strategy to get to zero. More than 120 stakeholders consulted, more than 80 interviewed, 24 in lived-experience workshops, and the final report in 2018.
+image_alt: Case study: Fast-Track Cities London: Shaping the strategy to get to zero. More than 120 stakeholders consulted, 615 assets and gaps identified for exploration, three international city teams consulted, and the final report in 2018.
 -->
 
 <div class="cs-rule"><span class="cs-navy"></span></div>
@@ -15,8 +15,8 @@ image_alt: Case study: Fast-Track Cities London: Shaping the strategy to get to 
 
 <div class="cs-stats">
   <div><b>120+</b><span>stakeholders consulted</span></div>
-  <div><b>80+</b><span>stakeholders interviewed</span></div>
-  <div><b>24</b><span>participants in lived-experience workshops</span></div>
+  <div><b>615</b><span>assets and gaps identified for exploration</span></div>
+  <div><b>3</b><span>international city teams consulted</span></div>
 </div>
 
 <div class="cs-overview">
@@ -59,6 +59,8 @@ The wider research engaged more than 120 stakeholders through workshops, intervi
 <img class="cs-fig cs-fig-narrow" src="/assets/images/case-studies/ftc-wordclouds-mobile.svg" alt="What London had, and what was missing: the stakeholder event on 13 July 2018 in two word clouds. Assets: 317 raised. The most frequent words were HIV, clinic, services, health, community, London, care, support, testing and prevention. Gaps: 298 raised. The most frequent words were HIV, care, health, funding, lack, testing, London, people, needs, stigma and support.">
 <figcaption><span class="pa-fig-num">Figure 1.</span> Word size shows how often each word came up. Items raised for further exploration, not validated findings. <span class="pa-source">Source: Pathway Analytics, stakeholder event, 13 July 2018.</span></figcaption>
 </figure>
+
+**Learning from other cities.** Through the International Association of Providers of AIDS Care (IAPAC), Pathway Analytics engaged with Fast-Track Cities teams in Boston, Melbourne and San Francisco to learn from their approaches to assets and gaps assessments. The review also examined relevant strategic work elsewhere in England (Pathway Analytics, London Fast-Track Cities Asset and Gap Analysis, 2018, pp. 32–33).
 
 ## Leadership and influence
 
