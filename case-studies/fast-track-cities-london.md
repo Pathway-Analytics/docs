@@ -1,5 +1,7 @@
 <!-- meta
 description: Pathway Analytics led London's Asset and Gap Analysis, drawing on clinicians, commissioners, community organisations and people living with HIV.
+image: /assets/images/og/fast-track-cities-london.png
+image_alt: Case study: Fast-Track Cities London: Shaping the strategy to get to zero. More than 120 stakeholders consulted, more than 80 interviewed, 24 in lived-experience workshops, and the final report in 2018.
 -->
 
 <div class="cs-rule"><span class="cs-navy"></span></div>

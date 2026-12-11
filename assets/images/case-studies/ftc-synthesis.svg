@@ -10,8 +10,8 @@
 <rect x="10" y="138" width="200" height="4" fill="#518386"/>
 <text x="10" y="168" font-size="20" font-weight="bold" fill="#3f6b6e">Causes</text>
 <text x="10" y="189" font-size="13" fill="#5f6b7a">why the gap exists</text>
-<rect x="260" y="138" width="200" height="4" fill="#b45309"/>
-<text x="260" y="168" font-size="20" font-weight="bold" fill="#b45309">Gap</text>
+<rect x="260" y="138" width="200" height="4" fill="#c9a24a"/>
+<text x="260" y="168" font-size="20" font-weight="bold" fill="#7a5c1a">Gap</text>
 <text x="260" y="189" font-size="13" fill="#5f6b7a">what is missing, grouped by</text>
 <text x="260" y="206" font-size="13" fill="#5f6b7a">theme along the pathway</text>
 <rect x="510" y="138" width="200" height="4" fill="#518386"/>
