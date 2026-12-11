@@ -86,6 +86,10 @@ The styles are in `assets/css/custom.css`, section 17, after `ol.pa-index`.
 
 To add a thumbnail: add a drawing function to `infra/graphics/make_thumbs.py` and an entry in its `FILES` list, run `python3 infra/graphics/make_thumbs.py --out /tmp/cs-thumbs` outside the repository (it needs Python 3 and rsvg-convert), check the light and dark PNGs it writes there, then paste the SVG inline in `case-studies/README.md` or `insights/README.md` and in the gallery. Never commit the PNGs. The script's colour table repeats the token values only to draw those PNGs; keep it in step with the tokens.
 
+## Stylesheet caching
+
+`infra/gen-pages.mjs` adds a short fingerprint of `assets/css/custom.css` to the stylesheet link on every generated page (`custom.css?v=…`). When the stylesheet changes, the link changes, so browsers fetch the new file instead of using a cached copy. Nothing needs editing by hand: leave the link in `index.html` as it is and run the page generator as usual. The "Generate pages" workflow also runs when only `custom.css` changes on `main`.
+
 ## Graphics
 
 All website graphics are drawn from the same rules, in `infra/graphics/pwa_style.py`: colours, font and shapes. Each case study has its own set in `infra/graphics/sets/` (`tariff.py`, `signature.py`), so case studies can be drawn and published independently.

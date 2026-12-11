@@ -33,6 +33,7 @@
 //   npm install --no-save marked@18 && node infra/gen-pages.mjs
 
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
@@ -226,6 +227,11 @@ function prerender(route, p) {
 
 // ---- Assemble -----------------------------------------------------------------
 const template = read('index.html');
+// The stylesheet link carries a short fingerprint of custom.css, so browsers
+// fetch the new file as soon as the stylesheet changes instead of using a
+// cached copy.
+const CSS_VERSION = crypto.createHash('sha256').update(read('assets/css/custom.css')).digest('hex').slice(0, 8);
+const CSS_LINK_RE = /href="\/assets\/css\/custom\.css(?:\?v=[0-9a-f]+)?"/;
 const META_RE = /(<!-- page-meta:start -->)[\s\S]*?(\n\s*<!-- page-meta:end -->)/;
 const BODY_RE = /(<!-- prerender:start -->)[\s\S]*?(<!-- prerender:end -->)/;
 if (!META_RE.test(template) || !BODY_RE.test(template)) {
@@ -239,6 +245,7 @@ function render(route, p, opts = {}) {
   let out = template
     .replace(META_RE, (_m, a, b) => `${a}${metaNote}\n${headTags(route, p, opts)}${b}`)
     .replace(BODY_RE, (_m, a, b) => `${a}${opts.body === undefined ? prerender(route, p) : opts.body}${b}`);
+  out = out.replace(CSS_LINK_RE, `href="/assets/css/custom.css?v=${CSS_VERSION}"`);
   out = out.replace(/^(<!DOCTYPE html>\n)(?:<!-- GENERATED[^\n]*-->\n)?/i, '$1');
   if (route !== '/') out = out.replace(/^(<!DOCTYPE html>\n)/i, `$1${GENERATED}\n`);
   return out;
