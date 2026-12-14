@@ -473,8 +473,6 @@ The bibliographic details of Walker and colleagues [21] and Huang and colleagues
 
 The next research stage includes a structured scoping review, a comprehensive reference audit, independent academic engagement and development of an empirical protocol.
 
-This version is frozen pending the formal scoping review and independent academic engagement.
-
 *Evidence by Design Paper 02 · Conceptual working paper · Version 1.2, December 2026*
 
 ---
