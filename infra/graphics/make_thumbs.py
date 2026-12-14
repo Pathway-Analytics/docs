@@ -154,6 +154,32 @@ def insight_three_levels():
     ]) + '</svg>\n'
 
 
+def insight_hidden_cost():
+    # "The hidden cost of evidence failure" (Evidence by Design 02). Conceptual,
+    # not an empirical relationship or an inevitable loss: two feasible paths
+    # from a common starting point. Navy: evidence generated while it can still
+    # be collected. Teal: a path with an inherited shortfall, dashed where
+    # observations were never made, before the observation window (dashed
+    # rule) closes. The gold interval is the decision value at stake between
+    # them. No axes or values.
+    return HEAD + ''.join([
+        '<line class="th-rule s" x1="124" y1="40" x2="124" y2="168" stroke-width="1.2" stroke-dasharray="4 5"/>',
+        '<path class="th-navy s" d="M40 104 C78 104 92 64 130 64 H290" stroke-width="2.5" stroke-linecap="round"/>',
+        '<path class="th-teal s" d="M40 104 C70 104 86 132 124 140" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round"/>',
+        '<line class="th-teal s" x1="124" y1="140" x2="290" y2="140" stroke-width="2.2" stroke-linecap="round"/>',
+        '<circle class="th-navy f" cx="40" cy="104" r="5"/>',
+        '<circle class="th-navy f" cx="206" cy="64" r="4.5"/>',
+        '<circle class="th-navy f" cx="290" cy="64" r="5"/>',
+        '<circle class="th-teal f" cx="206" cy="140" r="4.5"/>',
+        '<circle class="th-teal f" cx="290" cy="140" r="5"/>',
+        '<line class="th-rule s" x1="298" y1="64" x2="314" y2="64" stroke-width="1"/>',
+        '<line class="th-rule s" x1="298" y1="140" x2="314" y2="140" stroke-width="1"/>',
+        '<line class="th-gold s" x1="320" y1="64" x2="320" y2="140" stroke-width="2.5"/>',
+        '<line class="th-gold s" x1="313" y1="64" x2="327" y2="64" stroke-width="2.5"/>',
+        '<line class="th-gold s" x1="313" y1="140" x2="327" y2="140" stroke-width="2.5"/>',
+    ]) + '</svg>\n'
+
+
 FILES = {
     'cs-thumb-sexual-health-tariff': tariff(),
     'cs-thumb-sexual-assault-services': sexual_assault(),
@@ -161,6 +187,7 @@ FILES = {
     'cs-thumb-fast-track-cities-gaps': ftc_gaps(),
     'in-thumb-evaluation-starts-before-investment': insight_esbi(),
     'in-thumb-what-is-health-economics-for': insight_three_levels(),
+    'in-thumb-hidden-cost-of-evidence-failure': insight_hidden_cost(),
 }
 
 

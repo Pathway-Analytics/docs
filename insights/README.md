@@ -2,17 +2,16 @@
 
 Research, analysis and perspectives on healthcare strategy, economics and investment.
 
-## Evidence by Design
+---
 
-<p class="cs-index-label">Pathway Analytics · Research</p>
+<p class="cs-index-label">Pathway Analytics · Research programme</p>
+<h2 class="section-title" id="evidence-by-design">Evidence by Design</h2>
 
 *Improving the value of healthcare investment*
 
 Healthcare systems invest considerable resources in innovation, yet promising initiatives do not always translate into effective, sustainable services.
 
-Evidence by Design brings together health economics, investment appraisal, service design, evaluation and institutional governance to examine how healthcare investments can generate greater value.
-
-Our research explores how investments should be designed to generate useful evidence, what is lost economically when evidence falls short, and how institutional capability, incentives and accountability influence investment performance.
+Evidence by Design brings together health economics, investment appraisal, service design, evaluation and institutional governance to explore how investments can be better designed, what is lost when evidence falls short, and how institutional capability and accountability influence investment performance.
 
 <ol class="pa-steps">
 <li><p class="pa-step-text cs-index-label">Methodology · Published</p>
@@ -34,7 +33,9 @@ Our research explores how investments should be designed to generate useful evid
 <h2 class="pa-index-title">Beyond the Pilot</h2>
 <p class="pa-step-text">Investigating what happens to healthcare investments, their evidence and their economic value over time.</p>
 
-## Health economics in practice
+---
+
+<h2 class="section-title" id="health-economics-in-practice">Health economics in practice</h2>
 
 Professional perspectives and practical frameworks for healthcare strategy, service design, economics and commissioning.
 
