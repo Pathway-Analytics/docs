@@ -434,86 +434,73 @@ def strategies():
 
 
 # ============================================================ opening graphic (unnumbered)
-F0_TITLE = ('The value lost when evidence falls short. Two paths run from a common starting point. On the feasible '
-            'earlier evidence strategy, information is generated while it can still be collected: measurement during '
-            'delivery, recorded as care happens, then a later decision in which later actions respond to it. On the '
-            'path with an inherited shortfall, the window closes, the gap is inherited (reconstruction, reconciliation '
-            'and rework) and the later decision is delayed, or taken on weaker evidence. Each path ends at its expected '
-            'net value, V earlier and V inherited. The gap between them is L, equal to V earlier minus V inherited: a '
-            'positive value is the expected value lost relative to that alternative. Concept only.')
+# Redrawn from the author's concept image, with her wording (14 December 2026).
+F0_TITLE = ('Diagram showing two paths from a common starting point. The upper path represents a feasible earlier '
+            'evidence strategy, where measurement during delivery supports a better informed decision and leads to '
+            'V earlier. The lower dashed path represents an inherited shortfall, where the observation window closes '
+            'before measurement, producing an inherited gap and rework or delayed choice, leading to V inherited. A '
+            'bracket compares the two outcomes and defines L as V earlier minus V inherited, interpreted as value lost '
+            'where positive.')
 
-
-def gap_bracket(x, y1, y2, label_x, size=16):
-    """The gold interval between the two paths' values, labelled L."""
-    return [L(x, y1, x, y2, GOLD, 2.5), L(x - 7, y1, x + 7, y1, GOLD, 2.5), L(x - 7, y2, x + 7, y2, GOLD, 2.5),
-            T(label_x, (y1 + y2) / 2 + size * 0.35, 'L', size, GOLD_T, weight='bold')]
+UPPER_STAGES = [('Measurement during delivery', 'Observations recorded contemporaneously'),
+                ('Informed decision', 'Choice guided by timely evidence')]
+LOWER_STAGES = [('Inherited gap', 'Missing contemporaneous baseline or outcomes'),
+                ('Rework or delayed choice', 'Reconstruction costs or decision uncertainty')]
 
 
 def overview():
-    # Arrangement agreed with the author: a stage on each path, the gap L on the right.
-    # Every label is the paper's own wording (Figures 2, 3 and 4). L is signed in the
-    # paper, so the ends are not labelled higher or lower.
-    SX, WX, EX = 150, 300, 560
-    UY, LY, MY = 92, 252, 172
-    S1, S2 = 330, 460
-    d = [T(136, MY - 4, 'Common', 13, NAVY, 'end', 'bold'), T(136, MY + 13, 'starting point', 13, NAVY, 'end', 'bold'),
+    SX, WX, S1, S2, EX = 150, 194, 216, 362, 500
+    UY, LY = 30, 186
+    MY = (UY + LY) / 2
+    BX = 706
+    d = [T(136, MY - 10, 'Common', 13, NAVY, 'end', 'bold'), T(136, MY + 7, 'starting point', 13, NAVY, 'end', 'bold'),
+         T(136, MY + 25, 'Initial investment', 13, MUTED, 'end'),
          L(SX, UY, SX, LY, NAVY, 2.5), dot(SX, MY),
          L(SX, UY, EX, UY, NAVY, 2.5),
          L(SX, LY, WX, LY, NAVY, 2.5), L(WX, LY, EX, LY, TEAL, 2.2, '6 5'),
-         L(WX, LY - 30, WX, LY + 64, MUTED, 1.2, '4 5'), T(WX, LY - 38, 'Window closes', 13, MUTED, 'middle'),
-         dot(S1, UY), dot(S2, UY), dot(S1, LY, MUTED), dot(S2, LY, MUTED), dot(EX, UY), dot(EX, LY, TEAL)]
-    d += [T(SX + 14, UY - 30, 'Feasible earlier evidence strategy', 13, NAVY, weight='bold'),
-          T(SX + 14, UY - 13, 'Generate information while it can still be collected.', 13, MUTED)]
-    t, _ = block(SX + 14, LY + 26, 'Path with inherited shortfall', 130, 13, TEAL_D, 17, 'bold')
-    d += t
-    stages = [(S1, UY, 'Measurement during delivery', 'Recorded as care happens'),
-              (S2, UY, 'Later decision', 'Later actions respond to it'),
-              (S1, LY, 'Gap is inherited', 'Reconstruction, reconciliation and rework'),
-              (S2, LY, 'Later decision', 'Delayed, or taken on weaker evidence')]
-    for x, y, h, sub in stages:
-        t, yh = block(x - 4.5, y + 26, h, 118, 13, NAVY, 17, 'bold')
+         L(WX, LY - 30, WX, LY + 78, GOLD, 1.5, '4 4'), T(WX + 8, LY - 12, 'Window closes', 13, GOLD_T, weight='bold'),
+         dot(S1, UY), dot(S2, UY), dot(EX, UY),
+         dot(S1, LY, MUTED), dot(S2, LY, MUTED), dot(EX, LY, TEAL)]
+    for (h, sub), x, y in [(UPPER_STAGES[0], S1, UY), (UPPER_STAGES[1], S2, UY), (LOWER_STAGES[0], S1, LY), (LOWER_STAGES[1], S2, LY)]:
+        t, yh = block(x - 4.5, y + 24, h, 136, 13, NAVY, 16, 'bold')
         d += t
-        t, _ = block(x - 4.5, yh + 19, sub, 118, 13, MUTED, 17)
+        t, _ = block(x - 4.5, yh + 18, sub, 136, 13, MUTED, 16)
         d += t
-    d += [vsub(EX + 14, UY + 6, 'earlier', 16), vsub(EX + 14, LY + 6, 'inherited', 16),
-          L(626, UY, 640, UY, LINE, 1), L(626, LY, 640, LY, LINE, 1)]
-    d += gap_bracket(648, UY, LY, 664, 18)
-    d += [equation(360, 360, 16),
-          T(360, 382, 'A positive value is the expected value lost relative to that alternative', 13, MUTED, 'middle')]
-    desk = svg(720, 398, F0_TITLE, d)
+    d += [T(EX + 14, UY + 5, 'Feasible earlier strategy', 13, NAVY, weight='bold'), vsub(EX + 14, UY + 27, 'earlier', 15),
+          T(EX + 14, LY + 5, 'Inherited shortfall', 13, TEAL_D, weight='bold'), vsub(EX + 14, LY + 27, 'inherited', 15),
+          L(BX - 8, UY, BX, UY, MUTED, 1.5), L(BX, UY, BX, LY, MUTED, 1.5), L(BX - 8, LY, BX, LY, MUTED, 1.5),
+          L(BX - 6, MY, BX, MY, MUTED, 1.5),
+          equation(BX - 12, MY - 2, 15, 'end'), T(BX - 12, MY + 18, 'Value lost, where positive', 13, MUTED, 'end')]
+    desk = svg(720, LY + 84, F0_TITLE, d)
 
-    # phone: the two paths one after the other, each running down the page
+    # phone: the same reading order, top to bottom
     X, TX, W = 18, 38, 314
-    m = [dot(X, 18), T(TX, 23, 'Common starting point', 13, NAVY, weight='bold')]
-    y = 70
-    m += [T(TX, y, 'Feasible earlier evidence strategy', 14, NAVY, weight='bold')]
-    t, y = block(TX, y + 19, 'Generate information while it can still be collected.', W, 13, MUTED, 17)
-    m += t
-    y += 36
-    top = y
-    for h, sub in [('Measurement during delivery', 'Recorded as care happens'), ('Later decision', 'Later actions respond to it')]:
-        m += [dot(X, y - 4), T(TX, y, h, 13, NAVY, weight='bold'), T(TX, y + 18, sub, 13, MUTED)]
-        y += 50
-    m += [dot(X, y - 4), vsub(TX, y + 2, 'earlier', 16)]
-    m.insert(0, L(X, 18, X, y - 4, NAVY, 2.5))
-    y += 44
-    m += [T(TX, y, 'Path with inherited shortfall', 14, TEAL_D, weight='bold')]
-    y += 34
-    t0 = y
-    m += [L(0, y - 4, 360, y - 4, MUTED, 1.2, '4 5'), T(354, y - 12, 'Window closes', 13, MUTED, 'end')]
-    y += 26
-    for h, sub in [('Gap is inherited', 'Reconstruction, reconciliation and rework'), ('Later decision', 'Delayed, or taken on weaker evidence')]:
-        m += [dot(X, y - 4, MUTED), T(TX, y, h, 13, NAVY, weight='bold')]
-        t, y2 = block(TX, y + 18, sub, W, 13, MUTED, 17)
+    m = [dot(X, 18), T(TX, 23, 'Common starting point', 13, NAVY, weight='bold'), T(TX, 41, 'Initial investment', 13, MUTED)]
+    y = 82
+    up0 = 18
+    for h, sub in UPPER_STAGES:
+        m += [dot(X, y - 4), T(TX, y, h, 13, NAVY, weight='bold')]
+        t, y = block(TX, y + 18, sub, W, 13, MUTED, 17)
         m += t
-        y = y2 + 32
-    m += [dot(X, y - 4, TEAL), vsub(TX, y + 2, 'inherited', 16)]
-    m.insert(0, L(X, t0 - 4, X, y - 4, TEAL, 2.2, '6 5'))
-    y += 46
-    m += [focus(X, y - 6), equation(TX, y, 16, 'start')]
-    t, y = block(TX, y + 24, 'A positive value is the expected value lost relative to that alternative', W, 13, MUTED, 17)
-    m += t
-    return desk, svg(360, y + 18, F0_TITLE, m)
+        y += 34
+    m += [dot(X, y - 4), T(TX, y, 'Feasible earlier strategy', 13, NAVY, weight='bold'), vsub(TX, y + 22, 'earlier', 15)]
+    up1 = y - 4
+    m.insert(0, L(X, up0, X, up1, NAVY, 2.5))
+    y += 66
+    m += [L(0, y - 4, 360, y - 4, GOLD, 1.5, '4 4'), T(354, y - 12, 'Window closes', 13, GOLD_T, 'end', 'bold')]
+    lo0 = y - 4
+    y += 30
+    for h, sub in LOWER_STAGES:
+        m += [dot(X, y - 4, MUTED), T(TX, y, h, 13, NAVY, weight='bold')]
+        t, y = block(TX, y + 18, sub, W, 13, MUTED, 17)
+        m += t
+        y += 34
+    m += [dot(X, y - 4, TEAL), T(TX, y, 'Inherited shortfall', 13, TEAL_D, weight='bold'), vsub(TX, y + 22, 'inherited', 15)]
+    m.insert(0, L(X, lo0, X, y - 4, TEAL, 2.2, '6 5'))
+    y += 66
+    m += [L(6, y - 18, 6, y + 26, MUTED, 1.5), L(6, y - 18, 14, y - 18, MUTED, 1.5), L(6, y + 26, 14, y + 26, MUTED, 1.5),
+          equation(TX, y, 15, 'start'), T(TX, y + 20, 'Value lost, where positive', 13, MUTED)]
+    return desk, svg(360, y + 40, F0_TITLE, m)
 
 GRAPHICS = [
     (INSIGHTS, 'hcef-overview', overview),
