@@ -21,6 +21,14 @@ Analysis and commentary on health economics, commissioning and public health pol
 </li>
 </ol>
 
+## Evidence by Design
+
+<ol class="pa-steps">
+<li><p class="cs-index-label">Methodology · Published</p><p class="pa-step-title"><a href="/insights/evaluation-starts-before-investment">Evaluation starts before investment</a></p><p class="pa-step-text">How should healthcare investments be designed to generate meaningful evidence?</p></li>
+<li><p class="cs-index-label">Economics · Working paper in development</p><p class="pa-step-title">The hidden cost of evidence failure</p><p class="pa-step-text">What are the economic consequences when evidence falls short?</p></li>
+<li><p class="cs-index-label">Governance · In development</p><p class="pa-step-title">Who evaluates the funder?</p><p class="pa-step-text">Why do evidence failures persist, and how do institutional capability, power, incentives and accountability influence investment performance?</p></li>
+</ol>
+
 > [Contact us](mailto:enquiries@pathwayanalytics.com) to discuss any of the topics covered.
 
 <!-- To publish an article:
