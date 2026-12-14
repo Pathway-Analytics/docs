@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 347" width="360" height="347" role="img" aria-label="The value lost when evidence falls short. Two paths run from a common starting point. On the feasible earlier evidence strategy, information is generated while it can still be collected. On the path with an inherited shortfall, the evidence is missing when the window closes. Each path ends at its expected net value, V earlier and V inherited. The gap between them is L, equal to V earlier minus V inherited: a positive value is the expected value lost relative to that alternative. Concept only." font-family="Arial, Helvetica, sans-serif">
+<title>The value lost when evidence falls short. Two paths run from a common starting point. On the feasible earlier evidence strategy, information is generated while it can still be collected. On the path with an inherited shortfall, the evidence is missing when the window closes. Each path ends at its expected net value, V earlier and V inherited. The gap between them is L, equal to V earlier minus V inherited: a positive value is the expected value lost relative to that alternative. Concept only.</title>
+<rect width="360" height="347" fill="#ffffff"/>
+<text x="6" y="22" font-size="13" font-weight="bold" fill="#14335a">Common starting point</text>
+<line x1="20" y1="30" x2="20" y2="118" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="96" y1="46" x2="96" y2="204" stroke="#5f6b7a" stroke-width="1.2" stroke-dasharray="4 5"/>
+<text x="102" y="46" font-size="13" fill="#5f6b7a">Window closes</text>
+<path d="M20 128 C56 128 56 84 96 84 L244 84" fill="none" stroke="#14335a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 128 C56 128 56 172 96 172" fill="none" stroke="#518386" stroke-width="2.2" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="96" y1="172" x2="244" y2="172" stroke="#518386" stroke-width="2.2"/>
+<circle cx="20" cy="128" r="4.5" fill="#14335a"/>
+<circle cx="244" cy="84" r="4.5" fill="#14335a"/>
+<circle cx="244" cy="172" r="4.5" fill="#518386"/>
+<text x="254" y="90" font-size="15" font-weight="bold" fill="#14335a">V<tspan font-size="13" dy="4">earlier</tspan></text>
+<text x="254" y="178" font-size="15" font-weight="bold" fill="#14335a">V<tspan font-size="13" dy="4">inherited</tspan></text>
+<line x1="342" y1="84" x2="342" y2="172" stroke="#c9a24a" stroke-width="2.5"/>
+<line x1="335" y1="84" x2="349" y2="84" stroke="#c9a24a" stroke-width="2.5"/>
+<line x1="335" y1="172" x2="349" y2="172" stroke="#c9a24a" stroke-width="2.5"/>
+<text x="330" y="134" font-size="17" text-anchor="end" font-weight="bold" fill="#7a5c1a">L</text>
+<line x1="6" y1="213" x2="22" y2="213" stroke="#14335a" stroke-width="2.5"/>
+<text x="30" y="218" font-size="13" font-weight="bold" fill="#14335a">Feasible earlier evidence strategy</text>
+<line x1="6" y1="239" x2="22" y2="239" stroke="#518386" stroke-width="2.2" stroke-dasharray="6 5"/>
+<text x="30" y="244" font-size="13" font-weight="bold" fill="#3f6b6e">Path with inherited shortfall</text>
+<text x="6" y="288" font-size="16" font-weight="bold" fill="#14335a">L = V<tspan font-size="13" dy="5">earlier</tspan><tspan dx="6" dy="-5">− V</tspan><tspan font-size="13" dy="5">inherited</tspan></text>
+<text x="6" y="312" font-size="13" fill="#5f6b7a">A positive value is the expected value lost relative to that</text>
+<text x="6" y="329" font-size="13" fill="#5f6b7a">alternative</text>
+</svg>

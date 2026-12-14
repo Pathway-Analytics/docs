@@ -16,6 +16,13 @@ date: 2026-12-14
 
 <p class="cs-index-label">Conceptual working paper · Version 1.2 · Not peer reviewed · Proposed framework for empirical testing</p>
 
+<figure class="pa-figure">
+<p class="pa-figure-title pa-serif">The value lost when evidence falls short</p>
+<img class="cs-fig cs-fig-wide" src="/assets/images/insights/hcef-overview.svg" alt="The value lost when evidence falls short. Two paths run from a common starting point. On the feasible earlier evidence strategy, information is generated while it can still be collected. On the path with an inherited shortfall, the evidence is missing when the window closes. Each path ends at its expected net value, V earlier and V inherited. The gap between them is L, equal to V earlier minus V inherited: a positive value is the expected value lost relative to that alternative. Concept only.">
+<img class="cs-fig cs-fig-narrow" src="/assets/images/insights/hcef-overview-mobile.svg" alt="The value lost when evidence falls short. Two paths run from a common starting point. On the feasible earlier evidence strategy, information is generated while it can still be collected. On the path with an inherited shortfall, the evidence is missing when the window closes. Each path ends at its expected net value, V earlier and V inherited. The gap between them is L, equal to V earlier minus V inherited: a positive value is the expected value lost relative to that alternative. Concept only.">
+<figcaption>The cost of evidence failure is the gap between what the investment made possible and what a feasible alternative could have made possible. Concept only, simplified from Figure 4. <span class="pa-source">Source: Pathway Analytics schematic.</span></figcaption>
+</figure>
+
 ## Summary
 
 Some of the most useful evidence about a healthcare innovation can only be collected while the service is being set up and delivered. Once that window closes, further spending cannot recover an observation that was never made. If the missing information could have improved a decision at a cost worth paying, the shortfall is an economic loss. It is more than a limitation recorded in an evaluation report.

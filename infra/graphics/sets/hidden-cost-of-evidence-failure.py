@@ -433,7 +433,56 @@ def strategies():
     return desk, svg(360, yb + 16, F5_TITLE, m)
 
 
+# ============================================================ opening graphic (unnumbered)
+F0_TITLE = ('The value lost when evidence falls short. Two paths run from a common starting point. On the feasible '
+            'earlier evidence strategy, information is generated while it can still be collected. On the path with an '
+            'inherited shortfall, the evidence is missing when the window closes. Each path ends at its expected net '
+            'value, V earlier and V inherited. The gap between them is L, equal to V earlier minus V inherited: a '
+            'positive value is the expected value lost relative to that alternative. Concept only.')
+
+
+def gap_bracket(x, y1, y2, label_x, size=16):
+    """The gold interval between the two paths' values, labelled L."""
+    return [L(x, y1, x, y2, GOLD, 2.5), L(x - 7, y1, x + 7, y1, GOLD, 2.5), L(x - 7, y2, x + 7, y2, GOLD, 2.5),
+            T(label_x, (y1 + y2) / 2 + size * 0.35, 'L', size, GOLD_T, weight='bold')]
+
+
+def overview():
+    SX, SY, WX, EX = 150, 130, 262, 520
+    UY, LY = 80, 180
+    d = [T(136, SY - 4, 'Common', 13, NAVY, 'end', 'bold'), T(136, SY + 13, 'starting point', 13, NAVY, 'end', 'bold'),
+         L(WX, 44, WX, 214, MUTED, 1.2, '4 5'), T(WX, 34, 'Window closes', 13, MUTED, 'middle'),
+         P(f'M{SX} {SY} C{SX + 50} {SY} {WX - 60} {UY} {WX} {UY} L{EX} {UY}', NAVY, 2.5),
+         P(f'M{SX} {SY} C{SX + 50} {SY} {WX - 60} {LY} {WX} {LY}', TEAL, 2.2, '6 5'),
+         L(WX, LY, EX, LY, TEAL, 2.2),
+         dot(SX, SY), dot(EX, UY), dot(EX, LY, TEAL),
+         T(WX + 14, UY - 14, 'Feasible earlier evidence strategy', 13, NAVY, weight='bold'),
+         T(WX + 14, LY + 26, 'Path with inherited shortfall', 13, TEAL_D, weight='bold'),
+         vsub(EX + 14, UY + 6, 'earlier', 16), vsub(EX + 14, LY + 6, 'inherited', 16),
+         L(626, UY, 640, UY, LINE, 1), L(626, LY, 640, LY, LINE, 1)]
+    d += gap_bracket(648, UY, LY, 664, 18)
+    d += [equation(360, 252, 16), T(360, 274, 'A positive value is the expected value lost relative to that alternative', 13, MUTED, 'middle')]
+    desk = svg(720, 290, F0_TITLE, d)
+
+    SX, SY, WX, EX = 20, 128, 96, 244
+    UY, LY = 84, 172
+    m = [T(6, 22, 'Common starting point', 13, NAVY, weight='bold'), L(SX, 30, SX, SY - 10, LINE, 1),
+         L(WX, 46, WX, 204, MUTED, 1.2, '4 5'), T(WX + 6, 46, 'Window closes', 13, MUTED),
+         P(f'M{SX} {SY} C{SX + 36} {SY} {WX - 40} {UY} {WX} {UY} L{EX} {UY}', NAVY, 2.5),
+         P(f'M{SX} {SY} C{SX + 36} {SY} {WX - 40} {LY} {WX} {LY}', TEAL, 2.2, '6 5'),
+         L(WX, LY, EX, LY, TEAL, 2.2), dot(SX, SY), dot(EX, UY), dot(EX, LY, TEAL),
+         vsub(EX + 10, UY + 6, 'earlier', 15), vsub(EX + 10, LY + 6, 'inherited', 15)]
+    m += gap_bracket(342, UY, LY, 326, 17)[:3] + [T(330, (UY + LY) / 2 + 6, 'L', 17, GOLD_T, 'end', 'bold')]
+    m += [L(6, LY + 41, 22, LY + 41, NAVY, 2.5), T(30, LY + 46, 'Feasible earlier evidence strategy', 13, NAVY, weight='bold'),
+          L(6, LY + 67, 22, LY + 67, TEAL, 2.2, '6 5'), T(30, LY + 72, 'Path with inherited shortfall', 13, TEAL_D, weight='bold')]
+    m.append(equation(6, LY + 116, 16, 'start'))
+    t, y = block(6, LY + 140, 'A positive value is the expected value lost relative to that alternative', 340, 13, MUTED, 17)
+    m += t
+    return desk, svg(360, y + 18, F0_TITLE, m)
+
+
 GRAPHICS = [
+    (INSIGHTS, 'hcef-overview', overview),
     (INSIGHTS, 'hcef-fig2-irreversibility', irreversibility),
     (INSIGHTS, 'hcef-fig3-evidence-debt', accumulation),
     (INSIGHTS, 'hcef-fig4-value-lost', value_lost),
