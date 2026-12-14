@@ -433,7 +433,77 @@ def strategies():
     return desk, svg(360, yb + 16, F5_TITLE, m)
 
 
+# ============================================================ opening graphic (unnumbered)
+# Redrawn from the author's concept image, with her wording (14 December 2026).
+F0_TITLE = ('Diagram showing two paths from a common starting point. The upper path represents a feasible earlier '
+            'evidence strategy, where measurement during delivery supports a better informed decision and leads to '
+            'V earlier. The lower dashed path represents an inherited shortfall, where the observation window closes '
+            'before measurement, producing an inherited gap and rework or delayed choice, leading to V inherited. A '
+            'bracket compares the two outcomes and defines L as V earlier minus V inherited, interpreted as value lost '
+            'where positive.')
+
+UPPER_STAGES = [('Measurement during delivery', 'Observations recorded contemporaneously'),
+                ('Informed decision', 'Choice guided by timely evidence')]
+LOWER_STAGES = [('Inherited gap', 'Missing contemporaneous baseline or outcomes'),
+                ('Rework or delayed choice', 'Reconstruction costs or decision uncertainty')]
+
+
+def overview():
+    SX, WX, S1, S2, EX = 150, 194, 216, 362, 500
+    UY, LY = 30, 186
+    MY = (UY + LY) / 2
+    BX = 706
+    d = [T(136, MY - 10, 'Common', 13, NAVY, 'end', 'bold'), T(136, MY + 7, 'starting point', 13, NAVY, 'end', 'bold'),
+         T(136, MY + 25, 'Initial investment', 13, MUTED, 'end'),
+         L(SX, UY, SX, LY, NAVY, 2.5), dot(SX, MY),
+         L(SX, UY, EX, UY, NAVY, 2.5),
+         L(SX, LY, WX, LY, NAVY, 2.5), L(WX, LY, EX, LY, TEAL, 2.2, '6 5'),
+         L(WX, LY - 30, WX, LY + 78, GOLD, 1.5, '4 4'), T(WX + 8, LY - 12, 'Window closes', 13, GOLD_T, weight='bold'),
+         dot(S1, UY), dot(S2, UY), dot(EX, UY),
+         dot(S1, LY, MUTED), dot(S2, LY, MUTED), dot(EX, LY, TEAL)]
+    for (h, sub), x, y in [(UPPER_STAGES[0], S1, UY), (UPPER_STAGES[1], S2, UY), (LOWER_STAGES[0], S1, LY), (LOWER_STAGES[1], S2, LY)]:
+        t, yh = block(x - 4.5, y + 24, h, 136, 13, NAVY, 16, 'bold')
+        d += t
+        t, _ = block(x - 4.5, yh + 18, sub, 136, 13, MUTED, 16)
+        d += t
+    d += [T(EX + 14, UY + 5, 'Feasible earlier strategy', 13, NAVY, weight='bold'), vsub(EX + 14, UY + 27, 'earlier', 15),
+          T(EX + 14, LY + 5, 'Inherited shortfall', 13, TEAL_D, weight='bold'), vsub(EX + 14, LY + 27, 'inherited', 15),
+          L(BX - 8, UY, BX, UY, MUTED, 1.5), L(BX, UY, BX, LY, MUTED, 1.5), L(BX - 8, LY, BX, LY, MUTED, 1.5),
+          L(BX - 6, MY, BX, MY, MUTED, 1.5),
+          equation(BX - 12, MY - 2, 15, 'end'), T(BX - 12, MY + 18, 'Value lost, where positive', 13, MUTED, 'end')]
+    desk = svg(720, LY + 84, F0_TITLE, d)
+
+    # phone: the same reading order, top to bottom
+    X, TX, W = 18, 38, 314
+    m = [dot(X, 18), T(TX, 23, 'Common starting point', 13, NAVY, weight='bold'), T(TX, 41, 'Initial investment', 13, MUTED)]
+    y = 82
+    up0 = 18
+    for h, sub in UPPER_STAGES:
+        m += [dot(X, y - 4), T(TX, y, h, 13, NAVY, weight='bold')]
+        t, y = block(TX, y + 18, sub, W, 13, MUTED, 17)
+        m += t
+        y += 34
+    m += [dot(X, y - 4), T(TX, y, 'Feasible earlier strategy', 13, NAVY, weight='bold'), vsub(TX, y + 22, 'earlier', 15)]
+    up1 = y - 4
+    m.insert(0, L(X, up0, X, up1, NAVY, 2.5))
+    y += 66
+    m += [L(0, y - 4, 360, y - 4, GOLD, 1.5, '4 4'), T(354, y - 12, 'Window closes', 13, GOLD_T, 'end', 'bold')]
+    lo0 = y - 4
+    y += 30
+    for h, sub in LOWER_STAGES:
+        m += [dot(X, y - 4, MUTED), T(TX, y, h, 13, NAVY, weight='bold')]
+        t, y = block(TX, y + 18, sub, W, 13, MUTED, 17)
+        m += t
+        y += 34
+    m += [dot(X, y - 4, TEAL), T(TX, y, 'Inherited shortfall', 13, TEAL_D, weight='bold'), vsub(TX, y + 22, 'inherited', 15)]
+    m.insert(0, L(X, lo0, X, y - 4, TEAL, 2.2, '6 5'))
+    y += 66
+    m += [L(6, y - 18, 6, y + 26, MUTED, 1.5), L(6, y - 18, 14, y - 18, MUTED, 1.5), L(6, y + 26, 14, y + 26, MUTED, 1.5),
+          equation(TX, y, 15, 'start'), T(TX, y + 20, 'Value lost, where positive', 13, MUTED)]
+    return desk, svg(360, y + 40, F0_TITLE, m)
+
 GRAPHICS = [
+    (INSIGHTS, 'hcef-overview', overview),
     (INSIGHTS, 'hcef-fig2-irreversibility', irreversibility),
     (INSIGHTS, 'hcef-fig3-evidence-debt', accumulation),
     (INSIGHTS, 'hcef-fig4-value-lost', value_lost),
