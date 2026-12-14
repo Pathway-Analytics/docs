@@ -1,16 +1,44 @@
 # Insights
 
-Analysis and commentary on health economics, commissioning and public health policy. Each piece looks at what the evidence shows, what it costs, and what that means for decisions about services.
+Research, analysis and perspectives on healthcare strategy, economics and investment.
+
+## Evidence by Design
+
+<p class="cs-index-label">Pathway Analytics · Research</p>
+
+*Improving the value of healthcare investment*
+
+Healthcare systems invest considerable resources in innovation, yet promising initiatives do not always translate into effective, sustainable services.
+
+Evidence by Design brings together health economics, investment appraisal, service design, evaluation and institutional governance to examine how healthcare investments can generate greater value.
+
+Our research explores how investments should be designed to generate useful evidence, what is lost economically when evidence falls short, and how institutional capability, incentives and accountability influence investment performance.
+
+<ol class="pa-steps">
+<li><p class="pa-step-text cs-index-label">Methodology · Published</p>
+<h2 class="pa-index-title"><a href="/insights/evaluation-starts-before-investment">Evaluation starts before investment</a></h2>
+<p class="pa-step-text">How should healthcare investments be designed to generate useful evidence and sustainable value?</p>
+<p class="pa-step-text cs-index-meta">Bella Grant · December 2026</p>
+<p class="pa-step-text cs-index-more" aria-hidden="true">Read paper</p></li>
+<li><p class="pa-step-text cs-index-label">Economics · Research in progress</p>
+<h2 class="pa-index-title">The hidden cost of evidence failure</h2>
+<p class="pa-step-text">Exploring the economic value lost when evidence falls short, the accumulation and recoverability of evidence debt, and the value of further evaluation.</p></li>
+<li><p class="pa-step-text cs-index-label">Governance · In development</p>
+<h2 class="pa-index-title">Who evaluates the funder?</h2>
+<p class="pa-step-text">Examining how institutional capability, expertise, financial authority, incentives and accountability influence healthcare investment performance.</p></li>
+</ol>
+
+---
+
+<p class="cs-index-label">Proposed empirical research</p>
+<h2 class="pa-index-title">Beyond the Pilot</h2>
+<p class="pa-step-text">Investigating what happens to healthcare investments, their evidence and their economic value over time.</p>
+
+## Health economics in practice
+
+Professional perspectives and practical frameworks for healthcare strategy, service design, economics and commissioning.
 
 <ol class="pa-index cs-index">
-<li>
-<svg class="cs-thumb" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect class="th-panel f" width="360" height="200"/><circle class="th-dot f" cx="40" cy="58" r="4"/><line class="th-dot s" x1="40" y1="58" x2="98" y2="58" stroke-width="1.5"/><line class="th-dot s" x1="98" y1="52" x2="98" y2="64" stroke-width="1.5"/><circle class="th-dot f" cx="113" cy="58" r="4"/><line class="th-dot s" x1="113" y1="58" x2="171" y2="58" stroke-width="1.5"/><line class="th-dot s" x1="171" y1="52" x2="171" y2="64" stroke-width="1.5"/><circle class="th-dot f" cx="186" cy="58" r="4"/><line class="th-dot s" x1="186" y1="58" x2="244" y2="58" stroke-width="1.5"/><line class="th-dot s" x1="244" y1="52" x2="244" y2="64" stroke-width="1.5"/><circle class="th-dot f" cx="259" cy="58" r="4"/><line class="th-dot s" x1="259" y1="58" x2="317" y2="58" stroke-width="1.5"/><line class="th-dot s" x1="317" y1="52" x2="317" y2="64" stroke-width="1.5"/><line class="th-rule s" x1="40" y1="88" x2="320" y2="88" stroke-width="0.8"/><path class="th-teal s" d="M40 112 H96 C122 112 124 136 150 136" stroke-width="2.2" stroke-linecap="round"/><path class="th-teal s" d="M40 136 H96 C122 136 124 136 150 136" stroke-width="2.2" stroke-linecap="round"/><path class="th-teal s" d="M40 160 H96 C122 160 124 136 150 136" stroke-width="2.2" stroke-linecap="round"/><line class="th-navy s" x1="150" y1="136" x2="306" y2="136" stroke-width="2.5"/><circle class="th-navy f" cx="150" cy="136" r="5"/><circle class="th-navy f" cx="212" cy="136" r="5"/><circle class="th-navy f" cx="262" cy="136" r="5"/><circle class="th-gold f" cx="314" cy="136" r="6.5"/></svg>
-<p class="cs-index-label">Investment and evaluation</p>
-<h2 class="pa-index-title"><a href="/insights/evaluation-starts-before-investment">Evaluation starts before investment</a></h2>
-<p class="cs-index-meta">Bella Grant · December 2026</p>
-<p class="pa-index-text">Why we need to rethink how healthcare innovation is commissioned.</p>
-<p class="cs-index-more" aria-hidden="true">Read article</p>
-</li>
 <li>
 <svg class="cs-thumb" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect class="th-panel f" width="360" height="200"/><line class="th-rule s" x1="40" y1="172" x2="320" y2="172" stroke-width="1"/><path class="th-gold s" d="M54 172 A126 126 0 0 1 306 172" stroke-width="2.5"/><path class="th-teal s" d="M96 172 A84 84 0 0 1 264 172" stroke-width="2.2"/><path class="th-navy f" d="M138 172 A42 42 0 0 1 222 172 Z"/></svg>
 <p class="cs-index-label">Health economics and public value</p>
@@ -21,15 +49,7 @@ Analysis and commentary on health economics, commissioning and public health pol
 </li>
 </ol>
 
-## Evidence by Design
-
-<ol class="pa-steps">
-<li><p class="cs-index-label">Methodology · Published</p><p class="pa-step-title"><a href="/insights/evaluation-starts-before-investment">Evaluation starts before investment</a></p><p class="pa-step-text">How should healthcare investments be designed to generate meaningful evidence?</p></li>
-<li><p class="cs-index-label">Economics · Working paper in development</p><p class="pa-step-title">The hidden cost of evidence failure</p><p class="pa-step-text">What are the economic consequences when evidence falls short?</p></li>
-<li><p class="cs-index-label">Governance · In development</p><p class="pa-step-title">Who evaluates the funder?</p><p class="pa-step-text">Why do evidence failures persist, and how do institutional capability, power, incentives and accountability influence investment performance?</p></li>
-</ol>
-
-> [Contact us](mailto:enquiries@pathwayanalytics.com) to discuss any of the topics covered.
+> [Contact us](mailto:enquiries@pathwayanalytics.com) to discuss our research, specialist advisory services or the application of our methodologies to healthcare investment, service design and commissioning.
 
 <!-- To publish an article:
 1. Create a new file in this folder, e.g. insights/my-article-title.md
@@ -42,7 +62,15 @@ Analysis and commentary on health economics, commissioning and public health pol
    date: 2026-11-23
    - ->
    (written here with spaced dashes; use normal comment dashes in the article)
-2. Add it at the top of the list above (newest first), in the same form as
+2. An Evidence by Design paper goes in the numbered sequence (ol.pa-steps)
+   under "Evidence by Design", in series order, and is not repeated under
+   "Health economics in practice". Each item: the strand label, the title
+   (linked once the paper is published), one sentence, then the byline with
+   the month and year and "Read paper" once published. While a paper is in
+   development, the label carries its status and there is no link or byline. Start the paper with
+   its series identifier, as in evaluation-starts-before-investment.md.
+   Any other article goes at the top of the list under "Health economics in
+   practice" (newest first), in the same form as
    the other entries (Design System v1.3.2, "Insights index"; do not go back
    to a text-only list). Each entry, keeping each entry free of blank lines:
    - a thumbnail: inline cs-thumb SVG drawn by infra/graphics/make_thumbs.py

@@ -6,6 +6,8 @@ author: Bella Grant
 date: 2026-12-09
 -->
 
+<p class="cs-tags"><a href="/insights/?id=evidence-by-design">Evidence by Design</a> · 01 · Methodology</p>
+
 # Evaluation starts before investment
 
 **Why we need to rethink how healthcare innovation is commissioned**
