@@ -25,13 +25,17 @@ date: 2026-12-14
 
 ## Summary
 
-Some of the most valuable evidence about a healthcare innovation can only be collected while the service is being set up and delivered. Once that window closes, no later evaluation can recover an observation that was never made, however much is spent. If the missing information could have improved a decision at a cost worth paying, the gap is an economic loss, not just a limitation noted in an evaluation report.
+Spending more on evaluation does not necessarily produce better evidence. Some of the most valuable information about a healthcare innovation can only be collected while the service is being set up and delivered. Once that window closes, no amount of money or analytical expertise can recreate an observation that was never made. If that information could have improved decisions at a cost worth paying, its loss is an economic cost, not simply a limitation in an evaluation report.
 
-This paper calls the gaps left behind evidence debt. They go on consuming resources and narrowing choices after the original project has ended. The costs can fall on someone else: the next evaluator, the commissioner or the patient. Because those who decide what to measure rarely bear the cost of what goes unmeasured, fragmented budgets can lead to underinvestment in evidence.
+This paper explores the concept of evidence debt: gaps in evidence that continue to consume resources and constrain decisions long after the original investment. An apparent saving in one organisation's budget can result in considerable costs elsewhere. Evaluators spend time reconstructing evidence, clinical staff are diverted from other work, commissioners are left with difficult decisions and patients may lose out. Those who decide what to measure do not necessarily bear the consequences of what goes unmeasured.
 
-Each gap is assessed on three dimensions: how it arose, what can still be recovered and whether it matters. The paper distinguishes the permanent loss of an observation from the rising cost of reversing a decision taken under uncertainty. It then separates two questions that are often confused. The first is what a gap has cost, judged against a realistic earlier alternative, not a perfect one. The second is what further evaluation is worth paying for now. A hypothetical worked example shows how research costs, the quality of comparative evidence and the cost of withdrawal can change the answer.
+The paper treats evidence as a time-sensitive economic asset and examines two distinct questions. What economic value has been lost compared with a feasible earlier evidence strategy? And what is further investment in evidence worth? The distinction matters. Another evaluation may be worth commissioning, but it cannot necessarily recover the value already lost.
 
-The paper brings established economic and evaluation ideas to bear on a commissioning problem. Its framework is conceptual and set out for empirical testing. Its practical use is to help decision-makers ask, before commissioning another study, what it can still change.
+A framework is developed for assessing inherited evidence gaps, their recoverability and their economic significance. A worked economic example illustrates how the cost of research, the quality of comparative evidence and the cost of reversing a decision can influence whether a service should be adopted, tested further or discontinued. The framework is conceptual and proposed for empirical testing.
+
+We apply considerable economic scrutiny to healthcare interventions, yet we do not always apply the same discipline to the generation and use of evidence. Before commissioning another evaluation, we should ask what it can still change, at what cost and for whose benefit.
+
+The aim is not more evidence or more evaluation. It is better investment decisions.
 
 > The cost of evidence failure is the gap between what the investment made possible and what a feasible alternative could have made possible.
 
