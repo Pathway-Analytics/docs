@@ -33,7 +33,7 @@ The paper treats evidence as a time-sensitive economic asset and examines two di
 
 A framework is developed for assessing inherited evidence gaps, their recoverability and their economic significance. A worked economic example illustrates how the cost of research, the quality of comparative evidence and the cost of reversing a decision can influence whether a service should be adopted, tested further or discontinued. The framework is conceptual and proposed for empirical testing.
 
-We apply considerable economic scrutiny to healthcare interventions, yet we do not always apply the same discipline to the generation and use of evidence. Before commissioning another evaluation, we should ask what it can still change, at what cost and for whose benefit.
+Healthcare interventions are subject to considerable economic scrutiny, yet the generation and use of evidence does not always receive the same discipline. Before commissioning another evaluation, we should ask what it can still change, at what cost and for whose benefit.
 
 The aim is not more evidence or more evaluation. It is better investment decisions.
 
