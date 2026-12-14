@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 897" width="360" height="897" role="img" aria-label="How evidence debt accumulates or is reduced. A, transmission between organisations: an original investment (measurement, delivery and evidence choices) is followed by a subsequent evaluation (recovery, appraisal, synthesis or new analysis) and a later decision (adoption, adaptation or withdrawal). After the subsequent evaluation, debt is either reduced or retired (evidence recovered; a question resolved, reframed or no longer material) or persists or grows (constraints unresolved, extra work, or new evidence needs identified). B, where the costs fall: the measurement decision, whether to record baseline, outcome and resource data, is where any saving falls. Costs and consequences can fall elsewhere (wrong pockets): on later evaluators (reconstruction, reconciliation and rework), delivery staff (repeated requests for data they cannot easily supply), specialist suppliers (unpriced work beyond the contracted scope), commissioners (decisions delayed, or taken on weaker evidence) and patients (delayed access, or continued use of a weaker service)." font-family="Arial, Helvetica, sans-serif">
+<title>How evidence debt accumulates or is reduced. A, transmission between organisations: an original investment (measurement, delivery and evidence choices) is followed by a subsequent evaluation (recovery, appraisal, synthesis or new analysis) and a later decision (adoption, adaptation or withdrawal). After the subsequent evaluation, debt is either reduced or retired (evidence recovered; a question resolved, reframed or no longer material) or persists or grows (constraints unresolved, extra work, or new evidence needs identified). B, where the costs fall: the measurement decision, whether to record baseline, outcome and resource data, is where any saving falls. Costs and consequences can fall elsewhere (wrong pockets): on later evaluators (reconstruction, reconciliation and rework), delivery staff (repeated requests for data they cannot easily supply), specialist suppliers (unpriced work beyond the contracted scope), commissioners (decisions delayed, or taken on weaker evidence) and patients (delayed access, or continued use of a weaker service).</title>
+<rect width="360" height="897" fill="#ffffff"/>
+<text x="6" y="22" font-size="15" font-weight="bold" fill="#14335a">A. Transmission between organisations</text>
+<text x="38" y="61" font-size="13" font-weight="bold" fill="#14335a">Original investment</text>
+<text x="38" y="80" font-size="13" fill="#5f6b7a">Measurement, delivery and evidence choices.</text>
+<text x="38" y="121" font-size="13" font-weight="bold" fill="#14335a">Subsequent evaluation</text>
+<text x="38" y="140" font-size="13" fill="#5f6b7a">Recovery, appraisal, synthesis or new analysis.</text>
+<text x="38" y="181" font-size="13" font-weight="bold" fill="#14335a">Later decision</text>
+<text x="38" y="200" font-size="13" fill="#5f6b7a">Adoption, adaptation or withdrawal.</text>
+<line x1="18" y1="56" x2="18" y2="176" stroke="#14335a" stroke-width="2"/>
+<circle cx="18" cy="56" r="4.5" fill="#14335a"/>
+<circle cx="18" cy="116" r="4.5" fill="#14335a"/>
+<circle cx="18" cy="176" r="4.5" fill="#14335a"/>
+<text x="6" y="240" font-size="13" fill="#5f6b7a">After the subsequent evaluation:</text>
+<line x1="6" y1="252" x2="160" y2="252" stroke="#518386" stroke-width="2.5"/>
+<text x="6" y="270" font-size="13" font-weight="bold" fill="#3f6b6e">Debt reduced or retired</text>
+<text x="6" y="289" font-size="13" fill="#5f6b7a">Evidence recovered; a question resolved, reframed or no</text>
+<text x="6" y="306" font-size="13" fill="#5f6b7a">longer material.</text>
+<line x1="6" y1="332" x2="160" y2="332" stroke="#c9a24a" stroke-width="2.5"/>
+<text x="6" y="350" font-size="13" font-weight="bold" fill="#7a5c1a">Debt persists or grows</text>
+<text x="6" y="369" font-size="13" fill="#5f6b7a">Constraints unresolved, extra work, or new evidence</text>
+<text x="6" y="386" font-size="13" fill="#5f6b7a">needs identified.</text>
+<line x1="6" y1="416" x2="354" y2="416" stroke="#e3e6ea" stroke-width="1"/>
+<text x="6" y="446" font-size="15" font-weight="bold" fill="#14335a">B. Where the costs fall</text>
+<text x="6" y="480" font-size="13" font-weight="bold" fill="#14335a">Measurement decision</text>
+<text x="6" y="499" font-size="13" fill="#5f6b7a">Whether to record baseline, outcome and resource data.</text>
+<text x="6" y="523" font-size="13" font-weight="bold" fill="#3f6b6e">Any saving falls in this budget.</text>
+<text x="6" y="563" font-size="13" font-weight="bold" fill="#7a5c1a">Costs and consequences can fall elsewhere</text>
+<text x="6" y="581" font-size="13" fill="#5f6b7a">(wrong pockets)</text>
+<circle cx="32" cy="609" r="4" fill="#14335a"/>
+<text x="44" y="613" font-size="13" font-weight="bold" fill="#14335a">Later evaluators</text>
+<text x="44" y="631" font-size="13" fill="#5f6b7a">Reconstruction, reconciliation and rework</text>
+<circle cx="32" cy="661" r="4" fill="#14335a"/>
+<text x="44" y="665" font-size="13" font-weight="bold" fill="#14335a">Delivery staff</text>
+<text x="44" y="683" font-size="13" fill="#5f6b7a">Repeated requests for data they cannot easily</text>
+<text x="44" y="700" font-size="13" fill="#5f6b7a">supply</text>
+<circle cx="32" cy="730" r="4" fill="#14335a"/>
+<text x="44" y="734" font-size="13" font-weight="bold" fill="#14335a">Specialist suppliers</text>
+<text x="44" y="752" font-size="13" fill="#5f6b7a">Unpriced work beyond the contracted scope</text>
+<circle cx="32" cy="782" r="4" fill="#14335a"/>
+<text x="44" y="786" font-size="13" font-weight="bold" fill="#14335a">Commissioners</text>
+<text x="44" y="804" font-size="13" fill="#5f6b7a">Decisions delayed, or taken on weaker evidence</text>
+<circle cx="32" cy="834" r="4" fill="#14335a"/>
+<text x="44" y="838" font-size="13" font-weight="bold" fill="#14335a">Patients</text>
+<text x="44" y="856" font-size="13" fill="#5f6b7a">Delayed access, or continued use of a weaker</text>
+<line x1="12" y1="583" x2="12" y2="869" stroke="#c9a24a" stroke-width="1.75" stroke-dasharray="5 4"/>
+<text x="44" y="873" font-size="13" fill="#5f6b7a">service</text>
+</svg>

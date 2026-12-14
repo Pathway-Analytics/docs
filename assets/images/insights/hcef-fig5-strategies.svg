@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 454" width="720" height="454" role="img" aria-label="Expected net value of alternative evidence strategies, hypothetical, relative to deciding now not to adopt, in thousands of pounds. Decide now, do not adopt: 0 (base case). Further modelling of existing evidence: minus 12.0. Targeted comparative study, defer adoption: plus 42.8, the deferred study benchmark. Adopt with prospective comparative research: plus 59.6. Two one-way sensitivity scenarios for adoption with research: weaker research signal, plus 2.0; reversal cost 40 thousand pounds, plus 41.0." font-family="Arial, Helvetica, sans-serif">
+<title>Expected net value of alternative evidence strategies, hypothetical, relative to deciding now not to adopt, in thousands of pounds. Decide now, do not adopt: 0 (base case). Further modelling of existing evidence: minus 12.0. Targeted comparative study, defer adoption: plus 42.8, the deferred study benchmark. Adopt with prospective comparative research: plus 59.6. Two one-way sensitivity scenarios for adoption with research: weaker research signal, plus 2.0; reversal cost 40 thousand pounds, plus 41.0.</title>
+<rect width="720" height="454" fill="#ffffff"/>
+<line x1="236" y1="42" x2="236" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="236" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">−20</text>
+<line x1="286.667" y1="42" x2="286.667" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="286.667" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">−10</text>
+<line x1="337.333" y1="42" x2="337.333" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="337.333" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">0</text>
+<line x1="388" y1="42" x2="388" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="388" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">+10</text>
+<line x1="438.667" y1="42" x2="438.667" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="438.667" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">+20</text>
+<line x1="489.333" y1="42" x2="489.333" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="489.333" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">+30</text>
+<line x1="540" y1="42" x2="540" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="540" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">+40</text>
+<line x1="590.667" y1="42" x2="590.667" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="590.667" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">+50</text>
+<line x1="641.333" y1="42" x2="641.333" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="641.333" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">+60</text>
+<line x1="692" y1="42" x2="692" y2="394" stroke="#e3e6ea" stroke-width="1"/>
+<text x="692" y="414" font-size="13" text-anchor="middle" fill="#5f6b7a">+70</text>
+<line x1="236" y1="394" x2="692" y2="394" stroke="#5f6b7a" stroke-width="1"/>
+<line x1="337.333" y1="42" x2="337.333" y2="394" stroke="#14335a" stroke-width="1.5"/>
+<text x="464" y="438" font-size="13" text-anchor="middle" fill="#5f6b7a">Expected net value relative to deciding now not to adopt (£000)</text>
+<line x1="554.187" y1="30" x2="554.187" y2="394" stroke="#518386" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="554.187" y="22" font-size="13" text-anchor="middle" fill="#3f6b6e">Deferred study benchmark: +42.8</text>
+<text x="222" y="76" font-size="13" text-anchor="end" fill="#14335a">Decide now:</text>
+<text x="222" y="93" font-size="13" text-anchor="end" fill="#14335a">do not adopt</text>
+<text x="345.333" y="77" font-size="13" font-weight="bold" fill="#14335a">0</text>
+<text x="345.333" y="94" font-size="13" fill="#5f6b7a">(base case)</text>
+<text x="222" y="150" font-size="13" text-anchor="end" fill="#14335a">Further modelling of</text>
+<text x="222" y="167" font-size="13" text-anchor="end" fill="#14335a">existing evidence</text>
+<rect x="276.533" y="139" width="60.8" height="28" fill="#5f6b7a"/>
+<text x="268.533" y="158" font-size="13" text-anchor="end" font-weight="bold" fill="#14335a">−12.0</text>
+<text x="222" y="224" font-size="13" text-anchor="end" fill="#14335a">Targeted comparative study;</text>
+<text x="222" y="241" font-size="13" text-anchor="end" fill="#14335a">defer adoption</text>
+<rect x="337.333" y="213" width="216.853" height="28" fill="#14335a"/>
+<text x="562.187" y="232" font-size="13" font-weight="bold" fill="#14335a">+42.8</text>
+<text x="222" y="298" font-size="13" text-anchor="end" fill="#14335a">Adopt with prospective</text>
+<text x="222" y="315" font-size="13" text-anchor="end" fill="#14335a">comparative research</text>
+<rect x="337.333" y="287" width="301.973" height="28" fill="#14335a"/>
+<text x="647.307" y="306" font-size="13" font-weight="bold" fill="#14335a">+59.6</text>
+<line x1="347.467" y1="308" x2="361.467" y2="342" stroke="#c9a24a" stroke-width="1"/>
+<path d="M347.467 294 L354.467 301 L347.467 308 L340.467 301 Z" fill="#c9a24a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="365.467" y="355" font-size="13" fill="#7a5c1a">Weaker research signal: +2.0</text>
+<line x1="545.067" y1="308" x2="535.067" y2="324" stroke="#c9a24a" stroke-width="1"/>
+<path d="M545.067 294 L552.067 301 L545.067 308 L538.067 301 Z" fill="#c9a24a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="531.067" y="337" font-size="13" text-anchor="end" fill="#7a5c1a">Reversal cost £40k: +41.0</text>
+</svg>
