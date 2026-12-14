@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="Two forms of irreversibility. A, evidence: the observation window. While the window is open, baseline, outcomes and resources used can be recorded as care happens, from before delivery (baseline circumstances) through service delivery (care, outcomes, resource use). The window closes when the cohort disperses and the care model changes. Once it is closed, recorded observations can be retrieved; others can only be estimated. At the later evaluation the gap is inherited: a later evaluation cannot recreate a missing observation. B, decision: the cost of reversing it rises over time as contracts are let, staff are recruited and the service is embedded." font-family="Arial, Helvetica, sans-serif">
+<title>Two forms of irreversibility. A, evidence: the observation window. While the window is open, baseline, outcomes and resources used can be recorded as care happens, from before delivery (baseline circumstances) through service delivery (care, outcomes, resource use). The window closes when the cohort disperses and the care model changes. Once it is closed, recorded observations can be retrieved; others can only be estimated. At the later evaluation the gap is inherited: a later evaluation cannot recreate a missing observation. B, decision: the cost of reversing it rises over time as contracts are let, staff are recruited and the service is embedded.</title>
+<rect width="720" height="440" fill="#ffffff"/>
+<text x="12" y="24" font-size="14" font-weight="bold" fill="#14335a">A. Evidence: the observation window</text>
+<rect x="12" y="58" width="412" height="88" fill="#f4f6f8"/>
+<text x="24" y="80" font-size="13" font-weight="bold" fill="#3f6b6e">Window open</text>
+<text x="24" y="99" font-size="13" fill="#5f6b7a">Baseline, outcomes and resources used can be recorded as care</text>
+<text x="24" y="116" font-size="13" fill="#5f6b7a">happens</text>
+<text x="436" y="80" font-size="13" font-weight="bold" fill="#5f6b7a">Window closed</text>
+<text x="436" y="99" font-size="13" fill="#5f6b7a">Recorded observations</text>
+<text x="436" y="116" font-size="13" fill="#5f6b7a">can be retrieved; others</text>
+<text x="436" y="133" font-size="13" fill="#5f6b7a">can only be estimated</text>
+<text x="608" y="80" font-size="13" fill="#14335a">A later evaluation</text>
+<text x="608" y="97" font-size="13" fill="#14335a">cannot recreate</text>
+<text x="608" y="114" font-size="13" fill="#14335a">a missing</text>
+<text x="608" y="131" font-size="13" fill="#14335a">observation.</text>
+<text x="424" y="46" font-size="13" text-anchor="middle" font-weight="bold" fill="#7a5c1a">Window closes</text>
+<line x1="424" y1="52" x2="424" y2="164" stroke="#c9a24a" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="20" y1="172" x2="424" y2="172" stroke="#14335a" stroke-width="2"/>
+<line x1="424" y1="172" x2="596" y2="172" stroke="#5f6b7a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="20" cy="172" r="4.5" fill="#14335a"/>
+<circle cx="222" cy="172" r="4.5" fill="#14335a"/>
+<circle cx="424" cy="172" r="6.5" fill="#c9a24a"/>
+<circle cx="596" cy="172" r="4.5" fill="#5f6b7a"/>
+<text x="15.5" y="198" font-size="13" font-weight="bold" fill="#14335a">Before delivery</text>
+<text x="15.5" y="216" font-size="12" fill="#5f6b7a">Baseline circumstances</text>
+<text x="217.5" y="198" font-size="13" font-weight="bold" fill="#14335a">Service delivery</text>
+<text x="217.5" y="216" font-size="12" fill="#5f6b7a">Care, outcomes, resource use</text>
+<text x="419.5" y="198" font-size="13" font-weight="bold" fill="#14335a">Cohort disperses</text>
+<text x="419.5" y="216" font-size="12" fill="#5f6b7a">Care model changes</text>
+<text x="591.5" y="198" font-size="13" font-weight="bold" fill="#14335a">Later evaluation</text>
+<text x="591.5" y="216" font-size="12" fill="#5f6b7a">Gap is inherited</text>
+<line x1="12" y1="246" x2="708" y2="246" stroke="#e3e6ea" stroke-width="1"/>
+<text x="12" y="276" font-size="14" font-weight="bold" fill="#14335a">B. Decision: the cost of reversing it</text>
+<line x1="56" y1="300" x2="56" y2="404" stroke="#5f6b7a" stroke-width="1"/>
+<line x1="56" y1="404" x2="640" y2="404" stroke="#5f6b7a" stroke-width="1"/>
+<text x="36" y="352" font-size="13" fill="#5f6b7a" text-anchor="middle" transform="rotate(-90 36 352)">Cost of reversal</text>
+<text x="348" y="428" font-size="13" text-anchor="middle" fill="#5f6b7a">Time</text>
+<path d="M60 392 L240 392 L240 352 L424 352 L424 314 L640 314" fill="none" stroke="#14335a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="72" cy="392" r="4.5" fill="#518386"/>
+<text x="82" y="382" font-size="13" fill="#14335a">Contracts let</text>
+<circle cx="240" cy="352" r="4.5" fill="#518386"/>
+<text x="250" y="342" font-size="13" fill="#14335a">Staff recruited</text>
+<circle cx="424" cy="314" r="4.5" fill="#518386"/>
+<text x="434" y="304" font-size="13" fill="#14335a">Service embedded</text>
+</svg>

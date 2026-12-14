@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 491" width="360" height="491" role="img" aria-label="Assessing the economic value lost. From a common starting point (the same information, population, perspective and horizon), two paths: a feasible earlier evidence strategy, which generates information while it can still be collected so that later actions respond to it, with expected net value V earlier including the cost of measurement; and a path with an inherited shortfall, where early choices constrain later options and the best feasible later response is taken, with expected net value V inherited including later recovery or research costs. L equals V earlier minus V inherited: a positive value is the expected value lost relative to that alternative." font-family="Arial, Helvetica, sans-serif">
+<title>Assessing the economic value lost. From a common starting point (the same information, population, perspective and horizon), two paths: a feasible earlier evidence strategy, which generates information while it can still be collected so that later actions respond to it, with expected net value V earlier including the cost of measurement; and a path with an inherited shortfall, where early choices constrain later options and the best feasible later response is taken, with expected net value V inherited including later recovery or research costs. L equals V earlier minus V inherited: a positive value is the expected value lost relative to that alternative.</title>
+<rect width="360" height="491" fill="#ffffff"/>
+<text x="6" y="22" font-size="15" font-weight="bold" fill="#14335a">Common starting point</text>
+<text x="6" y="41" font-size="13" fill="#5f6b7a">Same information, population,</text>
+<text x="6" y="58" font-size="13" fill="#5f6b7a">perspective and horizon</text>
+<text x="38" y="98" font-size="13" font-weight="bold" fill="#14335a">Feasible earlier evidence strategy</text>
+<text x="38" y="117" font-size="13" fill="#5f6b7a">Generate information while it can still be collected.</text>
+<text x="38" y="134" font-size="13" fill="#5f6b7a">Later actions respond to it.</text>
+<text x="38" y="174" font-size="17" font-weight="bold" fill="#14335a">V<tspan font-size="13" dy="5">earlier</tspan></text>
+<text x="38" y="196" font-size="13" fill="#5f6b7a">Expected net value, including the cost of</text>
+<text x="38" y="213" font-size="13" fill="#5f6b7a">measurement.</text>
+<line x1="18" y1="80" x2="18" y2="217" stroke="#14335a" stroke-width="2.5"/>
+<circle cx="18" cy="80" r="4" fill="#14335a"/>
+<text x="38" y="265" font-size="13" font-weight="bold" fill="#3f6b6e">Path with inherited shortfall</text>
+<text x="38" y="284" font-size="13" fill="#5f6b7a">Early choices constrain later options. The best</text>
+<text x="38" y="301" font-size="13" fill="#5f6b7a">feasible later response is taken.</text>
+<text x="38" y="341" font-size="17" font-weight="bold" fill="#14335a">V<tspan font-size="13" dy="5">inherited</tspan></text>
+<text x="38" y="363" font-size="13" fill="#5f6b7a">Expected net value, including later recovery or</text>
+<text x="38" y="380" font-size="13" fill="#5f6b7a">research costs.</text>
+<line x1="18" y1="247" x2="18" y2="384" stroke="#518386" stroke-width="2.5" stroke-dasharray="6 5"/>
+<circle cx="18" cy="247" r="4" fill="#518386"/>
+<circle cx="18" cy="426" r="6.5" fill="#c9a24a"/>
+<text x="38" y="432" font-size="17" font-weight="bold" fill="#14335a">L = V<tspan font-size="13" dy="5">earlier</tspan><tspan dx="6" dy="-5">− V</tspan><tspan font-size="13" dy="5">inherited</tspan></text>
+<text x="38" y="456" font-size="13" fill="#5f6b7a">A positive value is the expected value lost relative to</text>
+<text x="38" y="473" font-size="13" fill="#5f6b7a">that alternative</text>
+</svg>

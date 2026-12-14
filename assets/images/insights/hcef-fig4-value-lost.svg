@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" width="720" height="424" role="img" aria-label="Assessing the economic value lost. From a common starting point (the same information, population, perspective and horizon), two paths: a feasible earlier evidence strategy, which generates information while it can still be collected so that later actions respond to it, with expected net value V earlier including the cost of measurement; and a path with an inherited shortfall, where early choices constrain later options and the best feasible later response is taken, with expected net value V inherited including later recovery or research costs. L equals V earlier minus V inherited: a positive value is the expected value lost relative to that alternative." font-family="Arial, Helvetica, sans-serif">
+<title>Assessing the economic value lost. From a common starting point (the same information, population, perspective and horizon), two paths: a feasible earlier evidence strategy, which generates information while it can still be collected so that later actions respond to it, with expected net value V earlier including the cost of measurement; and a path with an inherited shortfall, where early choices constrain later options and the best feasible later response is taken, with expected net value V inherited including later recovery or research costs. L equals V earlier minus V inherited: a positive value is the expected value lost relative to that alternative.</title>
+<rect width="720" height="424" fill="#ffffff"/>
+<text x="360" y="24" font-size="14" text-anchor="middle" font-weight="bold" fill="#14335a">Common starting point</text>
+<text x="360" y="43" font-size="13" text-anchor="middle" fill="#5f6b7a">Same information, population, perspective and horizon</text>
+<circle cx="360" cy="62" r="4.5" fill="#14335a"/>
+<path d="M360 62 C360 86 196 80 196 104" fill="none" stroke="#14335a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="40" y1="112" x2="328" y2="112" stroke="#14335a" stroke-width="2.5"/>
+<text x="40" y="136" font-size="13" font-weight="bold" fill="#14335a">Feasible earlier evidence strategy</text>
+<text x="40" y="155" font-size="13" fill="#5f6b7a">Generate information while it can still be</text>
+<text x="40" y="172" font-size="13" fill="#5f6b7a">collected. Later actions respond to it.</text>
+<line x1="196" y1="186" x2="196" y2="214" stroke="#14335a" stroke-width="1.5"/>
+<circle cx="196" cy="220" r="4" fill="#14335a"/>
+<text x="40" y="250" font-size="18" font-weight="bold" fill="#14335a">V<tspan font-size="14" dy="5">earlier</tspan></text>
+<text x="40" y="272" font-size="13" fill="#5f6b7a">Expected net value, including the cost of</text>
+<text x="40" y="289" font-size="13" fill="#5f6b7a">measurement.</text>
+<path d="M360 62 C360 86 548 80 548 104" fill="none" stroke="#518386" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="392" y1="112" x2="680" y2="112" stroke="#518386" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="392" y="136" font-size="13" font-weight="bold" fill="#3f6b6e">Path with inherited shortfall</text>
+<text x="392" y="155" font-size="13" fill="#5f6b7a">Early choices constrain later options. The best</text>
+<text x="392" y="172" font-size="13" fill="#5f6b7a">feasible later response is taken.</text>
+<line x1="548" y1="186" x2="548" y2="214" stroke="#518386" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="548" cy="220" r="4" fill="#518386"/>
+<text x="392" y="250" font-size="18" font-weight="bold" fill="#14335a">V<tspan font-size="14" dy="5">inherited</tspan></text>
+<text x="392" y="272" font-size="13" fill="#5f6b7a">Expected net value, including later recovery or</text>
+<text x="392" y="289" font-size="13" fill="#5f6b7a">research costs.</text>
+<path d="M196 300 C196 330 360 318 360 344" fill="none" stroke="#14335a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M548 300 C548 330 360 318 360 344" fill="none" stroke="#518386" stroke-width="1.5" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360" cy="350" r="6.5" fill="#c9a24a"/>
+<text x="360" y="384" font-size="18" font-weight="bold" fill="#14335a" text-anchor="middle">L = V<tspan font-size="14" dy="5">earlier</tspan><tspan dx="6" dy="-5">− V</tspan><tspan font-size="14" dy="5">inherited</tspan></text>
+<text x="360" y="406" font-size="13" text-anchor="middle" fill="#5f6b7a">A positive value is the expected value lost relative to that alternative</text>
+</svg>
