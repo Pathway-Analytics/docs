@@ -14,7 +14,7 @@ date: 2026-12-14
 
 *Bella Grant, Pathway Analytics | December 2026 | 28-minute read*
 
-<p class="cs-index-label">Conceptual working paper · Version 1.0 · Not peer reviewed · Proposed framework for empirical testing</p>
+<p class="cs-index-label">Conceptual working paper · Version 1.2 · Not peer reviewed · Proposed framework for empirical testing</p>
 
 ## Summary
 
@@ -471,7 +471,7 @@ This is a conceptual working paper and has not been peer reviewed. It is based o
 
 The next research stage includes a structured scoping review, a comprehensive reference audit, independent academic engagement and development of an empirical protocol.
 
-*Evidence by Design Paper 02 · Conceptual working paper · Version 1.0, December 2026*
+*Evidence by Design Paper 02 · Conceptual working paper · Version 1.2, December 2026*
 
 ---
 
