@@ -28,7 +28,7 @@ Economic evaluation exists to help someone with a fixed budget make a choice. Be
 
 > **Note — Route X: the decision.** The council must decide by December whether to fund Route X from April, once the grant ends. The money would come from the Public Health Grant, and the route would be added to the existing integrated sexual health contract. The comparator is the clinic as it worked before the pilot. The perspective is the council's, with NHS costs shown separately. The outcome is people retained on PrEP at six months.
 
-> **Illustration from the BSWL evaluation.** EJAF funding ends in March 2027. The three councils and their NHS partners must then decide whether to keep any of the new routes, what that would cost each year, which budget pays and through which procurement route. The evaluation is built backwards from that decision. It does not set out to show that PrEP works; that is established. It asks whether the new routes reach people the clinic was not reaching, at what cost, and what it would take to keep them.
+> **Practice note: work back from the decision.** When a time-limited grant pays for a new route, commissioners have to decide before it ends whether to keep the route, what that would cost each year, which budget would pay and through which procurement route. Build the evaluation backwards from that decision. For PrEP, the evaluation does not need to show that the medicine works; that is established. It needs to ask whether the new route reaches people the clinic was not reaching, at what cost, and what it would take to keep it.
 
 ---
 
@@ -126,7 +126,7 @@ flowchart LR
 ```
 <p class="figure-caption">Figure 2.3. From the decision, through agreed measures and data readiness, to analysis and back to the decision.</p>
 
-> **Illustration from the BSWL evaluation.** The evaluation agreed a minimum viable dataset with the three sites. The report sets out what was agreed and what arrived, dataset by dataset, which comparisons each permits, and where records link and where they break. Where linkage breaks — for example for anonymous outreach or for records held on a separate clinical system — the analysis stops at the last defensible stage rather than estimating across the gap.
+> **Practice note: record what was agreed and what arrived.** Once the minimum viable dataset is agreed, keep a record for each dataset of what was agreed, what arrived, which comparisons it permits, and where records link and where they break. Where linkage breaks, for example for anonymous outreach or for records held on a separate clinical system, stop the analysis at the last defensible stage rather than estimating across the gap.
 
 ---
 

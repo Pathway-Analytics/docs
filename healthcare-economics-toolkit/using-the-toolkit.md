@@ -323,4 +323,4 @@ A costing tool produces a unit cost; a standard economic model produces a cost p
 
 **Contact:** Pathway Analytics Ltd, London — [enquiries@pathwayanalytics.com](mailto:enquiries@pathwayanalytics.com)
 
-> © Pathway Analytics Ltd 2026. Short extracts may be quoted with acknowledgement. This toolkit is general guidance; it is not legal, procurement or clinical advice. Policy and evidence are stated as at October 2026. Route X is invented and its figures are illustrative. The BSWL evaluation is used to illustrate the approach, and no results from it are reported.
+> © Pathway Analytics Ltd 2026. Short extracts may be quoted with acknowledgement. This toolkit is general guidance; it is not legal, procurement or clinical advice. Policy and evidence are stated as at October 2026. Route X is invented and its figures are illustrative. Practice notes are drawn from Pathway Analytics' experience; they identify no client and report no findings. Council procurement examples come from the published sources cited.
