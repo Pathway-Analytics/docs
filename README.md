@@ -12,7 +12,7 @@ image: /assets/images/og/default.png
     <h1 class="home-headline">The case for change and the&nbsp;systems to&nbsp;deliver&nbsp;it</h1>
     <p class="home-subhead">Reshaping how healthcare is funded, organised and&nbsp;delivered</p>
     <p class="home-lead">Pathway Analytics advises on healthcare investment and system reform, bringing together economic analysis, evaluation and the design of funding systems, care pathways and digital solutions.</p>
-    <p class="home-actions"><a class="btn-primary" href="/case-studies/">Case studies</a><a class="btn-secondary" href="/insights/">Research and insights</a></p>
+    <p class="home-actions"><a class="btn-primary" href="/sexual-health-tariff/">Tariff Grouper</a><a class="btn-primary" href="/healthcare-economics-toolkit/">Health Economics Toolkit</a></p>
   </div>
 </div>
 
@@ -59,7 +59,7 @@ image: /assets/images/og/default.png
 </section>
 
 <section class="resources" id="insights-tools">
-  <h2 class="section-title">Research, tools and resources</h2>
+  <h2 class="section-title">Insights, tools and resources</h2>
   <div class="resource-grid">
     <a class="resource-card" href="/insights/?id=evidence-by-design"><span class="rc-type">Research programme</span><span class="rc-title">Evidence by Design</span><span class="rc-text">Improving the value of healthcare investment</span><span class="rc-cta">Explore the research programme</span></a>
     <a class="resource-card" href="/healthcare-economics-toolkit/"><span class="rc-type">Tool</span><span class="rc-title">Health Economics Toolkit</span><span class="rc-text">Costing and value for money in sexual health and HIV prevention</span><span class="rc-cta">Open the toolkit</span></a>
