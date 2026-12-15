@@ -547,7 +547,6 @@ section.content,
   padding-bottom: var(--space-2xl);
   min-height: 100vh;
   margin-left: var(--sidebar-width);
-  transition: margin-left 0.2s ease;
 }
 
 .markdown-section { max-width: var(--content-max-width); margin: 0 auto; }
@@ -1222,7 +1221,7 @@ input:focus-visible,
 .markdown-section .mermaid {
   margin: var(--space-md) 0;
   padding: var(--space-md);
-  background: var(--pa-surface-raised);
+  background: var(--pa-figure-panel);   /* white in both modes, like every figure */
   border: 1px solid var(--pa-border);
   border-radius: var(--pa-radius-card);
   text-align: center;
@@ -1230,6 +1229,11 @@ input:focus-visible,
 }
 
 .markdown-section .mermaid svg { max-width: 100%; height: auto; }
+
+/* More room for the drawing on phones, so its labels stay readable */
+@media (max-width: 768px) {
+  .markdown-section .mermaid { padding: 12px; }
+}
 
 /* Figure caption that follows a diagram or widget */
 /* Analytical figures (images of graphics): a white panel in dark mode */

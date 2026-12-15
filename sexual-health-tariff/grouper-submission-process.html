@@ -21,7 +21,7 @@
   <meta property="og:description" content="The submission process is the tariff calculation the Grouper runs over a provider's monthly activity to arrive at the charges. It relies on the month's data…">
   <meta property="og:url" content="https://pathwayanalytics.com/sexual-health-tariff/grouper-submission-process">
   <meta property="og:image" content="https://pathwayanalytics.com/assets/images/og/default.png">
-  <meta property="og:image:alt" content="Pathway Analytics: health economics and strategic advisory">
+  <meta property="og:image:alt" content="Pathway Analytics: The case for change and the systems to deliver it. Strategy, Health Economics, Digital Solutions.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
   <meta name="twitter:card" content="summary_large_image">
@@ -62,7 +62,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap">
 
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="/assets/css/custom.css?v=164ee6ed">
+  <link rel="stylesheet" href="/assets/css/custom.css?v=4daa164a">
 
   <!-- Theme setup. Runs before first paint so there is no flash of the wrong
        theme. Mode is "system" (default, follows the OS or browser), "light" or
@@ -551,8 +551,53 @@
     // CDN (see the script tag below); this plugin turns the fenced blocks into
     // <div class="mermaid"> containers during markdown parse and runs the
     // renderer after each page render.
+    // On phones a wide diagram would shrink until its labels are too small to
+    // read, so the same diagram is drawn with closer spacing or turned the other
+    // way (across to down, or down to across): the first version whose labels
+    // stay at 13px or more is used. Desktop diagrams are drawn as written.
     function mermaidPlugin(hook) {
       var idx = 0;
+      var phone = window.matchMedia('(max-width: 768px)');
+      var COMPACT = '%%{init: {"flowchart": {"nodeSpacing": 18, "rankSpacing": 24, "padding": 8}}}%%\n';
+
+      function turned(src) {
+        return src.replace(/^(\s*flowchart\s+)(LR|TD|TB)/, function (_m, head, dir) {
+          return head + (dir === 'LR' ? 'TB' : 'LR');
+        });
+      }
+
+      function draw(el) {
+        var src = decodeURIComponent(el.getAttribute('data-mermaid-src'));
+        var style = getComputedStyle(el);
+        var room = el.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+        var versions = phone.matches
+          ? [src, COMPACT + src, turned(src), COMPACT + turned(src)]
+          : [src];
+        var best = null;
+
+        function next(n) {
+          if (n === versions.length) return best;
+          return window.mermaid.render('pa-diagram-' + (++idx), versions[n]).then(function (out) {
+            var box = out.svg.match(/viewBox="[-\d.]+ [-\d.]+ ([\d.]+)/);
+            var width = box ? parseFloat(box[1]) : 0;
+            if (!best || width < best.width) best = { svg: out.svg, width: width };
+            // Labels are 14px, so 13px or more means a scale of at least 0.93.
+            return width * 0.93 <= room ? best : next(n + 1);
+          });
+        }
+
+        return next(0).then(function (chosen) { el.innerHTML = chosen.svg; })
+          .catch(function () {
+            // Leave the source visible if rendering fails rather than blanking it.
+          });
+      }
+
+      function drawAll() {
+        if (typeof window.mermaid === 'undefined') return;
+        Array.prototype.slice.call(document.querySelectorAll('.mermaid[data-mermaid-src]'))
+          .reduce(function (queue, el) { return queue.then(function () { return draw(el); }); }, Promise.resolve());
+      }
+
       hook.beforeEach(function (content) {
         // Replace ```mermaid ... ``` with a mermaid container holding the raw graph.
         return content.replace(/```mermaid\n([\s\S]*?)```/g, function (_m, code) {
@@ -560,23 +605,9 @@
             encodeURIComponent(code) + '">' + code + '</div>';
         });
       });
-      hook.doneEach(function () {
-        if (typeof window.mermaid === 'undefined') return;
-        var blocks = Array.prototype.slice.call(document.querySelectorAll('.mermaid'));
-        blocks.forEach(function (el) {
-          if (el.getAttribute('data-processed') === '1') return;
-          // Restore the raw source (markdown may have HTML-escaped it) before rendering.
-          var src = el.getAttribute('data-mermaid-src');
-          if (src) el.textContent = decodeURIComponent(src);
-          el.removeAttribute('data-mermaid-src');
-          try {
-            window.mermaid.init(undefined, el);
-            el.setAttribute('data-processed', '1');
-          } catch (e) {
-            // Leave the source visible if rendering fails rather than blanking it.
-          }
-        });
-      });
+      hook.doneEach(drawAll);
+      // Redraw when a phone is turned or a window crosses the phone width.
+      if (phone.addEventListener) phone.addEventListener('change', drawAll);
     }
 
     // Article Layout Plugin
@@ -587,14 +618,19 @@
     // figures allowed to run wider. See assets/css/custom.css, section 17.
     // v1.3.2: the Insights index (/insights/ only) is an editorial page too; it
     // does not get page-article.
-    function articleLayoutPlugin(hook, vm) {
-      hook.doneEach(function () {
-        var path = (vm.route && vm.route.path) || '';
-        var isArticle = /^\/insights\/[^/]+/.test(path) && !/\/README\.md$/.test(path);
-        var isInsightsIndex = /^\/insights\/?(README\.md)?$/.test(path);
-        document.body.classList.toggle('page-article', isArticle);
-        document.body.classList.toggle('page-editorial', isArticle || isInsightsIndex || /^\/case-studies\//.test(path));
-      });
+    // Both layout plugins below run through setLayout(), which is called before
+    // the first paint, before each page is drawn and again when it is done, so
+    // the column is in its final place from the start and never slides across.
+    function setLayout(path) {
+      setArticleLayout(path);
+      setPageLayout(path);
+    }
+
+    function setArticleLayout(path) {
+      var isArticle = /^\/insights\/[^/]+/.test(path) && !/\/README\.md$/.test(path);
+      var isInsightsIndex = /^\/insights\/?(README\.md)?$/.test(path);
+      document.body.classList.toggle('page-article', isArticle);
+      document.body.classList.toggle('page-editorial', isArticle || isInsightsIndex || /^\/case-studies\//.test(path));
     }
 
     // Page Layout Plugin
@@ -602,13 +638,18 @@
     // moving between their many pages. Everything else (home, case studies,
     // insights) is full width with no sidebar on desktop; on phones the
     // sidebar remains the menu, opened from the button at the top left.
-    function pageLayoutPlugin(hook, vm) {
-      hook.doneEach(function () {
-        var path = (vm.route && vm.route.path) || '/';
-        var isDocs = /^\/(sexual-health-tariff|healthcare-economics-toolkit)\//.test(path);
-        document.body.classList.toggle('no-sidebar', !isDocs);
-      });
+    function setPageLayout(path) {
+      var isDocs = /^\/(sexual-health-tariff|healthcare-economics-toolkit)\//.test(path);
+      document.body.classList.toggle('no-sidebar', !isDocs);
     }
+
+    function pageLayoutPlugin(hook, vm) {
+      function update() { setLayout((vm.route && vm.route.path) || '/'); }
+      hook.beforeEach(function (content) { update(); return content; });
+      hook.doneEach(update);
+    }
+
+    setLayout(window.location.pathname);
 
     // Root Image Path Plugin
     // Docsify joins a leading-slash Markdown image path onto the current page's
@@ -659,7 +700,6 @@
 
     // Register all custom plugins
     window.$docsify.plugins = (window.$docsify.plugins || []).concat([
-      articleLayoutPlugin,
       pageLayoutPlugin,
       rootImagePathPlugin,
       missingImagePlugin,

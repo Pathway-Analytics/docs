@@ -1,7 +1,8 @@
 <!-- meta
 title: Pathway Analytics | Strategy, Health Economics, Digital Solutions
-description: Turning evidence, funding and clinical pathways into workable change. Strategy, health economics and digital solutions for the NHS and public sector.
+description: Reshaping how healthcare is funded, organised and delivered. Strategy, health economics and digital solutions for healthcare investment and system reform.
 image: /assets/images/og/default.png
+image_alt: Pathway Analytics: The case for change and the systems to deliver it. Strategy, Health Economics, Digital Solutions.
 -->
 
 <div class="home-hero">
@@ -32,7 +33,7 @@ image: /assets/images/og/default.png
   <h2 class="section-title">Our clients and reach</h2>
   <div class="reach-stats">
     <div class="reach-stat"><span class="rs-num">Since 2009</span><span class="rs-label">Specialist healthcare advisory and digital solutions</span></div>
-    <div class="reach-stat"><span class="rs-num">130</span><span class="rs-label">Services commissioned solely on a Pathway Analytics tariff in 2025/26</span></div>
+    <div class="reach-stat"><span class="rs-num">130</span><span class="rs-label">Services in England reported as commissioned solely on a Pathway Analytics tariff in 2025/26</span></div>
   </div>
   <div class="reach-grid">
     <div class="reach-item"><span class="reach-type">Government departments</span><span class="reach-names">Department of Health and Social Care · Home Office · Ministry of Justice</span></div>

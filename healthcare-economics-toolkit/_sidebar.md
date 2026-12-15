@@ -1,6 +1,6 @@
 - [← All sections](/)
 
-- **Healthcare Economics Toolkit**
+- **Health Economics Toolkit**
   - [Overview](/healthcare-economics-toolkit/)
   - [Part A — Foundations](/healthcare-economics-toolkit/foundations)
   - [Part B — What did it cost?](/healthcare-economics-toolkit/cost)

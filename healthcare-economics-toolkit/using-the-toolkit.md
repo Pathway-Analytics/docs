@@ -304,7 +304,7 @@ Sources were accessed between 8 September and 13 October 2026.
 
 ## Working with Pathway Analytics
 
-Pathway Analytics is an independent strategy and public leadership consultancy, founded in 2009 and based in London. We help commissioners, providers, funders and boards decide what to fund, how to tell whether it works, and what it would take to keep it going.
+Pathway Analytics is a specialist healthcare advisory business combining strategy, health economics and digital solutions. We help commissioners, providers, funders and boards decide what to fund, how to tell whether it works, and what it would take to keep it going.
 
 A costing tool produces a unit cost; a standard economic model produces a cost per QALY. Neither, on its own, shows who was reached, what would recur or how the result enters a funding decision. Our work connects five things in one line of evidence:
 
@@ -321,6 +321,6 @@ A costing tool produces a unit cost; a standard economic model produces a cost p
 | At the decision point | Value-for-money judgement; continuation and affordability case; council decision-report inserts and business cases; decision records that meet the Provider Selection Regime |
 | For boards and funders | Independent challenge on value and savings claims; options appraisals consistent with the Green Book; deciding what to scale, adapt or stop |
 
-**Contact:** Pathway Analytics Ltd, London — [enquiries@pathwayanalytics.com](mailto:enquiries@pathwayanalytics.com)
+**Contact:** Pathway Analytics, London — [enquiries@pathwayanalytics.com](mailto:enquiries@pathwayanalytics.com)
 
 > © Pathway Analytics Ltd 2026. Short extracts may be quoted with acknowledgement. This toolkit is general guidance; it is not legal, procurement or clinical advice. Policy and evidence are stated as at October 2026. Route X is invented and its figures are illustrative. Practice notes are drawn from Pathway Analytics' experience; they identify no client and report no findings. Council procurement examples come from the published sources cited.
