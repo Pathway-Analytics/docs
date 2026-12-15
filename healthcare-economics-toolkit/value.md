@@ -117,7 +117,7 @@ Apply the data-sharing agreement's suppression rules, report ranges where denomi
 
 ### 9.3 Report evidence confidence separately from performance
 
-A route can show a promising change with weak attribution, or a small effect with strong measurement, and the reader needs to know which. Decision makers increasingly read pilot evidence through Nesta's Standards of Evidence [32]: the HIV Action Plan for England 2025 to 2030 rated another EJAF-funded PrEP pilot at level 2 of 5 [23].
+A route can show a promising change with weak attribution, or a small effect with strong measurement, and the reader needs to know which. Decision makers increasingly read pilot evidence through Nesta's Standards of Evidence [32]: the HIV Action Plan for England 2025 to 2030 rated one PrEP pilot at level 2 of 5 [23].
 
 | Nesta level | In brief |
 |-------------|----------|

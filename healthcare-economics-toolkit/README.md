@@ -61,10 +61,10 @@ Commissioners, directors of public health, NHS and voluntary-sector service lead
 
 ## Worked examples
 
-Two worked examples run through the toolkit:
+A worked example and a set of practice notes run through the toolkit:
 
 - **Route X** — an invented, nurse-led PrEP offer run from community women's health hubs, followed from the first decision to the council report. Its figures are illustrative and used consistently from module to module.
-- **The BSWL PrEP Bundled Pathways Pilot** — the real, EJAF-funded evaluation in Liverpool, West Sussex and Brighton & Hove, shown to illustrate how each method is being applied. No pilot findings are reported.
+- **Practice notes**: short notes on applying each method, drawn from Pathway Analytics' experience of designing and evaluating services. They identify no client and report no findings. Council procurement examples come from published sources, which are cited.
 
 ## How to cite
 

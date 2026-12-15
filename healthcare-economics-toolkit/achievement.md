@@ -103,7 +103,7 @@ The three cost-view figures for cost per person retained at six months are all c
 
 Lower retention on routes that reach heterosexual women and migrants than in clinic services for gay and bisexual men is expected. On its own it is not evidence that a route has failed.
 
-> **Illustration from the BSWL evaluation.** Retention is a separate follow-up endpoint, reported only for people in the pilot long enough to be followed. The cascade tables use a 90-day measure. The incremental analysis, following the evaluation's concept note, uses six-month retention with an agreed date-based proxy, because recorded retention fields are incomplete. The two are labelled and never mixed.
+> **Practice note: define the follow-up population first.** Treat retention as a separate follow-up endpoint and report it only for people who have been in the service long enough to be followed. Define that population before the analysis starts. If the cascade tables and the incremental analysis use different retention measures, label each one and never mix them. Where retention cannot be measured directly, a proxy can be used if it is based on dated events, its definition is stated and its use is justified.
 
 ---
 

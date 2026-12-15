@@ -64,7 +64,7 @@ flowchart TB
 
 Two rules keep the three views honest. Hold one master figure for each site and cost view, and retire superseded figures openly in a short reconciliation, so that no reader meets two "totals" for the same thing. And annualise only over active months: Route X delivered for 15 of its 18 months, so its annualised delivery cost is £90,000 ÷ 15 × 12 = £72,000, not £60,000. The recurrent figure is lower again because a mature route runs fuller sessions.
 
-> **Illustration from the BSWL evaluation.** Costs are reported in three views: top-down investment from the EJAF budget and reforecast, bottom-up delivery by route, and recurrent continuation. All three sites are costed on one basis — each site's own lines plus an equal share of project-wide costs — and superseded totals were retired in a reconciliation so that each site has one master figure. Costing ends where linkage ends: anonymous outreach supports a cost per contact, not a cost per PrEP start.
+> **Practice note: three views on cost.** Keep the three views distinct. Top-down investment shows what the funder bought. Bottom-up delivery shows what each route consumed. Recurrent continuation shows what a commissioner would pay each year. Where several sites are compared, cost them all on one stated basis and treat shared costs the same way at each, so that differences reflect delivery rather than accounting. Costing ends where linkage ends: anonymous outreach supports a cost per contact, not a cost per PrEP start.
 
 ### 4.5 Shared costs need a stated rule
 

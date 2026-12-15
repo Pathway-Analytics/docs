@@ -84,10 +84,10 @@ Councils set budgets in February and March. Evidence that arrives after budget-s
 
 ```mermaid
 flowchart LR
-  M[Excel cost<br/>model] --> S[Cost summary<br/>A · B · C] --> C[Confirmation<br/>page] --> V[VfM pathway<br/>pages]
+  M[Site cost<br/>model] --> S[Cost summary:<br/>three views] --> C[Site<br/>confirmation] --> V[Value-for-money<br/>report]
 ```
 <p class="figure-caption">Figure 11.1. From each site's cost model to confirmed figures: a collaborative process validated with local teams, not assumed.</p>
 
-> **Illustration from the BSWL evaluation.** Public procurement notices show that all three councils recently re-let or extended their integrated sexual health contracts to NHS providers. West Sussex ran a PSR competitive process for a seven-year contract from August 2026, weighting value at 10% and access, inequalities and integration at 40% combined [44]. Brighton & Hove published an intention to award through the Most Suitable Provider process [45]. Liverpool approved a three-year continuation of its service, with a contract variation adding new prevention elements [43].
+> **Practice note: continuation in its procurement context.** Public notices and council publications show three councils recently re-letting or extending their integrated sexual health contracts. West Sussex ran a PSR competitive process for a seven-year contract from August 2026. It gave value 10%, access, inequalities and choice 20%, and integration, collaboration and sustainability 20% [44]. Brighton & Hove published an intention to award through the Most Suitable Provider process [45]. Liverpool approved a three-year continuation of its service, with a contract variation adding new prevention elements [43].
 >
-> Any continuation of the pilot routes is therefore most likely to be a contract variation, so the evaluation reports recurrent cost against the PSR modification conditions. And where access and inequalities carry four times the weight of value, who a route reached will count for more than any ratio.
+> A new route may be continued by modifying an existing contract, so report its recurrent cost against the PSR modification conditions. Where access and inequalities carry twice the weight of value, who a route reached may matter more to the decision than any ratio.
