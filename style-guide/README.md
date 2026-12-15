@@ -127,7 +127,7 @@ Do not reduce the font size to fit a wider column.
 
 **Functional pages** are the Tariff Grouper guidance, the Health Economics Toolkit and any calculator. They keep their interface styles. Purposeful panels, inputs, controls, tables and primary product actions are allowed: the editorial exclusions below are not a ban on usable software. In a calculator, keep inputs and results clearly separate and label illustrative figures as illustrative.
 
-**The home page** has six sections, in this order: the hero, with the Tariff Grouper and the Health Economics Toolkit as its primary actions; the signature graphic; clients and reach, on the one shaded panel, with every client group listed; selected case studies; insights, tools and resources; and the work with us panel. Do not add sections or shorten the client list without approval.
+**The home page** has six sections, in this order: the hero, with Case studies (primary) and Research and insights (secondary) as its actions; the signature graphic; clients and reach, on the one shaded panel, with every client group listed; selected case studies; insights, tools and resources; and the work with us panel. Do not add sections or shorten the client list without approval.
 
 ### Case study index
 
