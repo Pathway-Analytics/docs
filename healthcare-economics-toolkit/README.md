@@ -1,4 +1,4 @@
-# Healthcare Economics Toolkit
+# Health Economics Toolkit
 
 Costing and value for money in sexual health and HIV prevention.
 
@@ -68,4 +68,4 @@ A worked example and a set of practice notes run through the toolkit:
 
 ## How to cite
 
-Pathway Analytics (2026). *Health economics toolkit: costing and value for money in sexual health and HIV prevention.* London: Pathway Analytics Ltd.
+Pathway Analytics (2026). *Health Economics Toolkit: costing and value for money in sexual health and HIV prevention.* London: Pathway Analytics.
