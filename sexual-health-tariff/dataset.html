@@ -62,7 +62,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap">
 
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="/assets/css/custom.css?v=4daa164a">
+  <link rel="stylesheet" href="/assets/css/custom.css?v=a01fa85c">
 
   <!-- Theme setup. Runs before first paint so there is no flash of the wrong
        theme. Mode is "system" (default, follows the OS or browser), "light" or
@@ -226,17 +226,38 @@
 
       hook.mounted(function () {
         var toggle = document.querySelector('.sidebar-toggle');
-        if (toggle) {
-          toggle.addEventListener('click', function () {
-            document.body.classList.toggle('sidebar-open');
-          });
-        }
+        if (!toggle) return;
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.addEventListener('click', function () {
+          setOpen(!document.body.classList.contains('sidebar-open'));
+        });
+        // The panel also closes on a tap outside it and on Escape. The tap only
+        // closes the panel: it does not follow a link that happens to be underneath.
+        document.addEventListener('click', function (e) {
+          if (!document.body.classList.contains('sidebar-open') ||
+              e.target.closest('.sidebar, .sidebar-toggle')) return;
+          setOpen(false);
+          if (!e.target.closest('.app-nav, .dark-mode-toggle')) {
+            e.preventDefault();
+            e.stopPropagation();
+          }
+        }, true);
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && document.body.classList.contains('sidebar-open')) {
+            setOpen(false);
+            toggle.focus();
+          }
+        });
       });
 
+      function setOpen(open) {
+        var toggle = document.querySelector('.sidebar-toggle');
+        document.body.classList.toggle('sidebar-open', open);
+        if (toggle) toggle.setAttribute('aria-expanded', String(open));
+      }
+
       // Close the mobile sidebar overlay after navigating to a new page.
-      hook.doneEach(function () {
-        document.body.classList.remove('sidebar-open');
-      });
+      hook.doneEach(function () { setOpen(false); });
 
       // Fix page title on route change
       hook.doneEach(function () {
@@ -351,6 +372,55 @@
           '</svg> Suggest an edit</a></div>';
         return html + editHtml;
       });
+    }
+
+    // Main Menu Plugin
+    // Below 1024px the bar has no room for the main links, and a section's own
+    // _sidebar.md lists only that section's pages. This copies the main links from
+    // _navbar.md into the side panel, so they can be reached from every page. The
+    // Grouper login and Work with us stay in the bar and are not repeated. On pages
+    // whose side menu already lists the sections (the home page) it is hidden.
+    // The bar and the side menu are fetched separately from the page and can arrive
+    // after it, so the menu is brought up to date whenever either one changes.
+    function mainMenuPlugin(hook, vm) {
+      hook.mounted(function () {
+        if (!window.MutationObserver) return;
+        var watch = new MutationObserver(update);
+        document.querySelectorAll('.app-nav, .sidebar-nav').forEach(function (el) {
+          watch.observe(el, { childList: true });
+        });
+      });
+      hook.doneEach(update);
+
+      function update() {
+        var sidebar = document.querySelector('.sidebar');
+        var sidebarNav = sidebar && sidebar.querySelector('.sidebar-nav');
+        var links = Array.prototype.slice.call(document.querySelectorAll('.app-nav a')).slice(0, -2);
+        if (!sidebarNav || !links.length) return;
+
+        var menu = sidebar.querySelector('.main-menu');
+        if (!menu) {
+          menu = document.createElement('nav');
+          menu.className = 'main-menu';
+          menu.setAttribute('aria-label', 'Main menu');
+          links.forEach(function (link, i) {
+            var copy = document.createElement('a');
+            copy.href = link.getAttribute('href');
+            copy.textContent = i === 0 ? 'Home' : link.textContent;
+            menu.appendChild(copy);
+          });
+          sidebar.insertBefore(menu, sidebarNav);
+        }
+
+        var path = vm.route.path || '/';
+        menu.hidden = !!(sidebarNav.querySelector('a[href="/case-studies/"]') &&
+          sidebarNav.querySelector('a[href="/insights/"]'));
+        menu.querySelectorAll('a').forEach(function (a) {
+          var href = a.getAttribute('href');
+          if (href !== '/' && path.indexOf(href) === 0) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      }
     }
 
     // Collapsible Sidebar Plugin
@@ -645,7 +715,7 @@
     // Page Layout Plugin
     // Documentation sections (Grouper guidance, Toolkit) keep the sidebar for
     // moving between their many pages. Everything else (home, case studies,
-    // insights) is full width with no sidebar on desktop; on phones the
+    // insights) is full width with no sidebar on desktop; below 1024px the
     // sidebar remains the menu, opened from the button at the top left.
     function setPageLayout(path) {
       var isDocs = /^\/(sexual-health-tariff|healthcare-economics-toolkit)\//.test(path);
@@ -714,6 +784,7 @@
       missingImagePlugin,
       darkModePlugin,
       sidebarTogglePlugin,
+      mainMenuPlugin,
       collapsibleSidebarPlugin,
       calloutPlugin,
       searchHighlightPlugin,
