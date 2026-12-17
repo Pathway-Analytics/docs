@@ -8,9 +8,9 @@ Instructions for anyone changing this website: people, Claude, Gemini, Copilot a
 - **The `main` branch is the live website.** Anything merged into `main` goes live. Work on a branch and open a pull request. Only merge when the site owner has approved it.
 - After changing pages, run `node infra/gen-pages.mjs` (needs `marked@18`) and `./infra/gen-search-paths.sh`. The "Generate pages" workflow also runs them on `main`.
 
-## Design system: v1.3.4
+## Design system: v1.3.5
 
-All styling follows the **Website Design System v1.3.4** (v1.2 with a new serif, home page, case study and Insights indexes, a wider text column, menu rules for every screen width and a profile layout, December 2026): [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.1.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.1.pdf). New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.3.4.
+All styling follows the **Website Design System v1.3.5** (v1.2 with a new serif, home page, case study and Insights indexes, a wider text column, menu rules for every screen width, a profile layout and a question list, December 2026): [`style-guide/README.md`](style-guide/README.md), illustrated in [`style-guide/PWA_Website_Design_Guide_v1.2.1.pdf`](style-guide/PWA_Website_Design_Guide_v1.2.1.pdf). New pages and case studies use it as it stands; they do not restyle the site. Version 1.0 is kept for the record in `style-guide/_v1.0.md`; follow v1.3.5.
 
 - This is a refinement, not a rebrand. Keep the logo, the brand colours, Source Serif 4 and Inter, the navigation, the site structure and approved content. The PDF illustrates v1.2.1 in Playfair Display; the site's serif is Source Serif 4, regular weight.
 - Colours, fonts, spacing and widths come from the design tokens in `assets/css/custom.css`, section 1. Use the `--pa-*` variables. Do not write new colour values into rules, add near-duplicate colours, or add another stylesheet.

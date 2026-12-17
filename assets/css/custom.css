@@ -269,7 +269,7 @@ html[data-theme="dark"] .app-nav li:first-child a {
   mix-blend-mode: screen;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 768.98px) {
   .app-nav li:first-child a,
   html[data-theme="dark"] .app-nav li:first-child a {
     width: 36px;
@@ -286,7 +286,7 @@ html[data-theme="dark"] .app-nav li:first-child a {
 .nav-icon { display: none; }
 .nav-icon svg { width: 20px; height: 20px; fill: currentColor; display: block; }
 
-@media (max-width: 768px) {
+@media (max-width: 768.98px) {
   .nav-icon { display: inline-flex; }
   .nav-text {
     position: absolute;
@@ -959,7 +959,7 @@ body.page-article .markdown-section { max-width: min(100%, var(--article-max-wid
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 768.98px) {
   .app-nav { padding: 0 var(--space-sm); }
   /* Brand mark and hamburger share the left of the bar */
   .app-nav,
@@ -1231,7 +1231,7 @@ input:focus-visible,
 .markdown-section .mermaid svg { max-width: 100%; height: auto; }
 
 /* More room for the drawing on phones, so its labels stay readable */
-@media (max-width: 768px) {
+@media (max-width: 768.98px) {
   .markdown-section .mermaid { padding: 12px; }
 }
 
@@ -1392,6 +1392,33 @@ input:focus-visible,
 
 .markdown-section .pa-about p:last-child { margin: 0; }
 
+/* Question list (v1.3.5): a subject on the left, a question and a short answer on the
+   right, with fine rules between. Rules in style-guide/README.md, "Question list". */
+.markdown-section .pa-questions { max-width: var(--pa-editorial-width); margin: 0 0 8px; }
+.markdown-section .pa-questions > div {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 0 var(--space-md);
+  padding: 20px 0;
+  border-top: 1px solid var(--pa-border);
+}
+.markdown-section .pa-questions > div:first-child { border-top: 0; padding-top: 0; }
+.markdown-section .pa-questions dt { padding-top: 4px; font-size: 0.9em; font-weight: 600; color: var(--pa-teal-text); }
+.markdown-section .pa-questions dd,
+.markdown-section .pa-questions dd p { margin: 0; }
+.markdown-section .pa-questions dd a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.markdown-section .pa-questions p.pa-question {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.3em;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--pa-primary);   /* as the page headings: navy, near white in dark mode */
+}
+@media (max-width: 768.98px) {
+  .markdown-section .pa-questions > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+}
+
 /* Professional profiles (v1.3.4): two people side by side, one above the other on
    phones. Rules in style-guide/README.md, "Professional profiles". */
 .markdown-section .pa-people {
@@ -1407,7 +1434,7 @@ input:focus-visible,
   font-size: 0.9em;
   font-weight: 600;
 }
-@media (max-width: 768px) {
+@media (max-width: 768.98px) {
   .markdown-section .pa-people { grid-template-columns: minmax(0, 1fr); }
   .markdown-section .pa-person + .pa-person {
     border-top: 1px solid var(--pa-border-strong);
@@ -1738,9 +1765,10 @@ html[data-theme="dark"] .app-nav a[href="/?id=work-with-us"] { border-color: #e8
    panel, which index.html (mainMenuPlugin) fills from _navbar.md, so every section
    has them. Pages without a side menu get the menu button and a panel that slides
    in; the Grouper guidance and the Toolkit keep their side menu in place down to
-   769px, with the main links at the top of it. */
+   769px, with the main links at the top of it. The upper limits end in .98 because
+   scaled screens and browser zoom give widths between whole pixels. */
 .main-menu { display: none; }
-@media (max-width: 1023px) {
+@media (max-width: 1023.98px) {
   .app-nav li:not(:first-child):not(:nth-last-child(-n+2)) { display: none; }
 
   .main-menu:not([hidden]) {
@@ -1762,7 +1790,7 @@ html[data-theme="dark"] .app-nav a[href="/?id=work-with-us"] { border-color: #e8
   /* "All sections" led back to the home page; the main links replace it here */
   .main-menu:not([hidden]) ~ .sidebar-nav > ul > li:first-child:has(a[href="/"]) { display: none; }
 }
-@media (min-width: 769px) and (max-width: 1023px) {
+@media (min-width: 769px) and (max-width: 1023.98px) {
   body.no-sidebar .app-nav,
   body.no-sidebar nav.app-nav,
   body.no-sidebar.sticky .app-nav { padding-left: 72px; }
@@ -1779,7 +1807,7 @@ html[data-theme="dark"] .app-nav a[href="/?id=work-with-us"] { border-color: #e8
     box-shadow: 4px 0 24px rgba(0, 0, 0, 0.15);
   }
 }
-@media (max-width: 768px) {
+@media (max-width: 768.98px) {
   /* A closed panel is out of reach of the keyboard as well as out of sight */
   .sidebar { visibility: hidden; transition: transform 0.25s ease, visibility 0s 0.25s; }
   body.sidebar-open .sidebar { visibility: visible; transition: transform 0.25s ease; }

@@ -4,7 +4,7 @@ description: The Pathway Analytics website design system: colours, type, editori
 
 # Website design system
 
-Version 1.3.4, December 2026. Version 1.3.4 sets the rules for the menu at every screen width (see [Menu](#menu)) and adds a layout for professional profiles (see [Professional profiles](#professional-profiles)). Version 1.3.3 widened the text column on editorial pages to 672px, about 75 characters a line, and aligned simple tables and text panels with it (see [Editorial pages](#editorial-pages-and-functional-tools)). Version 1.3.2 gave the Insights index the same form, with a byline and the month and year for each article, and makes it an editorial page (see [Insights index](#insights-index)). Version 1.3.1 gave each entry in the case study index a thumbnail and a label, in two columns (see [Case study index](#case-study-index)). Version 1.3 replaced Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
+Version 1.3.5, December 2026. Version 1.3.5 adds the question list (see [Question list](#question-list)) and closes a gap between screen widths. Version 1.3.4 set the rules for the menu at every screen width (see [Menu](#menu)) and added a layout for professional profiles (see [Professional profiles](#professional-profiles)). Version 1.3.3 widened the text column on editorial pages to 672px, about 75 characters a line, and aligned simple tables and text panels with it (see [Editorial pages](#editorial-pages-and-functional-tools)). Version 1.3.2 gave the Insights index the same form, with a byline and the month and year for each article, and makes it an editorial page (see [Insights index](#insights-index)). Version 1.3.1 gave each entry in the case study index a thumbnail and a label, in two columns (see [Case study index](#case-study-index)). Version 1.3 replaced Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
 
 Version 1.2 refines version 1.0. It is not a rebrand: the logo, colours, typefaces, navigation, site structure and approved case study content are unchanged. It adds editorial rules for case studies and their figures: reading size and line length, figure type, journal-style captions and source notes, one numbering treatment, and a list of what to avoid. The illustrated reference is the [Website Design Guide v1.2.1](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/PWA_Website_Design_Guide_v1.2.1.pdf) (PDF, 9 December 2026). Version 1.0 is kept for the record in [`style-guide/_v1.0.md`](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/_v1.0.md).
 
@@ -165,6 +165,20 @@ Short profiles of the people in the business use `pa-people`: two columns within
 <p>Profile text.</p>
 </div>
 </div>
+```
+
+### Question list
+
+A short list of the questions a page deals with uses `pa-questions`: the subject on the left, the question and one sentence of explanation on the right, with a fine rule between entries. At 768px and below the subject sits above its question.
+
+- The subject is in teal, the question in Source Serif 4 at regular weight in the heading colour, and the explanation at prose size.
+- Three to six entries. Each explanation links to published work that supports it.
+- No box, shading, numbers or icons.
+
+```html
+<dl class="pa-questions">
+<div><dt>Subject</dt><dd><p class="pa-question">The question?</p><p>One sentence, with a link to published work.</p></dd></div>
+</dl>
 ```
 
 ### Case study index
@@ -367,7 +381,8 @@ Everything in this repository can be read by anyone on GitHub, including files k
 
 | Version | Date | What changed | Status |
 | --- | --- | --- | --- |
-| 1.3.4 | December 2026 | The menu at every screen width: the menu button from 1023px down and the main links in the side panel of every section; a two-column layout for professional profiles | Current |
+| 1.3.5 | December 2026 | The question list; the menu and phone layout no longer miss widths that fall between whole pixels | Current |
+| 1.3.4 | December 2026 | The menu at every screen width: the menu button from 1023px down and the main links in the side panel of every section; a two-column layout for professional profiles | Superseded |
 | 1.3.3 | December 2026 | Editorial text column widened from 578px to 672px (about 75 characters a line, 17px unchanged); simple tables, worked examples, author panels and case study summary panels aligned with it; figures up to 800px; `pa-wide` for complex tables | Current |
 | 1.3.2 | December 2026 | The Insights index: the case study index grid and thumbnails, with a subject label, a byline and the month and year for each article; the Insights index becomes an editorial page | Current |
 | 1.3.1 | December 2026 | The case study index: two columns, and a thumbnail and a label for each entry; thumbnails drawn by `infra/graphics/make_thumbs.py` | Current |
