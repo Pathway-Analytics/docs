@@ -39,4 +39,5 @@ window.PA_SEARCH_PATHS = [
   "/sexual-health-tariff/tariff-model",
   "/sexual-health-tariff/technical-guidance",
   "/style-guide/",
+  "/work-with-us/",
 ];

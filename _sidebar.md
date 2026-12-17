@@ -5,4 +5,4 @@
   - [Digital Solutions](/sexual-health-tariff/)
   - [Tools & Resources](/healthcare-economics-toolkit/)
   - [Platform Activity](/platform-activity/)
-  - [Work with us](/?id=work-with-us)
+  - [Work with us](/work-with-us/)
