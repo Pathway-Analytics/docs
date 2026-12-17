@@ -66,6 +66,11 @@ To bring a case study up to v1.2:
 3. Add `DESIGN_SYSTEM = '1.2'` to the page's graphics set, redraw it, and run the label check: no label clipped or overlapping, none below the floors.
 4. Check the page at 1280px and 390px, light and dark, and at 200% zoom.
 
+## Version 1.3.5: the question list and screen widths
+
+- **Question list:** `.pa-questions` and `.pa-question`, before `.pa-people` in the stylesheet. The question takes `--pa-primary`, the same as the page headings.
+- **Screen widths:** scaled screens and browser zoom give widths such as 768.5px, which match neither `max-width: 768px` nor `min-width: 769px`. Write upper limits as `768.98px` and `1023.98px`.
+
 ## Version 1.3.4: the menu and professional profiles
 
 - **Menu styles:** `assets/css/custom.css`, "Compact menu". Three limits: 1180px (tighter spacing), 1023px (main links leave the bar) and 768px (phone layout).
