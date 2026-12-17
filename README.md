@@ -35,17 +35,14 @@ image_alt: Pathway Analytics: The case for change and the systems to deliver it.
     <div class="reach-stat"><span class="rs-num">Since 2009</span><span class="rs-label">Specialist healthcare advisory and digital solutions</span></div>
     <div class="reach-stat"><span class="rs-num">130</span><span class="rs-label">Services in England reported as commissioned solely on a Pathway Analytics tariff in 2025/26</span></div>
   </div>
+  <p class="reach-intro">Our work has spanned government departments, NHS organisations, local authorities, international health funders and programme partners, across successive healthcare reforms.</p>
   <div class="reach-grid">
-    <div class="reach-item"><span class="reach-type">Government departments</span><span class="reach-names">Department of Health and Social Care · Home Office · Ministry of Justice</span></div>
-    <div class="reach-item"><span class="reach-type">National bodies</span><span class="reach-names">NHS England · Public Health England · Health Protection Agency</span></div>
-    <div class="reach-item"><span class="reach-type">Regional programmes</span><span class="reach-names">London Sexual Health Programme · Healthy London Partnership · NHS England (London)</span></div>
-    <div class="reach-item"><span class="reach-type">NHS commissioners</span><span class="reach-names">Strategic Health Authorities, Primary Care Trusts and Clinical Commissioning Groups in London, the North West, North East, South West and East Midlands</span></div>
-    <div class="reach-item"><span class="reach-type">Local government</span><span class="reach-names">Mayor of London · London Councils · local authorities across England</span></div>
-    <div class="reach-item"><span class="reach-type">NHS trusts and providers</span><span class="reach-names">King's Health Partners, including King's College Hospital and Guy's and St Thomas' · sexual health and HIV providers across England</span></div>
-    <div class="reach-item"><span class="reach-type">Policing and justice</span><span class="reach-names">Police forces · Police and Crime Commissioners · Sexual Assault Referral Centres</span></div>
-    <div class="reach-item"><span class="reach-type">International funders</span><span class="reach-names">Elton John AIDS Foundation, in the UK and Kenya</span></div>
-    <div class="reach-item"><span class="reach-type">Industry funding</span><span class="reach-names">Novo Nordisk · ViiV Healthcare</span></div>
-    <div class="reach-item reach-wide"><span class="reach-type">Global initiatives</span><span class="reach-names">Fast-Track Cities, the UNAIDS-backed initiative to end HIV in cities, which spearheaded London's HIV review</span></div>
+    <div class="reach-item"><span class="reach-type">Central government and national bodies</span><ul class="reach-names"><li>Department of Health and Social Care</li><li>Home Office</li><li>Ministry of Justice</li><li>NHS England</li><li>Public Health England</li><li>Health Protection Agency</li></ul></div>
+    <div class="reach-item"><span class="reach-type">NHS commissioners and healthcare providers</span><ul class="reach-names"><li>Strategic Health Authorities, Primary Care Trusts and Clinical Commissioning Groups in London, the North West, North East, South West and East Midlands</li><li>King's Health Partners, including King's College Hospital and Guy's and St Thomas'</li><li>Sexual health and HIV providers across England</li></ul></div>
+    <div class="reach-item"><span class="reach-type">Regional health programmes and local government</span><ul class="reach-names"><li>Mayor of London</li><li>London Councils</li><li>London Sexual Health Programme</li><li>Healthy London Partnership</li><li>NHS England (London)</li><li>Local authorities across England</li></ul></div>
+    <div class="reach-item"><span class="reach-type">Policing and justice</span><ul class="reach-names"><li>Police forces</li><li>Police and Crime Commissioners</li><li>Sexual Assault Referral Centres</li></ul></div>
+    <div class="reach-item"><span class="reach-type">International health funders and initiatives</span><ul class="reach-names"><li>Elton John AIDS Foundation, in the UK and Kenya</li><li>Fast-Track Cities</li></ul></div>
+    <div class="reach-item"><span class="reach-type">Life sciences and industry funders</span><ul class="reach-names"><li>Novo Nordisk</li><li>ViiV Healthcare</li></ul></div>
   </div>
 </section>
 

@@ -1942,12 +1942,14 @@ html[data-theme="dark"] .markdown-section .reach-stats { border-bottom-color: va
 }
 html[data-theme="dark"] .markdown-section .rs-num { color: var(--pa-text); }
 .markdown-section .rs-label { margin-top: 10px; font-size: 1rem; line-height: 1.5; color: var(--pa-text-muted); }
+.markdown-section p.reach-intro { max-width: var(--pa-measure); margin: 0 0 var(--space-lg); }
 .markdown-section .reach-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md) var(--space-xl); }
 .markdown-section .reach-cols-3 .reach-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .markdown-section .reach-item { padding: 0; border: 0; }
 .markdown-section .reach-cols-3 .reach-wide { grid-column: span 2; }
-.markdown-section .reach-type { display: block; margin-bottom: 4px; font-size: 1rem; font-weight: 500; color: var(--pa-teal-text); }
-.markdown-section .reach-names { display: block; font-size: 1rem; line-height: 1.55; color: var(--pa-text); }
+.markdown-section .reach-type { display: block; margin-bottom: 8px; font-size: 1rem; line-height: 1.4; font-weight: 500; color: var(--pa-teal-text); }
+.markdown-section ul.reach-names { margin: 0; padding: 0; list-style: none; font-size: 1rem; line-height: 1.45; color: var(--pa-text); }
+.markdown-section ul.reach-names li { margin: 0 0 6px; padding: 0; font-size: inherit; line-height: inherit; }
 
 /* Selected case studies: label, full title, one sentence; the entry is the link */
 .markdown-section .case-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
@@ -1987,9 +1989,7 @@ html[data-theme="dark"] .markdown-section:has(> .home-hero) .rc-title { color: v
   .markdown-section .reach-stats { column-gap: var(--space-md); margin-bottom: var(--space-md); padding-bottom: var(--space-md); }
   .markdown-section .rs-num { font-size: 1.9rem; }
   .markdown-section .rs-label { margin-top: 6px; font-size: 0.9rem; }
-  .markdown-section :is(.reach-cols-2, .reach-cols-3) .reach-grid { grid-template-columns: 1fr; row-gap: 14px; }
-  .markdown-section .reach-type { margin-bottom: 2px; }
-  .markdown-section .reach-names { font-size: 0.98rem; line-height: 1.5; }
+  .markdown-section :is(.reach-cols-2, .reach-cols-3) .reach-grid { grid-template-columns: 1fr; row-gap: 30px; }
   .markdown-section .case-grid { grid-template-columns: 1fr; gap: var(--space-md); }
   .markdown-section .case-title { font-size: 1.2rem; }
   .markdown-section .case-text { font-size: 0.95rem; }
