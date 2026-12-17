@@ -72,5 +72,5 @@ image_alt: Pathway Analytics: The case for change and the systems to deliver it.
   <span id="contact"></span>
   <h2 class="section-title">Work with us</h2>
   <p class="wwu-text">We work with organisations facing complex decisions about healthcare investment, funding and system reform. Tell us what you are working on.</p>
-  <p class="wwu-actions"><a class="btn-primary" href="mailto:enquiries@pathwayanalytics.com">enquiries@pathwayanalytics.com</a></p>
+  <p class="wwu-actions"><a class="btn-primary" href="mailto:enquiries@pathwayanalytics.com">enquiries@pathwayanalytics.com</a><a class="wwu-more" href="/work-with-us/">More about working with us</a></p>
 </section>

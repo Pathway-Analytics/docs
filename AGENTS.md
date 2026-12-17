@@ -19,7 +19,7 @@ All styling follows the **Website Design System v1.3.5** (v1.2 with a new serif,
 
 ### Editorial pages and functional tools
 
-- **Editorial pages** (case studies, the case study index, the Insights index and Insights articles) use the editorial layout: 17px prose in a 672px text column (about 75 characters a line), figures up to 800px. Simple tables, worked examples, author panels and case study summary panels align with the text column; a complex table that needs the full 800px takes class `pa-wide`. `index.html` adds `body.page-editorial` on `/case-studies/` pages, on the Insights index (`/insights/` only) and on Insights articles.
+- **Editorial pages** (case studies, the case study index, the Insights index, Insights articles and Work with us) use the editorial layout: 17px prose in a 672px text column (about 75 characters a line), figures up to 800px. Simple tables, worked examples, author panels and case study summary panels align with the text column; a complex table that needs the full 800px takes class `pa-wide`. `index.html` adds `body.page-editorial` on `/case-studies/` pages, on the Insights index (`/insights/` only) and on Insights articles.
 - **Functional pages** (Tariff Grouper guidance, Health Economics Toolkit, calculators) keep their interface styles. Panels, inputs, controls and product buttons are allowed there.
 - **Home page:** six sections (hero, signature graphic, clients and reach, selected case studies, insights, tools and resources, work with us). The Tariff Grouper and Health Economics Toolkit stay the primary actions in the hero. "Insights, tools and resources" opens with the Evidence by Design research programme card. Keep the full client list.
 

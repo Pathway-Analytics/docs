@@ -382,7 +382,7 @@ Everything in this repository can be read by anyone on GitHub, including files k
 | Version | Date | What changed | Status |
 | --- | --- | --- | --- |
 | 1.3.5 | December 2026 | The question list; the menu and phone layout no longer miss widths that fall between whole pixels | Current |
-| 1.3.4 | December 2026 | The menu at every screen width: the menu button from 1023px down and the main links in the side panel of every section; a two-column layout for professional profiles | Superseded |
+| 1.3.4 | December 2026 | The menu at every screen width: the menu button from 1023px down and the main links in the side panel of every section; a two-column layout for professional profiles | Current |
 | 1.3.3 | December 2026 | Editorial text column widened from 578px to 672px (about 75 characters a line, 17px unchanged); simple tables, worked examples, author panels and case study summary panels aligned with it; figures up to 800px; `pa-wide` for complex tables | Current |
 | 1.3.2 | December 2026 | The Insights index: the case study index grid and thumbnails, with a subject label, a byline and the month and year for each article; the Insights index becomes an editorial page | Current |
 | 1.3.1 | December 2026 | The case study index: two columns, and a thumbnail and a label for each entry; thumbnails drawn by `infra/graphics/make_thumbs.py` | Current |

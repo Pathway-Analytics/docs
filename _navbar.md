@@ -4,4 +4,4 @@
 - [Digital Solutions](/sexual-health-tariff/)
 - [Tools & Resources](/healthcare-economics-toolkit/)
 - [Grouper login](https://production.pathwayanalytics.com/auth/sign-in)
-- [Work with us](/?id=work-with-us)
+- [Work with us](/work-with-us/)

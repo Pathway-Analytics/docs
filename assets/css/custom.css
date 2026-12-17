@@ -1755,9 +1755,9 @@ html[data-theme="dark"] .venn .venn-logo-dark { display: inline; }
    Below 1024px only these two stay in the bar; the full menu is in the side panel
    (see "Compact menu" below). */
 .app-nav a[href^="https://production.pathwayanalytics.com"] { font-size: 0.8em; color: var(--pa-text-subtle); }
-.app-nav a[href="/?id=work-with-us"] { margin-left: 8px; border: 1px solid var(--pa-navy); color: var(--pa-navy-text); padding: 6px 14px; }
-.app-nav a[href="/?id=work-with-us"]:hover { background: var(--pa-navy); color: #ffffff; }
-html[data-theme="dark"] .app-nav a[href="/?id=work-with-us"] { border-color: #e8eef8; color: #e8eef8; }
+.app-nav a[href="/work-with-us/"] { margin-left: 8px; border: 1px solid var(--pa-navy); color: var(--pa-navy-text); padding: 6px 14px; }
+.app-nav a[href="/work-with-us/"]:hover { background: var(--pa-navy); color: #ffffff; }
+html[data-theme="dark"] .app-nav a[href="/work-with-us/"] { border-color: #e8eef8; color: #e8eef8; }
 @media (max-width: 1180px) { .app-nav a { padding: 8px 6px; } }
 
 /* Compact menu (v1.3.4): phones, tablets and narrow windows, below 1024px.
@@ -2003,6 +2003,8 @@ html[data-theme="dark"] .markdown-section:has(> .home-hero) .rc-title { color: v
 .markdown-section .wwu-text { margin: 0 0 22px; font-size: 1.05rem; color: #d6e0ee; }
 .markdown-section .wwu-actions { margin: 0 0 28px; }
 .markdown-section .wwu-actions a.btn-primary { display: inline-block; padding: 10px 20px; border-radius: var(--pa-radius-control); background: #ffffff; color: var(--pa-navy); font-weight: 500; text-decoration: none; }
+.markdown-section .wwu-actions a.wwu-more { margin-left: var(--space-md); color: #ffffff; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+@media (max-width: 600px) { .markdown-section .wwu-actions a.wwu-more { display: block; margin: 18px 0 0; } }
 .markdown-section .home-footer { text-align: center; padding: 16px 0; font-size: 0.85em; }
 
 @media (max-width: 900px) {
