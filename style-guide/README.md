@@ -4,7 +4,7 @@ description: The Pathway Analytics website design system: colours, type, editori
 
 # Website design system
 
-Version 1.3.3, December 2026. Version 1.3.3 widens the text column on editorial pages to 672px, about 75 characters a line, and aligns simple tables and text panels with it (see [Editorial pages](#editorial-pages-and-functional-tools)). Version 1.3.2 gave the Insights index the same form, with a byline and the month and year for each article, and makes it an editorial page (see [Insights index](#insights-index)). Version 1.3.1 gave each entry in the case study index a thumbnail and a label, in two columns (see [Case study index](#case-study-index)). Version 1.3 replaced Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
+Version 1.3.4, December 2026. Version 1.3.4 sets the rules for the menu at every screen width (see [Menu](#menu)) and adds a layout for professional profiles (see [Professional profiles](#professional-profiles)). Version 1.3.3 widened the text column on editorial pages to 672px, about 75 characters a line, and aligned simple tables and text panels with it (see [Editorial pages](#editorial-pages-and-functional-tools)). Version 1.3.2 gave the Insights index the same form, with a byline and the month and year for each article, and makes it an editorial page (see [Insights index](#insights-index)). Version 1.3.1 gave each entry in the case study index a thumbnail and a label, in two columns (see [Case study index](#case-study-index)). Version 1.3 replaced Playfair Display with Source Serif 4, at regular weight, as the website serif, and records the woven signature graphic, the six-section home page and the browser icons. Everything else is as frozen in version 1.2 (November 2026), with its amendment 1.2.1 (the case study index). One set of rules for every page and graphic on pathwayanalytics.com, for anyone who edits the site: people, AI assistants and developers. The values are set once, in the design tokens at the top of [`assets/css/custom.css`](https://github.com/Pathway-Analytics/docs/blob/main/assets/css/custom.css). Every reusable graphic is in the [vector gallery](/style-guide/vector-gallery.html ':ignore').
 
 Version 1.2 refines version 1.0. It is not a rebrand: the logo, colours, typefaces, navigation, site structure and approved case study content are unchanged. It adds editorial rules for case studies and their figures: reading size and line length, figure type, journal-style captions and source notes, one numbering treatment, and a list of what to avoid. The illustrated reference is the [Website Design Guide v1.2.1](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/PWA_Website_Design_Guide_v1.2.1.pdf) (PDF, 9 December 2026). Version 1.0 is kept for the record in [`style-guide/_v1.0.md`](https://github.com/Pathway-Analytics/docs/blob/main/style-guide/_v1.0.md).
 
@@ -112,6 +112,20 @@ Typography sets the hierarchy. A figure supports the argument, so its text is sm
 - Tags and labels: sentence case, in the discipline's text colour or the secondary text colour. No filled pills.
 - Every page works at 390px wide with nothing scrolling sideways, and at 200% browser zoom.
 
+### Menu
+
+The main links can be reached from every page at every width.
+
+| Screen width | The bar | The main links |
+| --- | --- | --- |
+| 1024px and above | Logo, main links, Grouper login, Work with us, light and dark switch | In the bar. Spacing tightens below 1180px |
+| 769px to 1023px | Menu button, logo, Grouper login, Work with us, light and dark switch | In the panel opened by the menu button. The Grouper guidance and the Toolkit keep their side menu in place instead of the button, with the main links at the top of it |
+| 768px and below | Menu button, mark, Grouper login, Work with us. The light and dark switch moves to the bottom right | In the panel opened by the menu button |
+
+- The main links are set once, in `_navbar.md`. The panel copies them from there.
+- The panel closes when a link is chosen, on a tap outside it and with the Escape key.
+- After adding or renaming a main link, check the bar at 1024px and 1180px. Nothing may touch or overlap. If the links no longer fit, shorten a label or move the 1024px limit; do not reduce the text size.
+
 ## Editorial pages and functional tools
 
 The site has one visual identity and two treatments.
@@ -128,6 +142,30 @@ Do not reduce the font size to fit a wider column.
 **Functional pages** are the Tariff Grouper guidance, the Health Economics Toolkit and any calculator. They keep their interface styles. Purposeful panels, inputs, controls, tables and primary product actions are allowed: the editorial exclusions below are not a ban on usable software. In a calculator, keep inputs and results clearly separate and label illustrative figures as illustrative.
 
 **The home page** has six sections, in this order: the hero, with the Tariff Grouper and the Health Economics Toolkit as its primary actions; the signature graphic; clients and reach, on the one shaded panel, with every client group listed; selected case studies; insights, tools and resources, led by the Evidence by Design card; and the work with us panel. Do not add sections or shorten the client list without approval.
+
+### Professional profiles
+
+Short profiles of the people in the business use `pa-people`: two columns within the 800px width, one above the other at 768px and below, with a fine rule between them.
+
+- The name is a heading, with the job title on its own line beneath it in teal, then two to five short paragraphs at prose size.
+- No box, shading or icons. Photographs only when there is a suitable one for everybody shown.
+- Profiles of different lengths are left as they are. Do not pad the shorter one.
+- Name people only with their agreement, and state only facts they have confirmed.
+
+```html
+<div class="pa-people">
+<div class="pa-person">
+<h3>Name</h3>
+<p class="pa-person-role">Job title</p>
+<p>Profile text.</p>
+</div>
+<div class="pa-person">
+<h3>Name</h3>
+<p class="pa-person-role">Job title</p>
+<p>Profile text.</p>
+</div>
+</div>
+```
 
 ### Case study index
 
@@ -329,6 +367,7 @@ Everything in this repository can be read by anyone on GitHub, including files k
 
 | Version | Date | What changed | Status |
 | --- | --- | --- | --- |
+| 1.3.4 | December 2026 | The menu at every screen width: the menu button from 1023px down and the main links in the side panel of every section; a two-column layout for professional profiles | Current |
 | 1.3.3 | December 2026 | Editorial text column widened from 578px to 672px (about 75 characters a line, 17px unchanged); simple tables, worked examples, author panels and case study summary panels aligned with it; figures up to 800px; `pa-wide` for complex tables | Current |
 | 1.3.2 | December 2026 | The Insights index: the case study index grid and thumbnails, with a subject label, a byline and the month and year for each article; the Insights index becomes an editorial page | Current |
 | 1.3.1 | December 2026 | The case study index: two columns, and a thumbnail and a label for each entry; thumbnails drawn by `infra/graphics/make_thumbs.py` | Current |

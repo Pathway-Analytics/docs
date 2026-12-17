@@ -66,6 +66,13 @@ To bring a case study up to v1.2:
 3. Add `DESIGN_SYSTEM = '1.2'` to the page's graphics set, redraw it, and run the label check: no label clipped or overlapping, none below the floors.
 4. Check the page at 1280px and 390px, light and dark, and at 200% zoom.
 
+## Version 1.3.4: the menu and professional profiles
+
+- **Menu styles:** `assets/css/custom.css`, "Compact menu". Three limits: 1180px (tighter spacing), 1023px (main links leave the bar) and 768px (phone layout).
+- **Menu script:** `mainMenuPlugin` in `index.html` copies every link in `_navbar.md` except the last two into `.main-menu`, at the top of the side panel. It assumes that the last two items are Grouper login and Work with us. The panel's own "All sections" link is hidden while `.main-menu` shows. `.main-menu` is hidden where `_sidebar.md` already lists the sections.
+- **Adding a main link:** add it to `_navbar.md` and to the root `_sidebar.md`. Nothing else is needed.
+- **Profiles:** `.pa-people`, `.pa-person` and `.pa-person-role`, after `.pa-about` in the stylesheet.
+
 ## Version 1.3.3: the text column
 
 `--pa-measure` is 672px (39.5 × the 17px prose size). In `assets/css/custom.css`, section 17, the rule after the prose rule gives the same maximum width to `table`, `.pa-example`, `.pa-about`, `.pa-stats`, `.cs-stats`, `.cs-overview`, `.cs-contents` and `.cs-related` when they sit directly in an editorial page. `table.pa-wide` or any `.pa-wide` block opts back into the full 800px. Figures, images, the page title and `.cs-rule` are unchanged. Phones are unaffected: below 700px every block already fills the column.
